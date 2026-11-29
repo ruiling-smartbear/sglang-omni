@@ -1,0 +1,41 @@
+{
+  "name": "music3/benchmark",
+  "source_sha": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5",
+  "command": [
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/bin/python",
+    "-m",
+    "benchmarks.eval.benchmark_music_generation",
+    "--model-path",
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72",
+    "--model-revision",
+    "1b525ccb685ae809f33027c51c351eeb5833cf72",
+    "--expected-sha",
+    "70fb53cf7502135e80cc58bc8516e30dac2f3fc5",
+    "--plan",
+    "benchmarks/dataset/minimax_music3_http.json",
+    "--output-dir",
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/evidence/music3/benchmark",
+    "--port",
+    "18542",
+    "--server-args",
+    "--model-name",
+    "MiniMaxAI/MiniMax-Music3",
+    "--minimax_music3_ar.engine.max_running_requests",
+    "8",
+    "--minimax_music3_ar.engine.kv_cache_bytes",
+    "4294967296"
+  ],
+  "cwd": "/data/ruiling-smartbear/home/music-pr-validation-20261129/repo",
+  "started_at_utc": "2026-11-29T11:37:15.366951+00:00",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "GPU-41449d73-58e6-95b5-9d4b-35829a22bd40",
+    "CUDA_HOME": "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/nvidia/cu13",
+    "LD_LIBRARY_PATH": "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/nvidia/cu13/lib:",
+    "HF_HOME": "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf",
+    "HF_HUB_OFFLINE": "1",
+    "PYTHONPATH": "/data/ruiling-smartbear/home/music-pr-validation-20261129/repo",
+    "MINIMAX_MUSIC3_TEST_MODES": "resident-eager,resident-accelerated"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 711.5943556427956
+}

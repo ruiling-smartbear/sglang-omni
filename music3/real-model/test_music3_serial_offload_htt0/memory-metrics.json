@@ -1,0 +1,6414 @@
+{
+  "resident-eager": [
+    {
+      "time_seconds": 4864131.272408116,
+      "anonymous_rss_bytes": 1835008,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864131.47761664,
+      "anonymous_rss_bytes": 29360128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864131.68242227,
+      "anonymous_rss_bytes": 194506752,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864131.887149219,
+      "anonymous_rss_bytes": 251674624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864132.091430374,
+      "anonymous_rss_bytes": 279199744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864132.295668488,
+      "anonymous_rss_bytes": 292044800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864132.499741981,
+      "anonymous_rss_bytes": 306724864,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864132.704353319,
+      "anonymous_rss_bytes": 319569920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864132.908558472,
+      "anonymous_rss_bytes": 325074944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642908160
+    },
+    {
+      "time_seconds": 4864133.125134016,
+      "anonymous_rss_bytes": 325074944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864133.329157368,
+      "anonymous_rss_bytes": 337920000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864133.533060443,
+      "anonymous_rss_bytes": 343134208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864133.737419661,
+      "anonymous_rss_bytes": 346804224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864133.940969705,
+      "anonymous_rss_bytes": 348639232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864134.145082073,
+      "anonymous_rss_bytes": 348639232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864134.34877297,
+      "anonymous_rss_bytes": 354144256,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864134.5527082,
+      "anonymous_rss_bytes": 357814272,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864134.782558379,
+      "anonymous_rss_bytes": 359649280,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864134.985622256,
+      "anonymous_rss_bytes": 377999360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864135.197973923,
+      "anonymous_rss_bytes": 390844416,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864135.414073147,
+      "anonymous_rss_bytes": 398184448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864135.691018907,
+      "anonymous_rss_bytes": 414699520,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864135.895397546,
+      "anonymous_rss_bytes": 423874560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864136.184089065,
+      "anonymous_rss_bytes": 449564672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864136.395444801,
+      "anonymous_rss_bytes": 470581248,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864136.683273886,
+      "anonymous_rss_bytes": 493854720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864136.911907531,
+      "anonymous_rss_bytes": 506699776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864137.118703588,
+      "anonymous_rss_bytes": 528719872,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864137.322883161,
+      "anonymous_rss_bytes": 545234944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864137.612879866,
+      "anonymous_rss_bytes": 561750016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864137.816291265,
+      "anonymous_rss_bytes": 565420032,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864138.019546931,
+      "anonymous_rss_bytes": 567255040,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864138.223401896,
+      "anonymous_rss_bytes": 580100096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864138.428072466,
+      "anonymous_rss_bytes": 580100096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864138.683498622,
+      "anonymous_rss_bytes": 614965248,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864138.894252368,
+      "anonymous_rss_bytes": 633315328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864139.187704967,
+      "anonymous_rss_bytes": 640655360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864139.394196799,
+      "anonymous_rss_bytes": 660840448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864139.600623694,
+      "anonymous_rss_bytes": 673685504,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864139.805416803,
+      "anonymous_rss_bytes": 693870592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864140.083623678,
+      "anonymous_rss_bytes": 704880640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864140.301051261,
+      "anonymous_rss_bytes": 712220672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864140.583926511,
+      "anonymous_rss_bytes": 736075776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864140.792984352,
+      "anonymous_rss_bytes": 736075776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864140.999067926,
+      "anonymous_rss_bytes": 737910784,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864141.204490054,
+      "anonymous_rss_bytes": 747085824,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864141.411671726,
+      "anonymous_rss_bytes": 758095872,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864141.658803194,
+      "anonymous_rss_bytes": 769105920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864141.863007082,
+      "anonymous_rss_bytes": 802201600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864142.06845258,
+      "anonymous_rss_bytes": 894492672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864142.274730765,
+      "anonymous_rss_bytes": 997167104,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864142.480632987,
+      "anonymous_rss_bytes": 1059872768,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864142.686355486,
+      "anonymous_rss_bytes": 1083727872,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864142.913204671,
+      "anonymous_rss_bytes": 1100242944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864143.119536032,
+      "anonymous_rss_bytes": 1116758016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864143.327651798,
+      "anonymous_rss_bytes": 1129603072,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864143.533288842,
+      "anonymous_rss_bytes": 1133273088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864143.746657575,
+      "anonymous_rss_bytes": 1133273088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864143.951626438,
+      "anonymous_rss_bytes": 1142448128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864144.156470596,
+      "anonymous_rss_bytes": 1151516672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864144.392116434,
+      "anonymous_rss_bytes": 1155186688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864144.598351225,
+      "anonymous_rss_bytes": 1155186688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864144.804092047,
+      "anonymous_rss_bytes": 1157021696,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864145.014408732,
+      "anonymous_rss_bytes": 1162526720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864145.218970217,
+      "anonymous_rss_bytes": 1166196736,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864145.423247356,
+      "anonymous_rss_bytes": 1168031744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864145.632742158,
+      "anonymous_rss_bytes": 1188216832,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864145.838279163,
+      "anonymous_rss_bytes": 1201061888,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864146.043071359,
+      "anonymous_rss_bytes": 1213906944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864146.24820035,
+      "anonymous_rss_bytes": 1226752000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864146.453742663,
+      "anonymous_rss_bytes": 1237762048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864146.685596344,
+      "anonymous_rss_bytes": 1257947136,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864146.897614402,
+      "anonymous_rss_bytes": 1281388544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864147.102687225,
+      "anonymous_rss_bytes": 1290563584,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864147.309836224,
+      "anonymous_rss_bytes": 1312813056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864147.530819106,
+      "anonymous_rss_bytes": 1334833152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864147.738312604,
+      "anonymous_rss_bytes": 1351348224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864147.943553951,
+      "anonymous_rss_bytes": 1364193280,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864148.189946619,
+      "anonymous_rss_bytes": 1390018560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864148.486557743,
+      "anonymous_rss_bytes": 1397358592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864148.693749292,
+      "anonymous_rss_bytes": 1399193600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864148.901374655,
+      "anonymous_rss_bytes": 1412038656,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864149.108805913,
+      "anonymous_rss_bytes": 1432223744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864149.321752879,
+      "anonymous_rss_bytes": 1454243840,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864149.527125024,
+      "anonymous_rss_bytes": 1472593920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864149.7334078,
+      "anonymous_rss_bytes": 1472593920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864149.938945086,
+      "anonymous_rss_bytes": 1490944000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864150.14408064,
+      "anonymous_rss_bytes": 1503789056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864150.349315136,
+      "anonymous_rss_bytes": 1525809152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864150.554523703,
+      "anonymous_rss_bytes": 1533149184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864150.784527986,
+      "anonymous_rss_bytes": 1542324224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864150.990311048,
+      "anonymous_rss_bytes": 1560674304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864151.195318135,
+      "anonymous_rss_bytes": 1579761664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864151.400544397,
+      "anonymous_rss_bytes": 1579761664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864151.605423005,
+      "anonymous_rss_bytes": 1579761664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864151.817109541,
+      "anonymous_rss_bytes": 1579761664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 665518080
+    },
+    {
+      "time_seconds": 4864152.084492742,
+      "anonymous_rss_bytes": 1579761664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 665518080
+    },
+    {
+      "time_seconds": 4864152.384390819,
+      "anonymous_rss_bytes": 1581596672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 665845760
+    },
+    {
+      "time_seconds": 4864152.591117095,
+      "anonymous_rss_bytes": 1581596672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 666042368
+    },
+    {
+      "time_seconds": 4864152.896614867,
+      "anonymous_rss_bytes": 1581596672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 666042368
+    },
+    {
+      "time_seconds": 4864153.184764961,
+      "anonymous_rss_bytes": 1581596672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 666042368
+    },
+    {
+      "time_seconds": 4864153.396328532,
+      "anonymous_rss_bytes": 1581596672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 666304512
+    },
+    {
+      "time_seconds": 4864153.602316491,
+      "anonymous_rss_bytes": 1583431680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 703528960
+    },
+    {
+      "time_seconds": 4864153.808619519,
+      "anonymous_rss_bytes": 1595777024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1217658880
+    },
+    {
+      "time_seconds": 4864154.084802327,
+      "anonymous_rss_bytes": 1603117056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1217921024
+    },
+    {
+      "time_seconds": 4864154.29392765,
+      "anonymous_rss_bytes": 1602580480,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1238892544
+    },
+    {
+      "time_seconds": 4864154.499718633,
+      "anonymous_rss_bytes": 1602990080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1316487168
+    },
+    {
+      "time_seconds": 4864154.709484262,
+      "anonymous_rss_bytes": 1602990080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1750597632
+    },
+    {
+      "time_seconds": 4864154.914567298,
+      "anonymous_rss_bytes": 1610330112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864155.162517317,
+      "anonymous_rss_bytes": 1621340160,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864155.366836975,
+      "anonymous_rss_bytes": 1628680192,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864155.572733434,
+      "anonymous_rss_bytes": 1639690240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864155.783923577,
+      "anonymous_rss_bytes": 1650700288,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864155.988926247,
+      "anonymous_rss_bytes": 1661710336,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864156.194245678,
+      "anonymous_rss_bytes": 1661710336,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864156.709596051,
+      "anonymous_rss_bytes": 1672720384,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864156.915953857,
+      "anonymous_rss_bytes": 1686327296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864157.123870297,
+      "anonymous_rss_bytes": 1689997312,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864157.328008979,
+      "anonymous_rss_bytes": 1689997312,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864157.539517093,
+      "anonymous_rss_bytes": 1701007360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864157.891357786,
+      "anonymous_rss_bytes": 1712017408,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864158.096402647,
+      "anonymous_rss_bytes": 1721192448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864158.30351768,
+      "anonymous_rss_bytes": 1721192448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864158.585225073,
+      "anonymous_rss_bytes": 1724862464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864158.791639591,
+      "anonymous_rss_bytes": 1739542528,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864158.996871211,
+      "anonymous_rss_bytes": 1741377536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864159.202062562,
+      "anonymous_rss_bytes": 1741377536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864159.407283164,
+      "anonymous_rss_bytes": 1746882560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864159.612331742,
+      "anonymous_rss_bytes": 1765232640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864159.817711339,
+      "anonymous_rss_bytes": 1765232640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864160.089551618,
+      "anonymous_rss_bytes": 1767067648,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864160.295774057,
+      "anonymous_rss_bytes": 1770737664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864160.503248878,
+      "anonymous_rss_bytes": 1776242688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864160.78555772,
+      "anonymous_rss_bytes": 1779912704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864160.993469845,
+      "anonymous_rss_bytes": 1785417728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864161.217723616,
+      "anonymous_rss_bytes": 1790922752,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864161.462516268,
+      "anonymous_rss_bytes": 1807437824,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864161.682463458,
+      "anonymous_rss_bytes": 1823952896,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864161.984513697,
+      "anonymous_rss_bytes": 1825787904,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864162.19541723,
+      "anonymous_rss_bytes": 1829457920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864162.401411929,
+      "anonymous_rss_bytes": 1838632960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864162.685841565,
+      "anonymous_rss_bytes": 1838632960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864162.892965355,
+      "anonymous_rss_bytes": 1838632960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864163.09857312,
+      "anonymous_rss_bytes": 1842302976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864163.304501948,
+      "anonymous_rss_bytes": 1845972992,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864163.509807613,
+      "anonymous_rss_bytes": 1847808000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864163.715384729,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864163.920740753,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864164.126715764,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864164.385201526,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864164.591114709,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864164.797115067,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864165.003100999,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864165.213819847,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864165.490154732,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864165.708879855,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864165.918034015,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864166.124044475,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864166.330052633,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864166.535753159,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864166.741402536,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864166.947194973,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864167.152987357,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864167.35879909,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864167.564712446,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864167.770648246,
+      "anonymous_rss_bytes": 1958281216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864167.976635897,
+      "anonymous_rss_bytes": 1960116224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864168.182207091,
+      "anonymous_rss_bytes": 1960116224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864168.388525155,
+      "anonymous_rss_bytes": 1960116224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864168.594308395,
+      "anonymous_rss_bytes": 1969291264,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864168.79982288,
+      "anonymous_rss_bytes": 1969291264,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864169.005287948,
+      "anonymous_rss_bytes": 2148761600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22921805824
+    },
+    {
+      "time_seconds": 4864169.210114688,
+      "anonymous_rss_bytes": 2165809152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864169.415599352,
+      "anonymous_rss_bytes": 2371338240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864169.621041893,
+      "anonymous_rss_bytes": 2576875520,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864169.82644869,
+      "anonymous_rss_bytes": 2780311552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864170.031750399,
+      "anonymous_rss_bytes": 2983755776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864170.237133818,
+      "anonymous_rss_bytes": 3187204096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864170.442472007,
+      "anonymous_rss_bytes": 3392720896,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864170.647674711,
+      "anonymous_rss_bytes": 3594067968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864170.852724316,
+      "anonymous_rss_bytes": 3797516288,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864171.057765874,
+      "anonymous_rss_bytes": 4003033088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864171.263947461,
+      "anonymous_rss_bytes": 4208574464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864171.469174393,
+      "anonymous_rss_bytes": 4411969536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22980526080
+    },
+    {
+      "time_seconds": 4864171.674876614,
+      "anonymous_rss_bytes": 3742945280,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 23399956480
+    },
+    {
+      "time_seconds": 4864171.880560349,
+      "anonymous_rss_bytes": 3004723200,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 23735500800
+    },
+    {
+      "time_seconds": 4864172.086303006,
+      "anonymous_rss_bytes": 2075197440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24121376768
+    },
+    {
+      "time_seconds": 4864172.291993743,
+      "anonymous_rss_bytes": 2012282880,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864172.497806378,
+      "anonymous_rss_bytes": 2010279936,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864172.703678805,
+      "anonymous_rss_bytes": 2064769024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864172.909510388,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24484184064
+    },
+    {
+      "time_seconds": 4864173.115367359,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 25409028096
+    },
+    {
+      "time_seconds": 4864173.322184658,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 26482769920
+    },
+    {
+      "time_seconds": 4864173.527861126,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 27439071232
+    },
+    {
+      "time_seconds": 4864173.733494199,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 28244377600
+    },
+    {
+      "time_seconds": 4864173.939051489,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 29167124480
+    },
+    {
+      "time_seconds": 4864174.14472083,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 30123425792
+    },
+    {
+      "time_seconds": 4864174.350311373,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 31065047040
+    },
+    {
+      "time_seconds": 4864174.556065073,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 32122011648
+    },
+    {
+      "time_seconds": 4864174.761924795,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33078312960
+    },
+    {
+      "time_seconds": 4864174.969495107,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33950728192
+    },
+    {
+      "time_seconds": 4864175.175473735,
+      "anonymous_rss_bytes": 2080362496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33990574080
+    },
+    {
+      "time_seconds": 4864175.381586937,
+      "anonymous_rss_bytes": 2082197504,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33990574080
+    },
+    {
+      "time_seconds": 4864175.587752818,
+      "anonymous_rss_bytes": 2082197504,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34181414912
+    },
+    {
+      "time_seconds": 4864175.793792514,
+      "anonymous_rss_bytes": 2084032512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34328215552
+    },
+    {
+      "time_seconds": 4864175.999443083,
+      "anonymous_rss_bytes": 2084032512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34328215552
+    },
+    {
+      "time_seconds": 4864176.205177894,
+      "anonymous_rss_bytes": 2084032512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34328215552
+    },
+    {
+      "time_seconds": 4864176.412522487,
+      "anonymous_rss_bytes": 2095042560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34328215552
+    },
+    {
+      "time_seconds": 4864176.618372917,
+      "anonymous_rss_bytes": 2110603264,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34328215552
+    },
+    {
+      "time_seconds": 4864176.826310915,
+      "anonymous_rss_bytes": 2158002176,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864177.033981579,
+      "anonymous_rss_bytes": 2188378112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864177.24160964,
+      "anonymous_rss_bytes": 2234970112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864177.449012696,
+      "anonymous_rss_bytes": 2183811072,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864177.656219854,
+      "anonymous_rss_bytes": 2291851264,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864177.863440586,
+      "anonymous_rss_bytes": 2354765824,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864178.070789473,
+      "anonymous_rss_bytes": 2451234816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864178.278007732,
+      "anonymous_rss_bytes": 2583343104,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864178.485253198,
+      "anonymous_rss_bytes": 2273464320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34332409856
+    },
+    {
+      "time_seconds": 4864178.690709246,
+      "anonymous_rss_bytes": 2146734080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864178.896045888,
+      "anonymous_rss_bytes": 2148569088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864179.104125098,
+      "anonymous_rss_bytes": 2172760064,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864179.312171723,
+      "anonymous_rss_bytes": 2166902784,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864179.519841207,
+      "anonymous_rss_bytes": 2326200320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864179.727562304,
+      "anonymous_rss_bytes": 2394095616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864179.935134552,
+      "anonymous_rss_bytes": 2454650880,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864180.142834377,
+      "anonymous_rss_bytes": 2511536128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864180.350602202,
+      "anonymous_rss_bytes": 2548236288,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864180.559208926,
+      "anonymous_rss_bytes": 2573926400,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864180.767332228,
+      "anonymous_rss_bytes": 2594111488,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864180.975150867,
+      "anonymous_rss_bytes": 2595946496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864181.182857981,
+      "anonymous_rss_bytes": 2232877056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864181.390525394,
+      "anonymous_rss_bytes": 2327298048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864181.600099956,
+      "anonymous_rss_bytes": 2411212800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864181.807787672,
+      "anonymous_rss_bytes": 2446946304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864182.015483153,
+      "anonymous_rss_bytes": 2491006976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864182.223146505,
+      "anonymous_rss_bytes": 2328215552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864182.43102754,
+      "anonymous_rss_bytes": 2188951552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864182.638816117,
+      "anonymous_rss_bytes": 2233536512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864182.84669299,
+      "anonymous_rss_bytes": 2272641024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864183.055135553,
+      "anonymous_rss_bytes": 2309406720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864183.263375295,
+      "anonymous_rss_bytes": 2345721856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864183.471625402,
+      "anonymous_rss_bytes": 2373795840,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864183.680141888,
+      "anonymous_rss_bytes": 2384973824,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864183.888757824,
+      "anonymous_rss_bytes": 2390568960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864184.097147483,
+      "anonymous_rss_bytes": 2397577216,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864184.305444312,
+      "anonymous_rss_bytes": 2399686656,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864184.513914182,
+      "anonymous_rss_bytes": 2411884544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864184.722017569,
+      "anonymous_rss_bytes": 2416742400,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864184.934980502,
+      "anonymous_rss_bytes": 2425671680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864185.212514146,
+      "anonymous_rss_bytes": 2435518464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864185.433867523,
+      "anonymous_rss_bytes": 2162741248,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864185.639594627,
+      "anonymous_rss_bytes": 2148569088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864185.847837521,
+      "anonymous_rss_bytes": 2187534336,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864186.056155065,
+      "anonymous_rss_bytes": 2176397312,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864186.264301016,
+      "anonymous_rss_bytes": 2339045376,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864186.472289465,
+      "anonymous_rss_bytes": 2405105664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864186.680126877,
+      "anonymous_rss_bytes": 2465660928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864186.888059595,
+      "anonymous_rss_bytes": 2524381184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864187.095854089,
+      "anonymous_rss_bytes": 2550071296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864187.303544733,
+      "anonymous_rss_bytes": 2586771456,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864187.51139409,
+      "anonymous_rss_bytes": 2594111488,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864187.719364387,
+      "anonymous_rss_bytes": 2163126272,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864187.927277572,
+      "anonymous_rss_bytes": 2266456064,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864188.135258473,
+      "anonymous_rss_bytes": 2356666368,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864188.342905455,
+      "anonymous_rss_bytes": 2421710848,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864188.550503233,
+      "anonymous_rss_bytes": 2470043648,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864188.758089251,
+      "anonymous_rss_bytes": 2522492928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864188.966121417,
+      "anonymous_rss_bytes": 2177155072,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864189.174236688,
+      "anonymous_rss_bytes": 2226167808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864189.382551369,
+      "anonymous_rss_bytes": 2265927680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864189.590709586,
+      "anonymous_rss_bytes": 2303062016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864189.798890891,
+      "anonymous_rss_bytes": 2341498880,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864190.006744308,
+      "anonymous_rss_bytes": 2371670016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864190.214832465,
+      "anonymous_rss_bytes": 2384318464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864190.4228356,
+      "anonymous_rss_bytes": 2389520384,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864190.630583225,
+      "anonymous_rss_bytes": 2395164672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864190.887175791,
+      "anonymous_rss_bytes": 2399383552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864191.095242581,
+      "anonymous_rss_bytes": 2407534592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864191.303158748,
+      "anonymous_rss_bytes": 2416750592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864191.508361515,
+      "anonymous_rss_bytes": 2148569088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864191.715964179,
+      "anonymous_rss_bytes": 2155159552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864191.923599129,
+      "anonymous_rss_bytes": 2202820608,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864192.131276634,
+      "anonymous_rss_bytes": 2260758528,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864192.338652552,
+      "anonymous_rss_bytes": 2220265472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864192.545723658,
+      "anonymous_rss_bytes": 2325192704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864192.752743527,
+      "anonymous_rss_bytes": 2383896576,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864192.959901873,
+      "anonymous_rss_bytes": 2509725696,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864193.166777158,
+      "anonymous_rss_bytes": 2608373760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864193.373878716,
+      "anonymous_rss_bytes": 2163249152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864193.581362538,
+      "anonymous_rss_bytes": 2195988480,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864193.789282799,
+      "anonymous_rss_bytes": 2244730880,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864193.997081207,
+      "anonymous_rss_bytes": 2302103552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864194.204350568,
+      "anonymous_rss_bytes": 2277416960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864194.411578509,
+      "anonymous_rss_bytes": 2365513728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864194.618754262,
+      "anonymous_rss_bytes": 2436816896,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864194.826003357,
+      "anonymous_rss_bytes": 2556350464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864195.033389513,
+      "anonymous_rss_bytes": 2646593536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864195.241997355,
+      "anonymous_rss_bytes": 2197553152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864195.450294613,
+      "anonymous_rss_bytes": 2196000768,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864195.658587133,
+      "anonymous_rss_bytes": 2191335424,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864195.866439935,
+      "anonymous_rss_bytes": 2184708096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864196.074882106,
+      "anonymous_rss_bytes": 2393673728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864196.282951157,
+      "anonymous_rss_bytes": 2459734016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864196.49076726,
+      "anonymous_rss_bytes": 2512949248,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864196.698991657,
+      "anonymous_rss_bytes": 2575339520,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864196.906677199,
+      "anonymous_rss_bytes": 2595524608,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864197.114374229,
+      "anonymous_rss_bytes": 2626719744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864197.322806256,
+      "anonymous_rss_bytes": 2628554752,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864197.530674541,
+      "anonymous_rss_bytes": 2221785088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864197.738590772,
+      "anonymous_rss_bytes": 2321453056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864197.946532026,
+      "anonymous_rss_bytes": 2405384192,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864198.15438274,
+      "anonymous_rss_bytes": 2462060544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864198.362200294,
+      "anonymous_rss_bytes": 2510376960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864198.569968923,
+      "anonymous_rss_bytes": 2560716800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864198.777652124,
+      "anonymous_rss_bytes": 2371825664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864198.985243877,
+      "anonymous_rss_bytes": 2201223168,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864199.19349049,
+      "anonymous_rss_bytes": 2229743616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864199.401772291,
+      "anonymous_rss_bytes": 2274193408,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864199.610174384,
+      "anonymous_rss_bytes": 2311176192,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864199.818398034,
+      "anonymous_rss_bytes": 2347884544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864200.026808012,
+      "anonymous_rss_bytes": 2384203776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864200.23530617,
+      "anonymous_rss_bytes": 2412703744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864200.443604208,
+      "anonymous_rss_bytes": 2430156800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864200.651842937,
+      "anonymous_rss_bytes": 2442563584,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864200.859704734,
+      "anonymous_rss_bytes": 2445516800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864201.067028317,
+      "anonymous_rss_bytes": 2449797120,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864201.27406907,
+      "anonymous_rss_bytes": 2454089728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864201.481663727,
+      "anonymous_rss_bytes": 2458341376,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864201.689716071,
+      "anonymous_rss_bytes": 2465316864,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864201.897447028,
+      "anonymous_rss_bytes": 2469588992,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864202.105148645,
+      "anonymous_rss_bytes": 2476580864,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864202.313605429,
+      "anonymous_rss_bytes": 2482528256,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864202.522195292,
+      "anonymous_rss_bytes": 2484637696,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864202.729608143,
+      "anonymous_rss_bytes": 2188378112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34334507008
+    },
+    {
+      "time_seconds": 4864202.934550391,
+      "anonymous_rss_bytes": 2186543104,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864203.141636071,
+      "anonymous_rss_bytes": 2213490688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864203.349066485,
+      "anonymous_rss_bytes": 2272665600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864203.556079223,
+      "anonymous_rss_bytes": 2221518848,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864203.763109583,
+      "anonymous_rss_bytes": 2333806592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864203.970126678,
+      "anonymous_rss_bytes": 2398818304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864204.177428973,
+      "anonymous_rss_bytes": 2495287296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864204.384981706,
+      "anonymous_rss_bytes": 2629505024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864204.592414061,
+      "anonymous_rss_bytes": 2326253568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864204.799266079,
+      "anonymous_rss_bytes": 2204893184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864205.004265379,
+      "anonymous_rss_bytes": 2252308480,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864205.209160558,
+      "anonymous_rss_bytes": 2336051200,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864205.414601054,
+      "anonymous_rss_bytes": 2366763008,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864205.620079394,
+      "anonymous_rss_bytes": 2523934720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864205.826053342,
+      "anonymous_rss_bytes": 2590306304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864206.031977612,
+      "anonymous_rss_bytes": 2621501440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864206.238086616,
+      "anonymous_rss_bytes": 2649026560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864206.446177131,
+      "anonymous_rss_bytes": 2709417984,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864206.654506669,
+      "anonymous_rss_bytes": 2791223296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864206.862383696,
+      "anonymous_rss_bytes": 2752851968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864207.070342482,
+      "anonymous_rss_bytes": 2885226496,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864207.278118229,
+      "anonymous_rss_bytes": 2963255296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864207.486449553,
+      "anonymous_rss_bytes": 3062530048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864207.694671442,
+      "anonymous_rss_bytes": 3233714176,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864207.902786863,
+      "anonymous_rss_bytes": 2934312960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864208.11118345,
+      "anonymous_rss_bytes": 2814648320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864208.321699585,
+      "anonymous_rss_bytes": 4517404672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864208.532053639,
+      "anonymous_rss_bytes": 4573798400,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864208.741623176,
+      "anonymous_rss_bytes": 4563787776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864208.951224453,
+      "anonymous_rss_bytes": 4630896640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864209.160656177,
+      "anonymous_rss_bytes": 4721070080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864209.370067319,
+      "anonymous_rss_bytes": 4863655936,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864209.579573447,
+      "anonymous_rss_bytes": 4574793728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864209.790364115,
+      "anonymous_rss_bytes": 4457648128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864210.000829384,
+      "anonymous_rss_bytes": 4507488256,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864210.21158997,
+      "anonymous_rss_bytes": 4566102016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864210.42141651,
+      "anonymous_rss_bytes": 4526972928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864210.631042714,
+      "anonymous_rss_bytes": 4631896064,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864210.840683627,
+      "anonymous_rss_bytes": 4692713472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864211.049912479,
+      "anonymous_rss_bytes": 4814336000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864211.259672552,
+      "anonymous_rss_bytes": 4913025024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864211.468359276,
+      "anonymous_rss_bytes": 4453224448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864211.676359977,
+      "anonymous_rss_bytes": 4468121600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864211.884178781,
+      "anonymous_rss_bytes": 4471791616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864212.092299923,
+      "anonymous_rss_bytes": 4471791616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864212.29995174,
+      "anonymous_rss_bytes": 4471791616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864212.508169619,
+      "anonymous_rss_bytes": 4493811712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864212.718314906,
+      "anonymous_rss_bytes": 4508422144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864212.928582859,
+      "anonymous_rss_bytes": 4508368896,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864213.138168058,
+      "anonymous_rss_bytes": 4519571456,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864213.347621619,
+      "anonymous_rss_bytes": 4722475008,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864213.557243813,
+      "anonymous_rss_bytes": 4788535296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864213.766912335,
+      "anonymous_rss_bytes": 4845420544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864213.976461926,
+      "anonymous_rss_bytes": 4893130752,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864214.186027556,
+      "anonymous_rss_bytes": 4920655872,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864214.395985569,
+      "anonymous_rss_bytes": 4933500928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864214.605729006,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864214.817141315,
+      "anonymous_rss_bytes": 4606607360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864215.026666121,
+      "anonymous_rss_bytes": 4696825856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864215.236227976,
+      "anonymous_rss_bytes": 4766064640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864215.445713816,
+      "anonymous_rss_bytes": 4812308480,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864215.655464957,
+      "anonymous_rss_bytes": 4852162560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864215.865422362,
+      "anonymous_rss_bytes": 4548362240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864216.075407868,
+      "anonymous_rss_bytes": 4590764032,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864216.285572963,
+      "anonymous_rss_bytes": 4629696512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864216.495645022,
+      "anonymous_rss_bytes": 4668461056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864216.705710847,
+      "anonymous_rss_bytes": 4702703616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864216.915650295,
+      "anonymous_rss_bytes": 4718788608,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864217.127260422,
+      "anonymous_rss_bytes": 4725436416,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864217.336855761,
+      "anonymous_rss_bytes": 4732653568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864217.546575543,
+      "anonymous_rss_bytes": 4741275648,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864217.756559449,
+      "anonymous_rss_bytes": 4745605120,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864217.963979487,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864218.173868087,
+      "anonymous_rss_bytes": 4508409856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864218.383862134,
+      "anonymous_rss_bytes": 4573691904,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864218.593904863,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864218.803429149,
+      "anonymous_rss_bytes": 4621312000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864219.012861571,
+      "anonymous_rss_bytes": 4688412672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864219.222349775,
+      "anonymous_rss_bytes": 4778590208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864219.431828922,
+      "anonymous_rss_bytes": 4923293696,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864219.641361087,
+      "anonymous_rss_bytes": 4628127744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864219.848999265,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864220.056171267,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864220.263585829,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864220.470749742,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864220.677691582,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864220.88456754,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864221.091611223,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864221.298427311,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864221.505492086,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864221.712512662,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864221.919582109,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864222.126459663,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864222.333248237,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864222.539764163,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864222.745906431,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864222.95178263,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864223.15786112,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864223.364030402,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864223.5708291,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864223.777317648,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864223.983990886,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864224.191073139,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864224.397868349,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864224.604362005,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864224.810701717,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34336604160
+    },
+    {
+      "time_seconds": 4864225.016866799,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864225.223029429,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864225.429991402,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864225.636862252,
+      "anonymous_rss_bytes": 4497129472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864225.843866255,
+      "anonymous_rss_bytes": 4519112704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864226.050797347,
+      "anonymous_rss_bytes": 4524617728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864226.25767892,
+      "anonymous_rss_bytes": 4535627776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34338701312
+    },
+    {
+      "time_seconds": 4864226.46499365,
+      "anonymous_rss_bytes": 4602572800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864226.671900429,
+      "anonymous_rss_bytes": 4611747840,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864226.878472838,
+      "anonymous_rss_bytes": 4613582848,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864227.084934054,
+      "anonymous_rss_bytes": 4615417856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864227.293299585,
+      "anonymous_rss_bytes": 4615417856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864227.501327742,
+      "anonymous_rss_bytes": 4630097920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864227.708611204,
+      "anonymous_rss_bytes": 4620922880,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864227.916434474,
+      "anonymous_rss_bytes": 4641107968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34407907328
+    },
+    {
+      "time_seconds": 4864228.124006585,
+      "anonymous_rss_bytes": 4640980992,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34439364608
+    },
+    {
+      "time_seconds": 4864228.331223479,
+      "anonymous_rss_bytes": 4640980992,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34439364608
+    },
+    {
+      "time_seconds": 4864228.538175726,
+      "anonymous_rss_bytes": 4651991040,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34439364608
+    },
+    {
+      "time_seconds": 4864228.749406736,
+      "anonymous_rss_bytes": 4670341120,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34439364608
+    },
+    {
+      "time_seconds": 4864228.95667229,
+      "anonymous_rss_bytes": 4682096640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34525347840
+    },
+    {
+      "time_seconds": 4864229.163073922,
+      "anonymous_rss_bytes": 4687601664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34525347840
+    },
+    {
+      "time_seconds": 4864229.37049547,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34525347840
+    },
+    {
+      "time_seconds": 4864229.578286513,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864229.785676628,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864229.992823032,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864230.199759392,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864230.406161784,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864230.612447677,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864230.819267935,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864231.025602298,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864231.231763482,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864231.437906379,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864231.645487955,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864231.852281914,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864232.058748943,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864232.265213462,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864232.471713178,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864232.67844807,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864232.884728901,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34571485184
+    },
+    {
+      "time_seconds": 4864233.090966464,
+      "anonymous_rss_bytes": 4698611712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 35076898816
+    },
+    {
+      "time_seconds": 4864233.297925688,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864233.504569336,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864233.711616865,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864233.918356663,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864234.125324602,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864234.332151171,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864234.538877859,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864234.745197221,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864234.952973893,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864235.161510409,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864235.367897236,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864235.633844751,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864235.886505252,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864236.093249592,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864236.300450546,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864236.585678175,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864236.800267446,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864237.01663881,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864237.22360262,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864237.470143425,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864237.679566365,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864237.903887176,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864238.185578813,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864238.393630757,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864238.600233162,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864238.886193888,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864239.095283239,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297506816
+    },
+    {
+      "time_seconds": 4864239.302618009,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864239.551209147,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864239.759970895,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864239.967825951,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864240.175124736,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864240.381844555,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864240.588807676,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864240.79545562,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864241.001626198,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864241.208170096,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864241.414482367,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864241.621160258,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864241.828072495,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864242.0348375,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864242.241530755,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864242.44834878,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864242.654906952,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864242.861098629,
+      "anonymous_rss_bytes": 4748279808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864243.067677446,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864243.274592305,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864243.481328586,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864243.688838561,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864243.895715405,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864244.103083998,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864244.309850724,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864244.516136464,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864244.722480217,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864244.929195064,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864245.135370098,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864245.34154625,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864245.547799229,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864245.7540951,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864245.960722048,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864246.167878434,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864246.374778101,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864246.581436304,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864246.787883524,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864246.993935107,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864247.199946356,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864247.406402317,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864247.613029168,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864247.819581616,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864248.025989182,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864248.232151787,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864248.438207187,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864248.644385532,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864248.850339829,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864249.056409017,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864249.262880624,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864249.469561598,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36297441280
+    },
+    {
+      "time_seconds": 4864249.676403766,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864249.883640606,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864250.092520923,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864250.298965443,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864250.505221024,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864250.71143478,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864250.91748824,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864251.123440923,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864251.329367525,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36299538432
+    },
+    {
+      "time_seconds": 4864251.535902987,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864251.743166482,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864251.949982191,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864252.156381687,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864252.363165754,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864252.569443385,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864252.775492572,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864252.981606614,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864253.187686969,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36301635584
+    },
+    {
+      "time_seconds": 4864253.394103885,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864253.601298594,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864253.808170778,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864254.014870694,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864254.221755002,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864254.428519706,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864254.634997395,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864254.841214787,
+      "anonymous_rss_bytes": 4750114816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864255.047787858,
+      "anonymous_rss_bytes": 4783104000,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864255.254306408,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864255.460985966,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864255.667909645,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864255.874823271,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864256.081822879,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864256.288615556,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864256.49508804,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864256.701521566,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864256.907841954,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864257.114190702,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864257.320478439,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864257.527302842,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864257.73393426,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864257.940554998,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864258.14711355,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864258.353757391,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864258.560255916,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864258.766638195,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864258.972833293,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864259.17892069,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864259.385155662,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864259.592102661,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864259.800092463,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864260.006951131,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864260.214005652,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864260.42073132,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36303732736
+    },
+    {
+      "time_seconds": 4864260.627243418,
+      "anonymous_rss_bytes": 4755836928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36779786240
+    },
+    {
+      "time_seconds": 4864260.833820597,
+      "anonymous_rss_bytes": 4766281728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864261.040214124,
+      "anonymous_rss_bytes": 4766281728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864261.246574221,
+      "anonymous_rss_bytes": 4766281728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864261.452873199,
+      "anonymous_rss_bytes": 4766281728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864261.659225632,
+      "anonymous_rss_bytes": 4766281728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864261.866481719,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864262.073346345,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864262.280216163,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864262.487087583,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864262.693249968,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864262.900318937,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864263.106747725,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864263.312995375,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864263.519366298,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864263.725786918,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864263.932495747,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864264.138964988,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864264.345465911,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864264.552110593,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864264.758330035,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864264.964691878,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864265.17092705,
+      "anonymous_rss_bytes": 4776050688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864265.378164452,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864265.585890684,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864265.793040653,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864265.999912848,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864266.206646073,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864266.413408972,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864266.61985492,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864266.826126922,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864267.032334413,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864267.240089321,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864267.446280098,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864267.652729839,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864267.859489399,
+      "anonymous_rss_bytes": 4788895744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864268.067133167,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864268.274764615,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864268.481499616,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864268.688967497,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864268.895614354,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864269.101760622,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864269.307844,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864269.51410611,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864269.720630395,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864269.927082356,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864270.133340229,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864270.339739872,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864270.546305207,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864270.753284111,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864270.960271912,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864271.18562928,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864271.391960523,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864271.598966373,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864271.805617026,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864272.012590962,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864272.219260707,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864272.425869325,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864272.632205011,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864272.838485063,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864273.044573792,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864273.250828483,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864273.4570198,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864273.663190369,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864273.869468948,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864274.075956327,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864274.282566313,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864274.488747892,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864274.694860335,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864274.900843195,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864275.10681094,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864275.312842832,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864275.519098984,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864275.725336789,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864275.931781672,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864276.139592999,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38679805952
+    },
+    {
+      "time_seconds": 4864276.347275297,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864276.55413882,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864276.760646718,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864276.967207937,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864277.173768674,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864277.380364147,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864277.587332358,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864277.793901809,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864278.000457682,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864278.207165438,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864278.413822848,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864278.620601846,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864278.827291853,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864279.033639319,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864279.240084926,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864279.446809704,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864279.653636629,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864279.86046032,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864280.067162423,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864280.274055817,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864280.480873943,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864280.687399064,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864280.894289145,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864281.101409768,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864281.308619144,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864281.515982166,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864281.7228594,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864281.929787005,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864282.136771918,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864282.343667371,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864282.549999069,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864282.756297412,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864282.962654308,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864283.168941226,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864283.375381767,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864283.582191933,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864283.788768965,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864283.995472597,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864284.20230186,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864284.40916884,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864284.615860001,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864284.822194436,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864285.02839109,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864285.234887175,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864285.441730041,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864285.648163951,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864285.854576301,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864286.061194735,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864286.2679309,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864286.474770467,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864286.683350232,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864286.890898386,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864287.096914785,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864287.303571229,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864287.510270121,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864287.71672602,
+      "anonymous_rss_bytes": 4794929152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864287.922706765,
+      "anonymous_rss_bytes": 835825664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38681903104
+    },
+    {
+      "time_seconds": 4864288.127376815,
+      "anonymous_rss_bytes": 7340032,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    }
+  ],
+  "resident-accelerated": [
+    {
+      "time_seconds": 4864288.281712337,
+      "anonymous_rss_bytes": 1835008,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864288.485489674,
+      "anonymous_rss_bytes": 38510592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864288.690201843,
+      "anonymous_rss_bytes": 198156288,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864288.895079675,
+      "anonymous_rss_bytes": 259006464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864289.098962488,
+      "anonymous_rss_bytes": 282861568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864289.302733875,
+      "anonymous_rss_bytes": 297541632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864289.506530299,
+      "anonymous_rss_bytes": 310386688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864289.710548196,
+      "anonymous_rss_bytes": 321396736,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642842624
+    },
+    {
+      "time_seconds": 4864289.914286137,
+      "anonymous_rss_bytes": 326901760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 642908160
+    },
+    {
+      "time_seconds": 4864290.182887499,
+      "anonymous_rss_bytes": 326901760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864290.389411271,
+      "anonymous_rss_bytes": 339746816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864290.592916354,
+      "anonymous_rss_bytes": 346030080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864290.796771698,
+      "anonymous_rss_bytes": 349700096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864291.000159645,
+      "anonymous_rss_bytes": 349700096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864291.204046076,
+      "anonymous_rss_bytes": 349700096,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864291.407576051,
+      "anonymous_rss_bytes": 357040128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864291.611301312,
+      "anonymous_rss_bytes": 360710144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864291.814900798,
+      "anonymous_rss_bytes": 362545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864292.018882154,
+      "anonymous_rss_bytes": 379060224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864292.22293435,
+      "anonymous_rss_bytes": 395575296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864292.426813083,
+      "anonymous_rss_bytes": 404750336,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864292.631137865,
+      "anonymous_rss_bytes": 417595392,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864292.835175158,
+      "anonymous_rss_bytes": 428605440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864293.03929465,
+      "anonymous_rss_bytes": 448790528,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864293.24316944,
+      "anonymous_rss_bytes": 472313856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864293.446864648,
+      "anonymous_rss_bytes": 481488896,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864293.651228215,
+      "anonymous_rss_bytes": 497250304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864293.855289928,
+      "anonymous_rss_bytes": 526610432,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864294.059266224,
+      "anonymous_rss_bytes": 543125504,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864294.263257842,
+      "anonymous_rss_bytes": 557805568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864294.467342829,
+      "anonymous_rss_bytes": 568815616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864294.670763726,
+      "anonymous_rss_bytes": 570650624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864294.873902092,
+      "anonymous_rss_bytes": 572485632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864295.077326432,
+      "anonymous_rss_bytes": 585330688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864295.281591325,
+      "anonymous_rss_bytes": 598175744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864295.485683883,
+      "anonymous_rss_bytes": 623865856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864295.68968974,
+      "anonymous_rss_bytes": 640380928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864295.894082695,
+      "anonymous_rss_bytes": 645885952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864296.098419783,
+      "anonymous_rss_bytes": 660566016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864296.302643193,
+      "anonymous_rss_bytes": 675246080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864296.583171562,
+      "anonymous_rss_bytes": 699101184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864296.786946011,
+      "anonymous_rss_bytes": 708276224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864296.990648679,
+      "anonymous_rss_bytes": 715616256,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864297.19427734,
+      "anonymous_rss_bytes": 726626304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864297.39845665,
+      "anonymous_rss_bytes": 739471360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864297.602856197,
+      "anonymous_rss_bytes": 739471360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864297.807172333,
+      "anonymous_rss_bytes": 748646400,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864298.011087766,
+      "anonymous_rss_bytes": 757821440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864298.214934684,
+      "anonymous_rss_bytes": 766996480,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864298.419041335,
+      "anonymous_rss_bytes": 785068032,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864298.623602745,
+      "anonymous_rss_bytes": 810975232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864298.830841185,
+      "anonymous_rss_bytes": 963735552,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864299.036051013,
+      "anonymous_rss_bytes": 1042952192,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864299.24137465,
+      "anonymous_rss_bytes": 1072312320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864299.446380325,
+      "anonymous_rss_bytes": 1098002432,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864299.651647686,
+      "anonymous_rss_bytes": 1110847488,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864299.856334641,
+      "anonymous_rss_bytes": 1127362560,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864300.061478198,
+      "anonymous_rss_bytes": 1140207616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864300.267141252,
+      "anonymous_rss_bytes": 1154887680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864300.471877461,
+      "anonymous_rss_bytes": 1160351744,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864300.677188799,
+      "anonymous_rss_bytes": 1164021760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864300.881884343,
+      "anonymous_rss_bytes": 1164021760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864301.086773188,
+      "anonymous_rss_bytes": 1164021760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864301.291916773,
+      "anonymous_rss_bytes": 1169526784,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864301.496623111,
+      "anonymous_rss_bytes": 1173196800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864301.70132988,
+      "anonymous_rss_bytes": 1175031808,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864301.905997709,
+      "anonymous_rss_bytes": 1197051904,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864302.111447973,
+      "anonymous_rss_bytes": 1209896960,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864302.316232896,
+      "anonymous_rss_bytes": 1224577024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864302.521588151,
+      "anonymous_rss_bytes": 1237422080,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864302.726491738,
+      "anonymous_rss_bytes": 1248432128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864302.931597111,
+      "anonymous_rss_bytes": 1266782208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864303.136567283,
+      "anonymous_rss_bytes": 1289011200,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864303.341078432,
+      "anonymous_rss_bytes": 1298186240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864303.546480006,
+      "anonymous_rss_bytes": 1321021440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864303.751882765,
+      "anonymous_rss_bytes": 1343041536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864303.956958546,
+      "anonymous_rss_bytes": 1355886592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864304.162089813,
+      "anonymous_rss_bytes": 1370566656,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864304.367168654,
+      "anonymous_rss_bytes": 1392873472,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864304.571876522,
+      "anonymous_rss_bytes": 1400213504,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864304.776195891,
+      "anonymous_rss_bytes": 1402048512,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864304.980497908,
+      "anonymous_rss_bytes": 1407553536,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864305.185668913,
+      "anonymous_rss_bytes": 1418563584,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864305.39071964,
+      "anonymous_rss_bytes": 1447923712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864305.595775968,
+      "anonymous_rss_bytes": 1462603776,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864305.800862817,
+      "anonymous_rss_bytes": 1477283840,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864306.006374963,
+      "anonymous_rss_bytes": 1480953856,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864306.21162399,
+      "anonymous_rss_bytes": 1501138944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864306.416542753,
+      "anonymous_rss_bytes": 1519489024,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864306.621471991,
+      "anonymous_rss_bytes": 1534169088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864306.825925753,
+      "anonymous_rss_bytes": 1541509120,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864307.030457438,
+      "anonymous_rss_bytes": 1548849152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864307.235240442,
+      "anonymous_rss_bytes": 1567199232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    },
+    {
+      "time_seconds": 4864307.440269743,
+      "anonymous_rss_bytes": 1585573888,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 665780224
+    },
+    {
+      "time_seconds": 4864307.645618129,
+      "anonymous_rss_bytes": 1598418944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864307.851279182,
+      "anonymous_rss_bytes": 1598418944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864308.056596091,
+      "anonymous_rss_bytes": 1607593984,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864308.26155676,
+      "anonymous_rss_bytes": 1607446528,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864308.466403213,
+      "anonymous_rss_bytes": 1606914048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864308.671152465,
+      "anonymous_rss_bytes": 1606914048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864308.876228133,
+      "anonymous_rss_bytes": 1616089088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864309.081084793,
+      "anonymous_rss_bytes": 1621594112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864309.285755561,
+      "anonymous_rss_bytes": 1628934144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864309.490842417,
+      "anonymous_rss_bytes": 1638109184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864309.69581686,
+      "anonymous_rss_bytes": 1650954240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864309.901293146,
+      "anonymous_rss_bytes": 1663799296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864310.107297941,
+      "anonymous_rss_bytes": 1663799296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864310.313060392,
+      "anonymous_rss_bytes": 1667469312,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864310.518539777,
+      "anonymous_rss_bytes": 1676644352,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864310.723575615,
+      "anonymous_rss_bytes": 1687085056,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1197408256
+    },
+    {
+      "time_seconds": 4864310.928706104,
+      "anonymous_rss_bytes": 1699930112,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864311.133694049,
+      "anonymous_rss_bytes": 1709105152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864311.338631346,
+      "anonymous_rss_bytes": 1729290240,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864311.543671336,
+      "anonymous_rss_bytes": 1743970304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864311.748867115,
+      "anonymous_rss_bytes": 1754980352,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864311.954236331,
+      "anonymous_rss_bytes": 1769660416,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864312.159505098,
+      "anonymous_rss_bytes": 1780670464,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864312.364717263,
+      "anonymous_rss_bytes": 1808195584,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864312.570014962,
+      "anonymous_rss_bytes": 1817370624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864312.77534834,
+      "anonymous_rss_bytes": 1817370624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864312.980611176,
+      "anonymous_rss_bytes": 1821040640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 1293877248
+    },
+    {
+      "time_seconds": 4864313.185757343,
+      "anonymous_rss_bytes": 1930379264,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 3110010880
+    },
+    {
+      "time_seconds": 4864313.39138106,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864313.596906218,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864313.802925797,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864314.008771183,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864314.214647689,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864314.420332815,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864314.625693733,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864314.831310393,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864315.036925952,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864315.242109241,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864315.447790413,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864315.653286779,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864315.8590605,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864316.064735097,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864316.270324332,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864316.476119611,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864316.681495434,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864316.886786806,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864317.092181368,
+      "anonymous_rss_bytes": 1943224320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 18557632512
+    },
+    {
+      "time_seconds": 4864317.297491378,
+      "anonymous_rss_bytes": 1945059328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864317.503258077,
+      "anonymous_rss_bytes": 1945059328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864317.709034626,
+      "anonymous_rss_bytes": 1945059328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22860988416
+    },
+    {
+      "time_seconds": 4864317.914846202,
+      "anonymous_rss_bytes": 2074931200,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22919708672
+    },
+    {
+      "time_seconds": 4864318.120549218,
+      "anonymous_rss_bytes": 2121342976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864318.326378229,
+      "anonymous_rss_bytes": 2326892544,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864318.532362394,
+      "anonymous_rss_bytes": 2534526976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864318.737985791,
+      "anonymous_rss_bytes": 2742173696,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864318.943520854,
+      "anonymous_rss_bytes": 2949816320,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864319.149346698,
+      "anonymous_rss_bytes": 3155361792,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864319.355012901,
+      "anonymous_rss_bytes": 3363012608,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864319.560603022,
+      "anonymous_rss_bytes": 3570671616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864319.766307347,
+      "anonymous_rss_bytes": 3776241664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864319.972068461,
+      "anonymous_rss_bytes": 3983855616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864320.177963593,
+      "anonymous_rss_bytes": 4191449088,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864320.383858806,
+      "anonymous_rss_bytes": 4397043712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 22978428928
+    },
+    {
+      "time_seconds": 4864320.589716888,
+      "anonymous_rss_bytes": 3784790016,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 23397859328
+    },
+    {
+      "time_seconds": 4864320.795705179,
+      "anonymous_rss_bytes": 2759249920,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 23834066944
+    },
+    {
+      "time_seconds": 4864321.001218033,
+      "anonymous_rss_bytes": 2035548160,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24161222656
+    },
+    {
+      "time_seconds": 4864321.206705243,
+      "anonymous_rss_bytes": 1983119360,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24161222656
+    },
+    {
+      "time_seconds": 4864321.41248821,
+      "anonymous_rss_bytes": 1957949440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864321.618347583,
+      "anonymous_rss_bytes": 1957949440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864321.82363402,
+      "anonymous_rss_bytes": 1957949440,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24163319808
+    },
+    {
+      "time_seconds": 4864322.029017582,
+      "anonymous_rss_bytes": 1979490304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24167514112
+    },
+    {
+      "time_seconds": 4864322.234231926,
+      "anonymous_rss_bytes": 2045403136,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24169611264
+    },
+    {
+      "time_seconds": 4864322.439997235,
+      "anonymous_rss_bytes": 2060083200,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24177999872
+    },
+    {
+      "time_seconds": 4864322.645759494,
+      "anonymous_rss_bytes": 2065588224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864322.851342299,
+      "anonymous_rss_bytes": 2065588224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864323.056710752,
+      "anonymous_rss_bytes": 2127998976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864323.261921859,
+      "anonymous_rss_bytes": 2221232128,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864323.470201357,
+      "anonymous_rss_bytes": 2260328448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864323.676774385,
+      "anonymous_rss_bytes": 2410958848,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864323.882712779,
+      "anonymous_rss_bytes": 2471845888,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864324.088742787,
+      "anonymous_rss_bytes": 2534711296,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24175902720
+    },
+    {
+      "time_seconds": 4864324.294527297,
+      "anonymous_rss_bytes": 2665320448,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24182194176
+    },
+    {
+      "time_seconds": 4864324.500703193,
+      "anonymous_rss_bytes": 2694627328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 24182194176
+    },
+    {
+      "time_seconds": 4864324.70666511,
+      "anonymous_rss_bytes": 2716647424,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 25042026496
+    },
+    {
+      "time_seconds": 4864324.912305851,
+      "anonymous_rss_bytes": 2740502528,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 25981550592
+    },
+    {
+      "time_seconds": 4864325.117909243,
+      "anonymous_rss_bytes": 2755182592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 26988183552
+    },
+    {
+      "time_seconds": 4864325.323475812,
+      "anonymous_rss_bytes": 2767970304,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 27726381056
+    },
+    {
+      "time_seconds": 4864325.529563656,
+      "anonymous_rss_bytes": 2782650368,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 28598796288
+    },
+    {
+      "time_seconds": 4864325.735566426,
+      "anonymous_rss_bytes": 2788155392,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 29454434304
+    },
+    {
+      "time_seconds": 4864325.941257164,
+      "anonymous_rss_bytes": 2806087680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 30412832768
+    },
+    {
+      "time_seconds": 4864326.146941528,
+      "anonymous_rss_bytes": 2806087680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 31486574592
+    },
+    {
+      "time_seconds": 4864326.354422118,
+      "anonymous_rss_bytes": 4448509952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 32560316416
+    },
+    {
+      "time_seconds": 4864326.562072624,
+      "anonymous_rss_bytes": 4448509952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33097187328
+    },
+    {
+      "time_seconds": 4864326.769792142,
+      "anonymous_rss_bytes": 4448509952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 33902493696
+    },
+    {
+      "time_seconds": 4864326.977246469,
+      "anonymous_rss_bytes": 4448509952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34009448448
+    },
+    {
+      "time_seconds": 4864327.185200484,
+      "anonymous_rss_bytes": 4448509952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34009448448
+    },
+    {
+      "time_seconds": 4864327.394425816,
+      "anonymous_rss_bytes": 4512284672,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864327.601915482,
+      "anonymous_rss_bytes": 4514119680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864327.80952923,
+      "anonymous_rss_bytes": 4519624704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864328.017358838,
+      "anonymous_rss_bytes": 4519624704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864328.225112384,
+      "anonymous_rss_bytes": 4519624704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864328.433234497,
+      "anonymous_rss_bytes": 4519624704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864328.641236357,
+      "anonymous_rss_bytes": 4519624704,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864328.849636603,
+      "anonymous_rss_bytes": 4521459712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864329.05748071,
+      "anonymous_rss_bytes": 4521459712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864329.265355553,
+      "anonymous_rss_bytes": 4521459712,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864329.473403201,
+      "anonymous_rss_bytes": 4523294720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864329.681478922,
+      "anonymous_rss_bytes": 4523294720,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864329.897298735,
+      "anonymous_rss_bytes": 4525129728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864330.105080962,
+      "anonymous_rss_bytes": 4525129728,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864330.312996669,
+      "anonymous_rss_bytes": 4526964736,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864330.52121564,
+      "anonymous_rss_bytes": 4541644800,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864330.72975156,
+      "anonymous_rss_bytes": 4582014976,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864330.937668641,
+      "anonymous_rss_bytes": 4571004928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864331.146274161,
+      "anonymous_rss_bytes": 4604035072,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864331.354771934,
+      "anonymous_rss_bytes": 4598530048,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864331.562801261,
+      "anonymous_rss_bytes": 4580179968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864331.77067444,
+      "anonymous_rss_bytes": 4589355008,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34416295936
+    },
+    {
+      "time_seconds": 4864331.978591071,
+      "anonymous_rss_bytes": 4590813184,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34739257344
+    },
+    {
+      "time_seconds": 4864332.186381295,
+      "anonymous_rss_bytes": 4623597568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864332.39409345,
+      "anonymous_rss_bytes": 4623597568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864332.601378319,
+      "anonymous_rss_bytes": 4623597568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864332.80859436,
+      "anonymous_rss_bytes": 4623597568,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864333.015439305,
+      "anonymous_rss_bytes": 4625432576,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864333.222507296,
+      "anonymous_rss_bytes": 4629102592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864333.429666715,
+      "anonymous_rss_bytes": 4629102592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864333.6368006,
+      "anonymous_rss_bytes": 4629102592,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864333.844363529,
+      "anonymous_rss_bytes": 4630937600,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864334.052464486,
+      "anonymous_rss_bytes": 4632772608,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864334.259786085,
+      "anonymous_rss_bytes": 4634607616,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864334.467537234,
+      "anonymous_rss_bytes": 4636442624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864334.675053192,
+      "anonymous_rss_bytes": 4636442624,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864334.882286808,
+      "anonymous_rss_bytes": 4638277632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864335.089451371,
+      "anonymous_rss_bytes": 4638277632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864335.296970512,
+      "anonymous_rss_bytes": 4638277632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864335.504403968,
+      "anonymous_rss_bytes": 4638277632,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864335.72137748,
+      "anonymous_rss_bytes": 4640112640,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864335.999015158,
+      "anonymous_rss_bytes": 4645617664,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864336.289161292,
+      "anonymous_rss_bytes": 4649287680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864336.497086003,
+      "anonymous_rss_bytes": 4651122688,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864336.705180551,
+      "anonymous_rss_bytes": 4669472768,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864336.912649751,
+      "anonymous_rss_bytes": 4667637760,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864337.120249455,
+      "anonymous_rss_bytes": 4673142784,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864337.329501799,
+      "anonymous_rss_bytes": 4706172928,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864337.53691168,
+      "anonymous_rss_bytes": 4673142784,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864337.744891397,
+      "anonymous_rss_bytes": 4680482816,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864337.952465143,
+      "anonymous_rss_bytes": 4695523328,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 34741354496
+    },
+    {
+      "time_seconds": 4864338.159744512,
+      "anonymous_rss_bytes": 4711763968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 35135619072
+    },
+    {
+      "time_seconds": 4864338.366688544,
+      "anonymous_rss_bytes": 4711763968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 36224040960
+    },
+    {
+      "time_seconds": 4864338.574129389,
+      "anonymous_rss_bytes": 4711763968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38396690432
+    },
+    {
+      "time_seconds": 4864338.781304545,
+      "anonymous_rss_bytes": 4711763968,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38396690432
+    },
+    {
+      "time_seconds": 4864338.988396184,
+      "anonymous_rss_bytes": 4715433984,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38396690432
+    },
+    {
+      "time_seconds": 4864339.19632606,
+      "anonymous_rss_bytes": 4717268992,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38396690432
+    },
+    {
+      "time_seconds": 4864339.404754592,
+      "anonymous_rss_bytes": 4747730944,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864339.612353947,
+      "anonymous_rss_bytes": 4749565952,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864339.819958834,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864340.027670479,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864340.23535511,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864340.442969017,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864340.650261656,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864340.857324936,
+      "anonymous_rss_bytes": 4777799680,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38398787584
+    },
+    {
+      "time_seconds": 4864341.065133164,
+      "anonymous_rss_bytes": 4803334144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38465896448
+    },
+    {
+      "time_seconds": 4864341.27278969,
+      "anonymous_rss_bytes": 4803334144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38465896448
+    },
+    {
+      "time_seconds": 4864341.480342138,
+      "anonymous_rss_bytes": 4803334144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38465896448
+    },
+    {
+      "time_seconds": 4864341.687779345,
+      "anonymous_rss_bytes": 4803334144,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38465896448
+    },
+    {
+      "time_seconds": 4864341.895576359,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864342.103258103,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864342.31060646,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864342.517866041,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864342.724915153,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864342.931663236,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864343.138594518,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864343.346324368,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864343.553974516,
+      "anonymous_rss_bytes": 4818014208,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864343.761417838,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864343.968776742,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864344.176150041,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864344.383467872,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864344.591330321,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864344.797914968,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864345.004507509,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864345.211214777,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38467993600
+    },
+    {
+      "time_seconds": 4864345.418547329,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38470090752
+    },
+    {
+      "time_seconds": 4864345.626142283,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38470090752
+    },
+    {
+      "time_seconds": 4864345.833073196,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38472187904
+    },
+    {
+      "time_seconds": 4864346.040202684,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864346.247272512,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864346.454488069,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864346.661817417,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864346.869194669,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864347.07649361,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864347.283671247,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864347.491181014,
+      "anonymous_rss_bytes": 4821684224,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864347.698385066,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864347.905446695,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864348.111976353,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864348.318691541,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864348.525199754,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864348.731612677,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864348.93786108,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864349.144216954,
+      "anonymous_rss_bytes": 4823519232,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864349.351425563,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864349.558559184,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864349.765330319,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864349.972785734,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864350.180297446,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864350.388013912,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864350.594699645,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864350.800967342,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864351.00710461,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864351.213103624,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864351.421008578,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864351.627858071,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864351.834301298,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864352.04078965,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864352.24724204,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864352.453732535,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864352.660052741,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864352.86604155,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864353.072079699,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864353.278329517,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864353.484874166,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864353.696157727,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864353.903841337,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864354.111421832,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864354.31990915,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864354.526301711,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864354.732417288,
+      "anonymous_rss_bytes": 4842545152,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864354.938208849,
+      "anonymous_rss_bytes": 835506176,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 38474285056
+    },
+    {
+      "time_seconds": 4864355.143282947,
+      "anonymous_rss_bytes": 835506176,
+      "cgroup_memory_bytes": 0,
+      "physical_gpu_bytes": 646316032
+    }
+  ]
+}

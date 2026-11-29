@@ -1,0 +1,193 @@
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+2026-11-29 19:33:41,686 [ERROR] sglang_omni.relay.nixl: Failed to import nixl: No module named 'nixl'. NixlRelay will not work.
+2026-11-29 19:33:41,748 [INFO] sglang_omni.utils.gpu_compat: Applied GPU compatibility env override: FLASHINFER_CUDA_ARCH_LIST=9.0a
+2026-11-29 19:33:41,781 [INFO] sglang_omni.pipeline.mp_runner: CPU thread fallback plan: budget=224 processes=1 fallback_threads_per_process=224 fallback_overcommitted=false allocations={'minimax_music3_ar': {'fallback_threads': 112, 'cpus': 112, 'stages': ['preprocessing', 'minimax_music3_ar', 'dit_dav']}}
+2026-11-29 19:33:41,781 [INFO] sglang_omni.pipeline.mp_runner: Coordinator stream backlog cap: max_total_backlog_bytes=1073741824
+2026-11-29 19:33:41,882 [INFO] sglang_omni.pipeline.control_plane: Coordinator control plane started
+2026-11-29 19:33:41,882 [INFO] sglang_omni.pipeline.coordinator: Coordinator started
+2026-11-29 19:33:41,897 [INFO] sglang_omni.pipeline.stage_workers: Worker spawn environment: process=minimax_music3_ar OMP_NUM_THREADS=8 source=environment_or_policy fallback_threads=112
+2026-11-29 19:33:41,899 [INFO] sglang_omni.pipeline.stage_workers: StageGroup minimax_music3_ar: spawned 1 process(es) (pids=[1513288])
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Failed to import nixl: No module named 'nixl'. NixlRelay will not work.
+2026-11-29 19:33:53,558 [INFO] stage_workers.minimax_music3_ar: Warmed CUDA IPC on cuda:0 before constructing stages
+2026-11-29 19:33:53,558 [INFO] stage_workers.minimax_music3_ar: Building scheduler for preprocessing (tp_rank=0/1) ...
+2026-11-29 19:33:55,263 [INFO] stage_workers.minimax_music3_ar: Set current device to 0 for stage minimax_music3_ar
+2026-11-29 19:33:55,263 [INFO] stage_workers.minimax_music3_ar: Building scheduler for minimax_music3_ar (tp_rank=0/1) ...
+2026-11-29 19:33:55,263 [INFO] stage_workers.minimax_music3_ar: Acquired GPU startup lock for stage minimax_music3_ar: /tmp/sglang_omni_gpu_0_startup.lock
+2026-11-29 19:33:55,854 [INFO] sglang_omni.scheduling.engine_factory: minimax_music3: clearing builder default mem_fraction_static=0.5 because the stage declares engine.kv_cache_bytes
+2026-11-29 19:33:56,466 [INFO] sglang.srt.arg_groups.overrides: FlashInfer allreduce fusion is forcibly disabled via --enforce-disable-flashinfer-allreduce-fusion.
+2026-11-29 19:33:56,469 [WARNING] sglang.srt.arg_groups.overrides: Sampling backend is set to pytorch for deterministic inference.
+2026-11-29 19:33:56,470 [WARNING] sglang.srt.arg_groups.overrides: Attention backend not specified. Falling back to 'fa3' for deterministic inference. You can explicitly set --attention-backend to one of ['ascend', 'fa3', 'fa4', 'flashinfer', 'intel_xpu', 'triton'].
+2026-11-29 19:33:57,372 [INFO] sglang_omni.scheduling.bootstrap: SGLang runtime configuration: gpu_id=0, sm=90, architecture=hopper, attention_backend=fa3, decode_attention_backend=fa3, prefill_attention_backend=fa3, sampling_backend=pytorch
+2026-11-29 19:33:57,373 [INFO] sglang_omni.platforms.cuda: Configured SGLang backend policy: arch=None effective_quantization=None server_quantization=None moe_runner_backend=auto fp8_gemm_backend=auto
+2026-11-29 19:33:57,377 [INFO] sglang.srt.distributed.bootstrap: Init parallel begin.
+2026-11-29 19:33:57,496 [INFO] sglang.srt.distributed.bootstrap: Init parallel ends. elapsed=0.12 s
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+2026-11-29 19:34:03,446 [INFO] sglang.srt.distributed.bootstrap: Memory baseline taken. mem usage=0.00 GB
+2026-11-29 19:34:03,458 [INFO] sglang.srt.model_executor.model_runner: Load weight begin. avail mem=139.13 GB
+Multi-thread loading shards:   0% Completed | 0/4 [00:00<?, ?it/s]Multi-thread loading shards:  25% Completed | 1/4 [00:00<00:02,  1.00it/s]Multi-thread loading shards:  50% Completed | 2/4 [00:02<00:02,  1.11s/it]Multi-thread loading shards:  75% Completed | 3/4 [00:03<00:01,  1.15s/it]Multi-thread loading shards: 100% Completed | 4/4 [00:04<00:00,  1.06it/s]Multi-thread loading shards: 100% Completed | 4/4 [00:04<00:00,  1.00s/it]
+2026-11-29 19:34:07,702 [INFO] sglang.srt.model_executor.model_runner: Load weight end. elapsed=4.24 s, type=Qwen3ForCausalLM, avail mem=123.12 GB, mem usage=16.01 GB.
+2026-11-29 19:34:07,708 [INFO] sglang_omni.model_runner.sglang_model_runner: SGLang AR memory profile: gpu_mem_accounting=kv_cache_bytes gpu_id=0 kv_cache_bytes=4.00GiB free=123.12GiB
+2026-11-29 19:34:07,734 [INFO] sglang.srt.mem_cache.memory_pool: KV Cache is allocated. dtype: torch.bfloat16, #tokens: 29127, K size: 2.00 GB, V size: 2.00 GB
+2026-11-29 19:34:07,734 [INFO] sglang.srt.mem_cache.kv_cache_configurator: Memory pool end. avail mem=119.11 GB
+2026-11-29 19:34:08,770 [INFO] sglang.srt.model_executor.model_runner_components.cuda_graph_setup: Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+2026-11-29 19:34:08,787 [INFO] sglang.srt.mem_cache.unified_radix_cache: Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>,). Tree Core: RustUnifiedTreeCore
+2026-11-29 19:34:12,362 [INFO] sglang_omni.models.minimax_music3.sglang_model: MiniMax Music 3 audio modules attached device=cuda:0 dtype=torch.bfloat16 codebooks=8 audio_vocab_size=1024 rvq_parameters=616665088
+2026-11-29 19:34:12,703 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 AR executor ready (OmniScheduler) device=cuda:0 max_running_requests=1
+2026-11-29 19:34:12,703 [INFO] stage_workers.minimax_music3_ar: Set current device to 0 for stage dit_dav
+2026-11-29 19:34:12,703 [INFO] stage_workers.minimax_music3_ar: Building scheduler for dit_dav (tp_rank=0/1) ...
+2026-11-29 19:34:12,704 [INFO] stage_workers.minimax_music3_ar: Acquired GPU startup lock for stage dit_dav: /tmp/sglang_omni_gpu_0_startup.lock
+2026-11-29 19:34:12,704 [INFO] sglang_omni.models.minimax_music3.acoustic: Loading MiniMax Music 3 PyTorch DIT from /data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72/flowmatching_vae.pth on device=cpu dtype=torch.float32
+2026-11-29 19:34:12,729 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 DIT checkpoint variant=FM8/ELMo condition_hidden=32768 state_keys=374
+2026-11-29 19:34:12,761 [INFO] sglang.multimodal_gen.runtime.layers.attention.selector: Attention backends for minimax_music3_dit: torch_sdpa
+2026-11-29 19:34:15,274 [INFO] sglang_omni.models.minimax_music3.acoustic: Loading MiniMax Music 3 DAV from /data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72/dav.pth
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-11-29 19:34:15,549 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 PyTorch DIT/DAV loaded device=cuda:0 dtype=torch.float32 dit_parameters=2456926345 dav_parameters=54157665 folded_weight_norms=30 elapsed=2.8s
+2026-11-29 19:34:15,549 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic runtime dit_steps=30 dit_cfg_scale=1.700 attention_backend=torch_sdpa fp32_flex_attention=True cache_dit=False compile_acoustic=False breakable_cuda_graph=False breakable_cuda_graph_requested=False
+2026-11-29 19:34:15,549 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 acoustic executor ready device=cuda:0 dtype=torch.float32 dit_steps=30 dit_cfg_scale=1.700 attention_backend=torch_sdpa compile_acoustic=False sample_rate=32000
+2026-11-29 19:34:15,551 [INFO] sglang_omni.pipeline.control_plane: Stage preprocessing control plane started
+2026-11-29 19:34:15,553 [INFO] sglang_omni.pipeline.stage.runtime: Stage preprocessing started
+2026-11-29 19:34:15,553 [INFO] sglang_omni.pipeline.control_plane: Stage minimax_music3_ar control plane started
+2026-11-29 19:34:15,553 [INFO] sglang_omni.pipeline.stage.runtime: Scheduler thread for stage minimax_music3_ar set cuda device to 0
+2026-11-29 19:34:15,554 [INFO] sglang_omni.pipeline.stage.runtime: Stage minimax_music3_ar started
+2026-11-29 19:34:15,554 [INFO] sglang_omni.pipeline.control_plane: Stage dit_dav control plane started
+2026-11-29 19:34:15,555 [INFO] sglang_omni.pipeline.stage.runtime: Scheduler thread for stage dit_dav set cuda device to 0
+2026-11-29 19:34:15,555 [INFO] sglang_omni.pipeline.stage.runtime: Stage dit_dav started
+2026-11-29 19:34:15,555 [INFO] stage_workers.minimax_music3_ar: Process minimax_music3_ar ready with stages=['preprocessing', 'minimax_music3_ar', 'dit_dav']
+2026-11-29 19:34:15,556 [INFO] sglang_omni.pipeline.stage_workers: Process minimax_music3_ar ready
+2026-11-29 19:34:15,556 [INFO] sglang_omni.pipeline.coordinator: Coordinator registered stage: preprocessing at ipc:///tmp/sglang_omni/data-ruiling-smartbear-home-music-pr-validation-qtn6qupc/stage_preprocessing.sock
+2026-11-29 19:34:15,556 [INFO] sglang_omni.pipeline.coordinator: Coordinator registered stage: minimax_music3_ar at ipc:///tmp/sglang_omni/data-ruiling-smartbear-home-music-pr-validation-qtn6qupc/stage_minimax_music3_ar.sock
+2026-11-29 19:34:15,556 [INFO] sglang_omni.pipeline.coordinator: Coordinator registered stage: dit_dav at ipc:///tmp/sglang_omni/data-ruiling-smartbear-home-music-pr-validation-qtn6qupc/stage_dit_dav.sock
+2026-11-29 19:34:15,556 [INFO] sglang_omni.pipeline.mp_runner: MultiProcessPipelineRunner started: 3 stage(s), 1 process(es)
+2026-11-29 19:34:15,570 [INFO] sglang_omni.serve.launcher: Resolved placement/topology plan: placement={'topology': 'MiniMaxMusic3PipelineConfig', 'pipeline': '/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72', 'process_groups': {'minimax_music3_ar': {'stages': ['preprocessing', 'minimax_music3_ar', 'dit_dav'], 'gpu': 0}}, 'tp_process_groups': {}, 'stage_runtime': {'minimax_music3_ar': {'gpu': 0, 'total_gpu_memory_fraction': None, 'kv_cache_bytes': 4294967296, 'total_reserve_bytes': None, 'mem_fraction_static': None}, 'dit_dav': {'gpu': 0, 'total_gpu_memory_fraction': None, 'kv_cache_bytes': None, 'total_reserve_bytes': None, 'mem_fraction_static': None}}, 'gpus': {0: {'hardware': {'device_id': 0, 'name': 'NVIDIA H200', 'total_memory': '140.40GiB'}, 'stages': ['minimax_music3_ar', 'dit_dav'], 'total_gpu_memory_fraction': 0.0, 'missing_fraction_stages': ['dit_dav', 'minimax_music3_ar'], 'total_kv_cache_bytes': 4294967296, 'total_reserve_bytes': 0}}}
+2026-11-29 19:34:15,570 [INFO] sglang_omni.serve.launcher: Model capabilities: {"architecture": "MiniMaxMusic3ForConditionalGeneration", "batch_vocoder": false, "breakable_prefill_cuda_graph": false, "cuda_graph": true, "full_prefill_cuda_graph": false, "reference_audio": false, "streaming_vocoder": true, "torch_compile": true}
+2026-11-29 19:34:15,571 [INFO] sglang_omni.serve.launcher: Pipeline '/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72' started (1 GPU(s))
+INFO:     Started server process [1512912]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:56095 (Press CTRL+C to quit)
+2026-11-29 19:34:15,801 [INFO] sglang_omni.serve.launcher: Frozen API startup object graph (976145 objects)
+INFO:     127.0.0.1:46602 - "GET /health HTTP/1.1" 200 OK
+2026-11-29 19:34:16,267 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 preprocessing request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a seed=42 max_frames=100
+2026-11-29 19:34:16,434 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR start request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a seed=42 max_frames=100 prompt_tokens=38
+2026-11-29 19:34:52,563 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Prefill batch, #new-seq: 2, #new-token: 76, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 1.91
+2026-11-29 19:35:00,358 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=10/100 elapsed=43.9s
+2026-11-29 19:35:00,955 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=20/100 elapsed=44.5s
+2026-11-29 19:35:01,555 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=30/100 elapsed=45.1s
+2026-11-29 19:35:02,153 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=40/100 elapsed=45.7s
+2026-11-29 19:35:02,154 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 156, token usage: 0.01, cuda graph: False, gen throughput (token/s): 1.62, #queue-req: 0
+2026-11-29 19:35:02,749 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=50/100 elapsed=46.3s
+2026-11-29 19:35:03,345 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=60/100 elapsed=46.9s
+2026-11-29 19:35:03,941 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=70/100 elapsed=47.5s
+2026-11-29 19:35:04,536 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=80/100 elapsed=48.1s
+2026-11-29 19:35:04,537 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 236, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.57, #queue-req: 0
+2026-11-29 19:35:05,129 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=90/100 elapsed=48.7s
+2026-11-29 19:35:05,720 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=100/100 elapsed=49.3s
+2026-11-29 19:35:05,721 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a chunk=0 frames=100 frame_range=[0,100) final=True
+2026-11-29 19:35:05,721 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR done request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a frames=100 prompt_tokens=38 finish_reason=length peak_buffer_frames=100 elapsed=49.3s
+2026-11-29 19:35:05,722 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a idx=0 frames=100 frame_range=[0,100) final=True
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/nn/attention/flex_attention.py:2596: UserWarning: flex_attention called without torch.compile() - this will use an unfused implementation that materializes the full scores matrix instead of generating a fused kernel.
+
+SOLUTION: Use torch.compile(flex_attention)(...)
+
+If you want to debug your score_mod/mask_mod, you can set:
+torch.nn.attention.flex_attention._FLEX_ATTENTION_DISABLE_COMPILE_DEBUG = True
+
+This will allow you to use print statements or breakpoints. Note: This doesn't work with the backwards pass and may produce incorrect results.
+  _warn_once(
+2026-11-29 19:35:13,087 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a payload_ready seed=42 expected_frames=100
+2026-11-29 19:35:13,088 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic done request=speech-cb91a816-452d-4cf9-89ce-6afceec66e6a hidden_frames=100 samples=176128->127803 duration=3.99s sample_rate=32000 streamed=False pieces=1 finish_reason=length elapsed=7.4s
+INFO:     127.0.0.1:46618 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+2026-11-29 19:35:13,104 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 preprocessing request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 seed=42 max_frames=100
+2026-11-29 19:35:13,109 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR start request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 seed=42 max_frames=100 prompt_tokens=38
+2026-11-29 19:35:13,220 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Prefill batch, #new-seq: 2, #new-token: 76, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 3.68
+2026-11-29 19:35:13,890 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=10/100 elapsed=0.8s
+2026-11-29 19:35:14,479 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=20/100 elapsed=1.4s
+2026-11-29 19:35:14,480 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 116, token usage: 0.00, cuda graph: False, gen throughput (token/s): 8.05, #queue-req: 0
+2026-11-29 19:35:15,070 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=30/100 elapsed=2.0s
+2026-11-29 19:35:15,660 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=40/100 elapsed=2.6s
+2026-11-29 19:35:16,249 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=50/100 elapsed=3.1s
+2026-11-29 19:35:16,838 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=60/100 elapsed=3.7s
+2026-11-29 19:35:16,838 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 196, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.93, #queue-req: 0
+2026-11-29 19:35:17,427 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=70/100 elapsed=4.3s
+2026-11-29 19:35:18,021 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=80/100 elapsed=4.9s
+2026-11-29 19:35:18,609 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=90/100 elapsed=5.5s
+2026-11-29 19:35:19,200 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=100/100 elapsed=6.1s
+2026-11-29 19:35:19,201 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 chunk=0 frames=100 frame_range=[0,100) final=True
+2026-11-29 19:35:19,201 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR done request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 frames=100 prompt_tokens=38 finish_reason=length peak_buffer_frames=100 elapsed=6.1s
+2026-11-29 19:35:19,202 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 idx=0 frames=100 frame_range=[0,100) final=True
+2026-11-29 19:35:19,203 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 0, token usage: 0.00, cuda graph: False, gen throughput (token/s): 33.83, #queue-req: 0
+2026-11-29 19:35:22,826 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 payload_ready seed=42 expected_frames=100
+2026-11-29 19:35:22,826 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic done request=speech-32f84790-cfc1-4b30-a9db-f63b0dc61f12 hidden_frames=100 samples=176128->127803 duration=3.99s sample_rate=32000 streamed=False pieces=1 finish_reason=length elapsed=3.6s
+INFO:     127.0.0.1:46424 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+2026-11-29 19:35:22,838 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 preprocessing request=speech-42e039ce-d394-4381-a40a-b3be38209693 seed=42 max_frames=250
+2026-11-29 19:35:22,841 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR start request=speech-42e039ce-d394-4381-a40a-b3be38209693 seed=42 max_frames=250 prompt_tokens=38
+2026-11-29 19:35:22,903 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Prefill batch, #new-seq: 2, #new-token: 76, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 7.85
+2026-11-29 19:35:24,382 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=25/250 elapsed=1.5s
+2026-11-29 19:35:25,269 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 156, token usage: 0.01, cuda graph: False, gen throughput (token/s): 13.19, #queue-req: 0
+2026-11-29 19:35:25,860 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=50/250 elapsed=3.0s
+2026-11-29 19:35:27,341 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=75/250 elapsed=4.5s
+2026-11-29 19:35:27,638 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 236, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.77, #queue-req: 0
+2026-11-29 19:35:28,823 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=100/250 elapsed=6.0s
+2026-11-29 19:35:30,013 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 316, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.68, #queue-req: 0
+2026-11-29 19:35:30,309 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=125/250 elapsed=7.5s
+2026-11-29 19:35:31,792 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=150/250 elapsed=9.0s
+2026-11-29 19:35:32,384 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 396, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.74, #queue-req: 0
+2026-11-29 19:35:33,273 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=175/250 elapsed=10.4s
+2026-11-29 19:35:34,754 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=200/250 elapsed=11.9s
+2026-11-29 19:35:34,754 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 476, token usage: 0.02, cuda graph: False, gen throughput (token/s): 33.75, #queue-req: 0
+2026-11-29 19:35:34,814 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-42e039ce-d394-4381-a40a-b3be38209693 chunk=0 frames=200 frame_range=[0,200) final=False
+2026-11-29 19:35:34,815 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-42e039ce-d394-4381-a40a-b3be38209693 idx=0 frames=200 frame_range=[0,200) final=False
+2026-11-29 19:35:39,124 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=225/250 elapsed=16.3s
+2026-11-29 19:35:40,999 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 556, token usage: 0.02, cuda graph: False, gen throughput (token/s): 12.81, #queue-req: 0
+2026-11-29 19:35:41,597 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=250/250 elapsed=18.8s
+2026-11-29 19:35:41,597 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-42e039ce-d394-4381-a40a-b3be38209693 chunk=1 frames=150 frame_range=[100,250) final=True
+2026-11-29 19:35:41,597 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR done request=speech-42e039ce-d394-4381-a40a-b3be38209693 frames=250 prompt_tokens=38 finish_reason=length peak_buffer_frames=201 elapsed=18.8s
+2026-11-29 19:35:41,598 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-42e039ce-d394-4381-a40a-b3be38209693 idx=1 frames=150 frame_range=[100,250) final=True
+2026-11-29 19:35:45,224 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic request=speech-42e039ce-d394-4381-a40a-b3be38209693 payload_ready seed=42 expected_frames=250
+2026-11-29 19:35:45,225 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic done request=speech-42e039ce-d394-4381-a40a-b3be38209693 hidden_frames=350 samples=440832->319879 duration=10.00s sample_rate=32000 streamed=False pieces=2 finish_reason=length elapsed=10.4s
+INFO:     127.0.0.1:36344 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+2026-11-29 19:35:45,252 [INFO] sglang_omni.models.minimax_music3.stages: MiniMax Music 3 preprocessing request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 seed=42 max_frames=250
+2026-11-29 19:35:45,256 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR start request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 seed=42 max_frames=250 prompt_tokens=38
+2026-11-29 19:35:45,317 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Prefill batch, #new-seq: 2, #new-token: 76, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 3.39
+2026-11-29 19:35:46,807 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=25/250 elapsed=1.6s
+2026-11-29 19:35:47,104 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 136, token usage: 0.00, cuda graph: False, gen throughput (token/s): 13.10, #queue-req: 0
+2026-11-29 19:35:48,299 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=50/250 elapsed=3.0s
+2026-11-29 19:35:49,492 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 216, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.50, #queue-req: 0
+2026-11-29 19:35:49,790 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=75/250 elapsed=4.5s
+2026-11-29 19:35:51,282 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=100/250 elapsed=6.0s
+2026-11-29 19:35:51,880 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 296, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.50, #queue-req: 0
+2026-11-29 19:35:52,776 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=125/250 elapsed=7.5s
+2026-11-29 19:35:54,274 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=150/250 elapsed=9.0s
+2026-11-29 19:35:54,274 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 376, token usage: 0.01, cuda graph: False, gen throughput (token/s): 33.41, #queue-req: 0
+2026-11-29 19:35:55,764 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=175/250 elapsed=10.5s
+2026-11-29 19:35:56,666 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 456, token usage: 0.02, cuda graph: False, gen throughput (token/s): 33.45, #queue-req: 0
+2026-11-29 19:35:57,261 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=200/250 elapsed=12.0s
+2026-11-29 19:35:57,322 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 chunk=0 frames=200 frame_range=[0,200) final=False
+2026-11-29 19:35:57,323 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 idx=0 frames=200 frame_range=[0,200) final=False
+2026-11-29 19:36:01,589 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=225/250 elapsed=16.3s
+2026-11-29 19:36:02,549 [INFO] sglang.srt.managers.scheduler_components.metrics_reporter: Decode batch, #running-req: 2, #token: 536, token usage: 0.02, cuda graph: False, gen throughput (token/s): 13.60, #queue-req: 0
+2026-11-29 19:36:04,034 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR progress request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=250/250 elapsed=18.8s
+2026-11-29 19:36:04,035 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR emitted request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 chunk=1 frames=150 frame_range=[100,250) final=True
+2026-11-29 19:36:04,035 [INFO] sglang_omni.models.minimax_music3.model_runner: MiniMax Music 3 AR done request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 frames=250 prompt_tokens=38 finish_reason=length peak_buffer_frames=201 elapsed=18.8s
+2026-11-29 19:36:04,036 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic chunk request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 idx=1 frames=150 frame_range=[100,250) final=True
+2026-11-29 19:36:07,674 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 payload_ready seed=42 expected_frames=250
+2026-11-29 19:36:07,675 [INFO] sglang_omni.models.minimax_music3.acoustic: MiniMax Music 3 acoustic done request=speech-e779d912-a5d1-4d0d-ac4b-a1e2fcb67d58 hidden_frames=350 samples=440832->319879 duration=10.00s sample_rate=32000 streamed=False pieces=2 finish_reason=length elapsed=10.4s
+INFO:     127.0.0.1:34226 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1512912]
+2026-11-29 19:36:07,876 [INFO] sglang_omni.serve.launcher: Shutting down pipeline …
+2026-11-29 19:36:07,876 [INFO] sglang_omni.pipeline.coordinator: Sent shutdown to stage: preprocessing
+2026-11-29 19:36:07,877 [INFO] sglang_omni.pipeline.coordinator: Sent shutdown to stage: minimax_music3_ar
+2026-11-29 19:36:07,877 [INFO] sglang_omni.pipeline.coordinator: Sent shutdown to stage: dit_dav
+2026-11-29 19:36:07,977 [INFO] sglang_omni.pipeline.coordinator: Coordinator completion loop cancelled
+2026-11-29 19:36:07,978 [INFO] sglang_omni.pipeline.coordinator: Coordinator stopped
+2026-11-29 19:36:07,978 [INFO] sglang_omni.serve.launcher: Pipeline stopped.
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

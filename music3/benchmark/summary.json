@@ -1,0 +1,333 @@
+{
+  "passed": true,
+  "phases": [
+    {
+      "phase": "full_wav_250",
+      "requests": 4,
+      "latency_p50_seconds": 4.79465999873355,
+      "latency_p95_seconds": 4.805047660134733,
+      "first_audio_p50_seconds": 4.793145231436938,
+      "generated_audio_seconds_per_second": 2.085223725761142
+    },
+    {
+      "phase": "stream_wav_250",
+      "requests": 4,
+      "latency_p50_seconds": 4.782849147450179,
+      "latency_p95_seconds": 4.796236924827099,
+      "first_audio_p50_seconds": 3.9992258036509156,
+      "generated_audio_seconds_per_second": 2.088879289910749
+    },
+    {
+      "phase": "full_pcm_250",
+      "requests": 4,
+      "latency_p50_seconds": 4.797880058642477,
+      "latency_p95_seconds": 4.909779349341989,
+      "first_audio_p50_seconds": 4.797230226919055,
+      "generated_audio_seconds_per_second": 2.0728600537799537
+    },
+    {
+      "phase": "stream_pcm_250",
+      "requests": 4,
+      "latency_p50_seconds": 4.792587984818965,
+      "latency_p95_seconds": 4.802650441415608,
+      "first_audio_p50_seconds": 4.008958676364273,
+      "generated_audio_seconds_per_second": 2.085366847849862
+    },
+    {
+      "phase": "full_wav_750",
+      "requests": 4,
+      "latency_p50_seconds": 15.701169001869857,
+      "latency_p95_seconds": 15.715587811544538,
+      "first_audio_p50_seconds": 15.698505074717104,
+      "generated_audio_seconds_per_second": 1.9118045513116928
+    },
+    {
+      "phase": "stream_wav_750",
+      "requests": 4,
+      "latency_p50_seconds": 15.702544527128339,
+      "latency_p95_seconds": 16.51911870855838,
+      "first_audio_p50_seconds": 4.063882837072015,
+      "generated_audio_seconds_per_second": 1.8889831051771355
+    },
+    {
+      "phase": "full_pcm_750",
+      "requests": 4,
+      "latency_p50_seconds": 15.69612532434985,
+      "latency_p95_seconds": 15.741320694796741,
+      "first_audio_p50_seconds": 15.69385616807267,
+      "generated_audio_seconds_per_second": 1.911714834894998
+    },
+    {
+      "phase": "stream_pcm_750",
+      "requests": 4,
+      "latency_p50_seconds": 15.704425555188209,
+      "latency_p95_seconds": 15.754086131229997,
+      "first_audio_p50_seconds": 4.090553930029273,
+      "generated_audio_seconds_per_second": 1.9118019434000146
+    },
+    {
+      "phase": "batch8_reference",
+      "requests": 8,
+      "latency_p50_seconds": 4.786470960825682,
+      "latency_p95_seconds": 4.798485885374248,
+      "first_audio_p50_seconds": 4.7856170758605,
+      "generated_audio_seconds_per_second": 2.0875929429365647
+    },
+    {
+      "phase": "batch8_full",
+      "requests": 16,
+      "latency_p50_seconds": 18.77698877872899,
+      "latency_p95_seconds": 22.857288443483412,
+      "first_audio_p50_seconds": 18.775086139328778,
+      "generated_audio_seconds_per_second": 3.7272494452354614
+    },
+    {
+      "phase": "mixed_reference",
+      "requests": 4,
+      "latency_p50_seconds": 10.2339469618164,
+      "latency_p95_seconds": 27.78042649757117,
+      "first_audio_p50_seconds": 10.232285477221012,
+      "generated_audio_seconds_per_second": 1.8594312428636863
+    },
+    {
+      "phase": "mixed_stream4",
+      "requests": 8,
+      "latency_p50_seconds": 21.53061569761485,
+      "latency_p95_seconds": 38.32583330757916,
+      "first_audio_p50_seconds": 7.531529183033854,
+      "generated_audio_seconds_per_second": 2.6399838043879233
+    },
+    {
+      "phase": "cancel_and_recover",
+      "requests": 1,
+      "latency_p50_seconds": 4.791221331804991,
+      "latency_p95_seconds": 4.791221331804991,
+      "first_audio_p50_seconds": 4.79034452047199,
+      "generated_audio_seconds_per_second": 1.1293826564337672
+    }
+  ],
+  "parity": {
+    "wav_40_250": {
+      "cases": [
+        "full_wav_40_250",
+        "stream_wav_40_250"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "5a739138f79ef114fbbc60c75207213d1d487eb8dbed70288f1efc359095a15c"
+      ],
+      "passed": true
+    },
+    "wav_41_250": {
+      "cases": [
+        "full_wav_41_250",
+        "stream_wav_41_250"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "c8907db539bad5204316c10286c793dcffb553fc27df2c3a77afa8eecfedf39d"
+      ],
+      "passed": true
+    },
+    "pcm_40_250": {
+      "cases": [
+        "full_pcm_40_250",
+        "stream_pcm_40_250"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "48363a8808ccdf846b09f8241c7e037b6fbf3a46120b6c3f669a0f67b485c143"
+      ],
+      "passed": true
+    },
+    "pcm_41_250": {
+      "cases": [
+        "full_pcm_41_250",
+        "stream_pcm_41_250"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "9f02ff5145d37bdd3a4ac5a9cf9a20b3172e2044bb652c1a38a0db465159190c"
+      ],
+      "passed": true
+    },
+    "wav_40_750": {
+      "cases": [
+        "full_wav_40_750",
+        "stream_wav_40_750"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "36c09e434d4471ec45e933458d7073635dfe580fa545f19428378a65922dbfbb"
+      ],
+      "passed": true
+    },
+    "wav_41_750": {
+      "cases": [
+        "full_wav_41_750",
+        "stream_wav_41_750"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "72ed1965b8549c8e57231d6c944863df4b5f497e100bbdef73b68b6f135765a7"
+      ],
+      "passed": true
+    },
+    "pcm_40_750": {
+      "cases": [
+        "full_pcm_40_750",
+        "stream_pcm_40_750"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "5356f865417a69965355368033a54f06b9f77423e3da78de848de4478742dcb8"
+      ],
+      "passed": true
+    },
+    "pcm_41_750": {
+      "cases": [
+        "full_pcm_41_750",
+        "stream_pcm_41_750"
+      ],
+      "observations": 4,
+      "pcm_sha256": [
+        "e5e09b816736840b16d1b7e63eedbb02c60a1609dc0b7bbda240fa5e7e962135"
+      ],
+      "passed": true
+    },
+    "wav_100_250": {
+      "cases": [
+        "full_wav_100_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "0e49855d42a2226be848cb2beeeee725ce9bd9a4e0fdfae1aba33e7ce6c0a1dc"
+      ],
+      "passed": true
+    },
+    "wav_101_250": {
+      "cases": [
+        "full_wav_101_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "6ed9e76b1c6e511c26292b6f6b2e21d7a88a44515daf6bacec43422c29d3785c"
+      ],
+      "passed": true
+    },
+    "wav_102_250": {
+      "cases": [
+        "full_wav_102_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "c4d2469542b871b89ed6d1475f520057b43722a3e6961f4b162d7c01f2da3ace"
+      ],
+      "passed": true
+    },
+    "wav_103_250": {
+      "cases": [
+        "full_wav_103_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "309f996d33c9f008ae587393223c03bfde2284eb812cf05757417cd32533367c"
+      ],
+      "passed": true
+    },
+    "wav_104_250": {
+      "cases": [
+        "full_wav_104_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "0c10f0b13ff895b6c96ebe5002f88d350b6f6cf86b40465d3bcab2acee2df7ec"
+      ],
+      "passed": true
+    },
+    "wav_105_250": {
+      "cases": [
+        "full_wav_105_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "2ce1b660f99a0babd6c98d4248714b591e4edb621302c77fb891dc6f5b373da1"
+      ],
+      "passed": true
+    },
+    "wav_106_250": {
+      "cases": [
+        "full_wav_106_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "63e3a43681e4dc975ce259fdba3f63a73c713cc5d5fd8e18bd29f4abdd4b5a9e"
+      ],
+      "passed": true
+    },
+    "wav_107_250": {
+      "cases": [
+        "full_wav_107_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "393805f93a2bf53b7c554b6e0ecc871d1b7265fbce6aa6d686bef7ac5368a18a"
+      ],
+      "passed": true
+    },
+    "wav_60_250": {
+      "cases": [
+        "full_wav_60_250",
+        "stream_wav_60_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "9fea675b9fede61117aaf27b2d55289bd718ef9870c274c1c97b44df6830f666"
+      ],
+      "passed": true
+    },
+    "wav_61_750": {
+      "cases": [
+        "full_wav_61_750",
+        "stream_wav_61_750"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "0c77fc5cf5ae44c30f3f8c2dd873db380f701c1897f407899058be49665ea03a"
+      ],
+      "passed": true
+    },
+    "wav_62_1500": {
+      "cases": [
+        "full_wav_62_1500",
+        "stream_wav_62_1500"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "11d044db75aa335017e4dce3d2f03c1c1fb7d70bef1924b19ce32b620a1363ea"
+      ],
+      "passed": true
+    },
+    "wav_63_250": {
+      "cases": [
+        "full_wav_63_250",
+        "stream_wav_63_250"
+      ],
+      "observations": 3,
+      "pcm_sha256": [
+        "0c759e73fb9221d67be8131f07cf0456f941b445007fa07eccdebc36397250f6"
+      ],
+      "passed": true
+    },
+    "wav_71_250": {
+      "cases": [
+        "full_wav_71_250"
+      ],
+      "observations": 1,
+      "pcm_sha256": [
+        "762de5d857b3db6175d551ab7ae543f012a978319d90239f70a9695d25fe856e"
+      ],
+      "passed": true
+    }
+  }
+}

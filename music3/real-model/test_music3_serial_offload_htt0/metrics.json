@@ -1,0 +1,58 @@
+{
+  "resident-eager": [
+    {
+      "frames": 100,
+      "duration_seconds": 3.99384375,
+      "latency_seconds": 56.83687800168991,
+      "sha256": "da51505d7523d262ef93855b9725d26b48854eeab4181cfdbc312807f482a779"
+    },
+    {
+      "frames": 100,
+      "duration_seconds": 3.99384375,
+      "latency_seconds": 9.733505552634597,
+      "sha256": "da51505d7523d262ef93855b9725d26b48854eeab4181cfdbc312807f482a779"
+    },
+    {
+      "frames": 250,
+      "duration_seconds": 9.99621875,
+      "latency_seconds": 22.411846788600087,
+      "sha256": "a33521313dc35c94967bd8141224681af5419453f7819af05899bfab84d64513"
+    },
+    {
+      "frames": 250,
+      "duration_seconds": 9.99621875,
+      "latency_seconds": 22.440758883953094,
+      "sha256": "a33521313dc35c94967bd8141224681af5419453f7819af05899bfab84d64513"
+    }
+  ],
+  "resident-accelerated": [
+    {
+      "frames": 100,
+      "duration_seconds": 3.99384375,
+      "latency_seconds": 2.3793683517724276,
+      "sha256": "d9cf31c1a49bc24d67da603cf77422438a2842c77bc977c4e94c1139544edf70"
+    },
+    {
+      "frames": 100,
+      "duration_seconds": 3.99384375,
+      "latency_seconds": 1.9839228680357337,
+      "sha256": "d9cf31c1a49bc24d67da603cf77422438a2842c77bc977c4e94c1139544edf70",
+      "relative_rms_difference": 0.001443229334077573,
+      "waveform_correlation": 0.999998958146101
+    },
+    {
+      "frames": 250,
+      "duration_seconds": 9.99621875,
+      "latency_seconds": 5.578297619707882,
+      "sha256": "5c0b5ad12f97306206ef9af6611513674fce7ae8fae7ec6c8821d5c352badffd"
+    },
+    {
+      "frames": 250,
+      "duration_seconds": 9.99621875,
+      "latency_seconds": 5.55710771959275,
+      "sha256": "5c0b5ad12f97306206ef9af6611513674fce7ae8fae7ec6c8821d5c352badffd",
+      "relative_rms_difference": 0.002135242204215458,
+      "waveform_correlation": 0.9999977636376993
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/bin/python",
+    "-c",
+    "import torch,sglang,transformers; print(torch.__version__,sglang.__version__,transformers.__version__);print(torch.cuda.is_available(),torch.cuda.device_count(),torch.cuda.get_device_name(0))"
+  ],
+  "exit_code": 0,
+  "stdout": "2.14.1+cu130 0.5.23 5.19.0\nTrue 1 NVIDIA H200\n",
+  "stderr": "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.\n  import pynvml  # type: ignore[import]\n"
+}

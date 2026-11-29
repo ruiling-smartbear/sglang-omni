@@ -1,0 +1,6 @@
+sglang_omni/models/stable_audio3/cuda_graphs.py: executable AST unchanged
+sglang_omni/models/stable_audio3/runtime.py: executable AST unchanged
+StreamingResampler: computation AST unchanged after renaming and inlining slice offsets
+single_intra_op_thread: computation AST unchanged after renaming and inlining slice offsets
+Resampling rate constants: unchanged
+All remaining acoustic declarations: executable AST unchanged

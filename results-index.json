@@ -1,0 +1,64 @@
+{
+  "tested_heads": {
+    "music3": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5",
+    "stable_audio3": "67e64bf983a1f2fc92afbef734a4207fc00edf57"
+  },
+  "tests": {
+    "music3/unit-tests": {
+      "passed": 411,
+      "skipped": 0,
+      "source_sha": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5"
+    },
+    "music3/real-model-tests": {
+      "passed": 1,
+      "skipped": 0,
+      "source_sha": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5"
+    },
+    "stable-audio3/unit-tests": {
+      "passed": 96,
+      "skipped": 0,
+      "source_sha": "67e64bf983a1f2fc92afbef734a4207fc00edf57"
+    },
+    "stable-audio3/real-model-tests": {
+      "passed": 2,
+      "skipped": 0,
+      "source_sha": "67e64bf983a1f2fc92afbef734a4207fc00edf57"
+    }
+  },
+  "benchmarks": {
+    "music3/benchmark": {
+      "source_sha": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5",
+      "measured_requests": 70,
+      "warmups": 12,
+      "complete_audio_responses": 69,
+      "cancelled_responses": 1,
+      "parity_groups": 21,
+      "repeated_parity_groups": 20,
+      "max_playback_underrun_seconds": 2.6256119070947133,
+      "passed": true
+    },
+    "stable-audio3/benchmark-default": {
+      "source_sha": "67e64bf983a1f2fc92afbef734a4207fc00edf57",
+      "measured_requests": 156,
+      "warmups": 12,
+      "complete_audio_responses": 156,
+      "cancelled_responses": 0,
+      "parity_groups": 36,
+      "repeated_parity_groups": 36,
+      "max_playback_underrun_seconds": 0,
+      "passed": true
+    },
+    "stable-audio3/benchmark-eager": {
+      "source_sha": "67e64bf983a1f2fc92afbef734a4207fc00edf57",
+      "measured_requests": 156,
+      "warmups": 12,
+      "complete_audio_responses": 156,
+      "cancelled_responses": 0,
+      "parity_groups": 36,
+      "repeated_parity_groups": 36,
+      "max_playback_underrun_seconds": 0,
+      "passed": true
+    }
+  },
+  "evidence_integrity_checks": "Passed source SHA, clean tree, driver hash, plan hash, per-model dependency freeze hash, request coverage, warmup separation, test status and token-pattern checks."
+}

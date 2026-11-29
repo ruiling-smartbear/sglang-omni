@@ -1,0 +1,55 @@
+{
+  "environment": {
+    "captured_at": "2026-11-29T19:37:15+0800",
+    "hostname": "node-radixark-16-0001",
+    "platform": "Linux-6.8.0-1043-aiext-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "git": {
+      "sha": "70fb53cf7502135e80cc58bc8516e30dac2f3fc5",
+      "branch": "HEAD",
+      "dirty": false
+    },
+    "packages": {
+      "torch": "2.14.1",
+      "sglang": "0.5.23",
+      "sglang-omni": "0.2.0",
+      "transformers": "5.19.0"
+    },
+    "dependency_freeze_sha256": "231b8294bb0f73d531652b3f7a7f6dce081bbd8231f76023e91eee759a3e6586",
+    "gpus": "0, NVIDIA H200, 595.71.05, 143771 MiB",
+    "env": {
+      "CUDA_VISIBLE_DEVICES": "GPU-41449d73-58e6-95b5-9d4b-35829a22bd40",
+      "HF_HOME": "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf",
+      "HF_ENDPOINT": null,
+      "TORCHINDUCTOR_CACHE_DIR": null,
+      "OMP_NUM_THREADS": "4",
+      "SGLANG_TORCH_PROFILER_DIR": null
+    },
+    "model_path": "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72",
+    "model_revision": null
+  },
+  "model_revision": "1b525ccb685ae809f33027c51c351eeb5833cf72",
+  "plan_sha256": "3f8f40157e35c873120d2ac8daa16bf6a3a9f4eabdf2445d511bd276af80b254",
+  "script_sha256": "0bac5a559f305fd5c8462ec388fb91d75450c9e7e6e024309c03c7e3cdaeb50a",
+  "checkpoint_config_sha256": {
+    "config.json": "1ffcff67d916d5519d1ef9a36853232ee6bcb7e14a936623c4e85559f5dce106"
+  },
+  "server_command": [
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/bin/python",
+    "-m",
+    "sglang_omni.cli",
+    "serve",
+    "--model-path",
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--MiniMaxAI--MiniMax-Music3/snapshots/1b525ccb685ae809f33027c51c351eeb5833cf72",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18542",
+    "--model-name",
+    "MiniMaxAI/MiniMax-Music3",
+    "--minimax_music3_ar.engine.max_running_requests",
+    "8",
+    "--minimax_music3_ar.engine.kv_cache_bytes",
+    "4294967296"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "stable-audio3/unit-tests",
+  "source_sha": "67e64bf983a1f2fc92afbef734a4207fc00edf57",
+  "command": [
+    "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/bin/python",
+    "-m",
+    "pytest",
+    "--noconftest",
+    "-c",
+    "pyproject.toml",
+    "-p",
+    "no:cacheprovider",
+    "-p",
+    "pytest_asyncio.plugin",
+    "-q",
+    "tests/unit_test/stable_audio3",
+    "tests/unit_test/client/test_audio.py",
+    "tests/unit_test/models/test_model_capabilities.py",
+    "tests/unit_test/benchmarks/test_music_generation.py",
+    "--junitxml=/data/ruiling-smartbear/home/music-pr-validation-20261129/evidence/stable-audio3/unit-tests.xml"
+  ],
+  "cwd": "/data/ruiling-smartbear/home/music-pr-validation-20261129/stable-audio3",
+  "started_at_utc": "2026-11-29T11:29:23.426143+00:00",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "GPU-41449d73-58e6-95b5-9d4b-35829a22bd40",
+    "CUDA_HOME": "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/nvidia/cu13",
+    "LD_LIBRARY_PATH": "/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/nvidia/cu13/lib:",
+    "HF_HOME": "/data/ruiling-smartbear/home/music-pr-validation-20261129/hf",
+    "HF_HUB_OFFLINE": "1",
+    "PYTHONPATH": "/data/ruiling-smartbear/home/music-pr-validation-20261129/stable-audio3",
+    "MINIMAX_MUSIC3_TEST_MODES": null
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 38.01945959310979
+}

@@ -1,0 +1,246 @@
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+2026-11-29 19:31:01,744 [ERROR] sglang_omni.relay.nixl: Failed to import nixl: No module named 'nixl'. NixlRelay will not work.
+2026-11-29 19:31:03,095 [INFO] sglang_omni.utils.gpu_compat: Applied GPU compatibility env override: FLASHINFER_CUDA_ARCH_LIST=9.0a
+2026-11-29 19:31:03,181 [INFO] sglang_omni.pipeline.mp_runner: CPU thread fallback plan: budget=224 processes=1 fallback_threads_per_process=224 fallback_overcommitted=false allocations={'stable_audio3': {'fallback_threads': 112, 'cpus': 112, 'stages': ['preprocessing', 'generation']}}
+2026-11-29 19:31:03,182 [INFO] sglang_omni.pipeline.mp_runner: Coordinator stream backlog cap: max_total_backlog_bytes=1073741824
+2026-11-29 19:31:03,282 [INFO] sglang_omni.pipeline.control_plane: Coordinator control plane started
+2026-11-29 19:31:03,282 [INFO] sglang_omni.pipeline.coordinator: Coordinator started
+2026-11-29 19:31:03,708 [INFO] sglang_omni.pipeline.stage_workers: Worker spawn environment: process=stable_audio3 OMP_NUM_THREADS=4 source=environment_or_policy fallback_threads=112
+2026-11-29 19:31:03,711 [INFO] sglang_omni.pipeline.stage_workers: StageGroup stable_audio3: spawned 1 process(es) (pids=[1487939])
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Failed to import nixl: No module named 'nixl'. NixlRelay will not work.
+2026-11-29 19:31:13,052 [INFO] stage_workers.stable_audio3: Warmed CUDA IPC on cuda:0 before constructing stages
+2026-11-29 19:31:13,052 [INFO] stage_workers.stable_audio3: Building scheduler for preprocessing (tp_rank=0/1) ...
+2026-11-29 19:31:13,432 [INFO] stage_workers.stable_audio3: Set current device to 0 for stage generation
+2026-11-29 19:31:13,432 [INFO] stage_workers.stable_audio3: Building scheduler for generation (tp_rank=0/1) ...
+2026-11-29 19:31:13,433 [INFO] stage_workers.stable_audio3: Acquired GPU startup lock for stage generation: /tmp/sglang_omni_gpu_GPU-41449d73-58e6-95b5-9d4b-35829a22bd40_startup.lock
+/data/ruiling-smartbear/home/music-pr-validation-20261129/environment/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 9619.80it/s]
+[transformers] [1mT5GemmaEncoderModel LOAD REPORT[0m from: /data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--stabilityai--stable-audio-3-medium/snapshots/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81/t5gemma-b-b-ul2
+Key                                                             | Status     |  | 
+----------------------------------------------------------------+------------+--+-
+model.decoder.layers.{0...11}.post_cross_attn_layernorm.weight  | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.mlp.down_proj.weight              | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.pre_feedforward_layernorm.weight  | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.self_attn.k_proj.weight           | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.self_attn.q_proj.weight           | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.cross_attn.k_proj.weight          | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.mlp.gate_proj.weight              | UNEXPECTED |  | 
+model.decoder.embed_tokens.weight                               | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.post_self_attn_layernorm.weight   | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.self_attn.v_proj.weight           | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.self_attn.o_proj.weight           | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.pre_cross_attn_layernorm.weight   | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.cross_attn.v_proj.weight          | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.cross_attn.o_proj.weight          | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.cross_attn.q_proj.weight          | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.mlp.up_proj.weight                | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.pre_self_attn_layernorm.weight    | UNEXPECTED |  | 
+model.decoder.layers.{0...11}.post_feedforward_layernorm.weight | UNEXPECTED |  | 
+model.decoder.norm.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-11-29 19:31:26,471 [INFO] sglang_omni.models.stable_audio3.stages: Stable Audio 3 warmed up in 10.2s with 108 CUDA graphs
+2026-11-29 19:31:26,510 [INFO] sglang_omni.pipeline.control_plane: Stage preprocessing control plane started
+2026-11-29 19:31:26,511 [INFO] sglang_omni.pipeline.stage.runtime: Stage preprocessing started
+2026-11-29 19:31:26,511 [INFO] sglang_omni.pipeline.control_plane: Stage generation control plane started
+2026-11-29 19:31:26,512 [INFO] sglang_omni.pipeline.stage.runtime: Scheduler thread for stage generation set cuda device to 0
+2026-11-29 19:31:26,512 [INFO] sglang_omni.pipeline.stage.runtime: Stage generation started
+2026-11-29 19:31:26,512 [INFO] stage_workers.stable_audio3: Process stable_audio3 ready with stages=['preprocessing', 'generation']
+2026-11-29 19:31:26,513 [INFO] sglang_omni.pipeline.stage_workers: Process stable_audio3 ready
+2026-11-29 19:31:26,513 [INFO] sglang_omni.pipeline.coordinator: Coordinator registered stage: preprocessing at ipc:///tmp/sglang_omni/data-ruiling-smartbear-home-music-pr-validation-202-sngbt5iv/stage_preprocessing.sock
+2026-11-29 19:31:26,513 [INFO] sglang_omni.pipeline.coordinator: Coordinator registered stage: generation at ipc:///tmp/sglang_omni/data-ruiling-smartbear-home-music-pr-validation-202-sngbt5iv/stage_generation.sock
+2026-11-29 19:31:26,514 [INFO] sglang_omni.pipeline.mp_runner: MultiProcessPipelineRunner started: 2 stage(s), 1 process(es)
+2026-11-29 19:31:26,531 [INFO] sglang_omni.serve.launcher: Resolved placement/topology plan: placement={'topology': 'StableAudio3PipelineConfig', 'pipeline': '/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--stabilityai--stable-audio-3-medium/snapshots/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81', 'process_groups': {'stable_audio3': {'stages': ['preprocessing', 'generation'], 'gpu': 0}}, 'tp_process_groups': {}, 'stage_runtime': {'generation': {'gpu': 0, 'total_gpu_memory_fraction': None, 'kv_cache_bytes': None, 'total_reserve_bytes': None, 'mem_fraction_static': None}}, 'gpus': {0: {'hardware': {'device_id': 'GPU-41449d73-58e6-95b5-9d4b-35829a22bd40', 'name': 'NVIDIA H200', 'total_memory': '140.40GiB'}, 'stages': ['generation'], 'total_gpu_memory_fraction': 0.0, 'missing_fraction_stages': ['generation'], 'total_kv_cache_bytes': 0, 'total_reserve_bytes': 0}}}
+2026-11-29 19:31:26,531 [INFO] sglang_omni.serve.launcher: Model capabilities: {"architecture": "StableAudio3ForConditionalGeneration", "batch_vocoder": false, "breakable_prefill_cuda_graph": false, "cuda_graph": true, "full_prefill_cuda_graph": false, "reference_audio": false, "streaming_vocoder": false, "torch_compile": true}
+2026-11-29 19:31:26,531 [INFO] sglang_omni.serve.launcher: Pipeline '/data/ruiling-smartbear/home/music-pr-validation-20261129/hf/hub/models--stabilityai--stable-audio-3-medium/snapshots/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81' started (1 GPU(s))
+INFO:     Started server process [1475530]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18528 (Press CTRL+C to quit)
+2026-11-29 19:31:26,754 [INFO] sglang_omni.serve.launcher: Frozen API startup object graph (977485 objects)
+INFO:     127.0.0.1:39264 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39266 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44838 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44832 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44850 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44866 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44898 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44878 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44886 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44888 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44908 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44922 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44924 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44988 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44936 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44950 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44972 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44994 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44998 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45008 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45012 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45050 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45026 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45046 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45064 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45078 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45088 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45092 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45104 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45116 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45122 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44924 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44936 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45008 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44950 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44964 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44972 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44994 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44998 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45012 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45026 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45088 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45046 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45050 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45064 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45078 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45116 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45092 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45186 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45104 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45122 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45152 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45136 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45172 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45162 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45190 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45206 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45216 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45218 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45222 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45238 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45242 - "POST /v1/audio/speech HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1475530]
+2026-11-29 19:32:04,018 [INFO] sglang_omni.serve.launcher: Shutting down pipeline …
+2026-11-29 19:32:04,019 [INFO] sglang_omni.pipeline.coordinator: Sent shutdown to stage: preprocessing
+2026-11-29 19:32:04,019 [INFO] sglang_omni.pipeline.coordinator: Sent shutdown to stage: generation
+2026-11-29 19:32:04,181 [INFO] sglang_omni.pipeline.coordinator: Coordinator completion loop cancelled
+2026-11-29 19:32:04,184 [INFO] sglang_omni.pipeline.coordinator: Coordinator stopped
+2026-11-29 19:32:04,184 [INFO] sglang_omni.serve.launcher: Pipeline stopped.
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

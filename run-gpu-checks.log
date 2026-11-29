@@ -1,0 +1,15 @@
+START music3/unit-tests
+FINISH music3/unit-tests 0 85.65
+START stable-audio3/unit-tests
+FINISH stable-audio3/unit-tests 0 38.02
+START stable-audio3/real-model-tests
+FINISH stable-audio3/real-model-tests 0 48.94
+START stable-audio3/benchmark-default
+FINISH stable-audio3/benchmark-default 0 74.07
+START stable-audio3/benchmark-eager
+FINISH stable-audio3/benchmark-eager 0 86.32
+START music3/real-model-tests
+FINISH music3/real-model-tests 0 224.51
+START music3/benchmark
+FINISH music3/benchmark 0 711.59
+GPU_CHECKS_FINISHED
