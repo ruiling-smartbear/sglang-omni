@@ -7,10 +7,15 @@ if [[ $# -ne 5 ]]; then
 fi
 
 model_kind=$1
-source_directory=$2
-model_snapshot=$3
-output_root=$4
 gpu_uuid=$5
+
+absolute_path() {
+  python -c 'import pathlib, sys; print(pathlib.Path(sys.argv[1]).resolve())' "$1"
+}
+
+source_directory=$(absolute_path "$2")
+model_snapshot=$(absolute_path "$3")
+output_root=$(absolute_path "$4")
 
 export CUDA_VISIBLE_DEVICES="$gpu_uuid"
 export HF_HUB_OFFLINE=1
@@ -34,17 +39,19 @@ case "$model_kind" in
     ;;
   stable-audio3)
     for mode in default eager; do
-      server_flags=()
+      benchmark_command=(
+        python -m benchmarks.eval.benchmark_music_generation
+        --model-path "$model_snapshot"
+        --model-revision d4d3579395a8ac0df4ab13b5b1d7138ce7290f81
+        --expected-sha 67e64bf983a1f2fc92afbef734a4207fc00edf57
+        --plan benchmarks/dataset/stable_audio3_http.json
+        --output-dir "$output_root/benchmark-$mode" --port 18528
+        --server-args --model-name stabilityai/stable-audio-3-medium
+      )
       if [[ "$mode" == eager ]]; then
-        server_flags=(--generation.factory.enable_torch_compile false --generation.factory.enable_cuda_graph false)
+        benchmark_command+=(--generation.factory.enable_torch_compile false --generation.factory.enable_cuda_graph false)
       fi
-      python -m benchmarks.eval.benchmark_music_generation \
-        --model-path "$model_snapshot" \
-        --model-revision d4d3579395a8ac0df4ab13b5b1d7138ce7290f81 \
-        --expected-sha 67e64bf983a1f2fc92afbef734a4207fc00edf57 \
-        --plan benchmarks/dataset/stable_audio3_http.json \
-        --output-dir "$output_root/benchmark-$mode" --port 18528 \
-        --server-args --model-name stabilityai/stable-audio-3-medium "${server_flags[@]}"
+      "${benchmark_command[@]}"
     done
     ;;
   *)

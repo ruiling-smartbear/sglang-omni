@@ -42,6 +42,8 @@ bash reproduce.sh stable-audio3 SOURCE_DIR MODEL_SNAPSHOT OUTPUT_ROOT GPU_UUID
 
 [reproduce.sh](reproduce.sh) invokes the benchmark driver and workload shipped at each pinned PR head. It uses one visible GPU and new output directories. The per-task JSON records retain the exact test commands, working directories and environment values; replace the original task root when reproducing tests on another host.
 
+Source, checkpoint and output paths can be absolute or relative to the directory where you invoke the script, including paths containing spaces. Keep OUTPUT_ROOT outside the source checkout so the driver's clean-source check remains valid. The wrapper also supports Bash 3.2; its path handling and both Stable Audio configurations were checked with a command recorder, without rerunning GPU measurements.
+
 ## Artifact layout
 
 - Each benchmark directory contains manifest.json, plan.json, warmup.jsonl, requests.jsonl, summary.json and server.log.
