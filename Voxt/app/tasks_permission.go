@@ -334,7 +334,7 @@ func (v *taskAskViewState) describeBrowser(translator *i18n.Translator, step har
 	label := plainText(strings.ReplaceAll(args.Label, "\n", `\n`))
 	switch args.Action {
 	case "open":
-		v.Sentence = translator.T("Open this page in a separate background Chrome browser?")
+		v.Sentence = translator.T("Open this page in an isolated background browser?")
 	case "read":
 		v.Sentence = translator.T("Share this page’s text and controls with your task model?")
 		if id := taskVideoID(taskSourceURL(args.URL)); id != "" && taskVideoSite(id) == "Bilibili" {
@@ -355,11 +355,11 @@ func (v *taskAskViewState) describeMailBrowser(translator *i18n.Translator, ask 
 	if ask.MailProvider != "" {
 		v.MailLogin = true
 		v.Sentence = translator.T("Sign in to %s", ask.MailProvider)
-		v.Where = translator.T("Open a separate Chrome window to sign in. Your usual browser stays separate.")
+		v.Where = translator.T("Sign in using a separate browser window. Your usual tabs stay private.")
 		v.Impact = ""
 		v.Confirm = translator.T("Sign in")
 		if ask.MailResume {
-			v.Where = translator.T("Sign in using Chrome, then come back here. Do not put passwords or verification codes in the chat.")
+			v.Where = translator.T("Use the browser window to sign in, then return here. Keep passwords and verification codes out of the chat.")
 			v.Confirm = translator.T("I’ve signed in")
 		}
 	} else if m := ask.Mail; m != nil {
