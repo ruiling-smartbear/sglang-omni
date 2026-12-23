@@ -425,5 +425,15 @@
   "Check what already happened before trying again. Sending or submitting twice can create duplicates. Add instructions to continue.": "请先核对已完成的操作，避免重复发送或提交。补充下一步指令后再继续。",
   "Review before retrying": "先核对再继续",
   "Add to Notes…": "存到备忘录…",
-  "Notes is unavailable. Copy the result and paste it into Notes.": "无法打开备忘录，请复制结果后手动粘贴。"
+  "Notes is unavailable. Copy the result and paste it into Notes.": "无法打开备忘录，请复制结果后手动粘贴。",
+  "Open Chrome and allow Accessibility for Voxt.": "请打开 Chrome 并允许 Voxt 使用辅助功能。",
+  "Choose a regular HTTPS page in Chrome and check Accessibility access.": "请在 Chrome 中选择普通 HTTPS 网页，并检查辅助功能权限。",
+  "Read the current Chrome page on %s?": "允许读取 Chrome 当前的 %s 页面吗？",
+  "Chrome grants browser-wide debugging access. Voxt checks tab addresses and adds only this page’s text to your draft. Sending shares it with your task model. Always allow applies only when you click the globe. Reset access in the Voxt menu bar.": "Chrome 会授予整个浏览器的调试权限。Voxt 核对标签页地址，只将当前页正文加入草稿。发送后，任务模型会收到正文。始终允许仅在你点击地球图标时生效，可从 Voxt 菜单栏重置。",
+  "Deny": "拒绝",
+  "Always allow this site": "始终允许此网站",
+  "The draft changed. Remove the source and try again.": "草稿已切换，请移除来源后重试。",
+  "Enable remote debugging at chrome://inspect/#remote-debugging and approve Chrome’s prompt.": "请在 chrome://inspect/#remote-debugging 开启远程调试，并允许 Chrome 的连接请求。",
+  "Cannot verify a single readable Chrome tab. Remove the source and try again.": "无法确认唯一可读取的 Chrome 标签页，请移除来源后重试。",
+  "Add the current Chrome page": "添加 Chrome 当前网页"
 }

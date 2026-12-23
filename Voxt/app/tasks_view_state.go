@@ -49,6 +49,7 @@ type tasksViewState struct {
 
 // taskDraftViewState is the draft, as the page and the panel show it.
 type taskDraftViewState struct {
+	ChromePreview  string          `json:"-"`
 	Attachment     string          `json:"attachment,omitempty"`
 	FileError      bool            `json:"file_error,omitempty"`
 	ReturnFinishes bool            `json:"-"`
@@ -195,6 +196,7 @@ func buildTaskDraft(translator *i18n.Translator, in tasksViewStateInput) taskDra
 	state := taskDraftViewState{NewDraft: in.NewDraft, To: in.To, Blocks: taskBlocks(translator, in), Problem: in.Problem, Sending: in.Sending}
 	state.Ready = len(state.Blocks) == 0 && !in.Sending && strings.TrimSpace(in.Draft) != ""
 	if files := in.Selection.files; files != nil {
+		state.ChromePreview = noteExcerpt(oneLine(plainText(files.preview)))
 		state.Attachment = translator.T("Send extracted text only: %s", files.names)
 		if files.blocked() {
 			state.Ready = false

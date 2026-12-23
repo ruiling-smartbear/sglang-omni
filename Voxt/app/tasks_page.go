@@ -33,6 +33,7 @@ type tasksActions interface {
 	taskMicrophone()
 	cancelSession()
 	dropTaskSelection()
+	attachChrome(to string)
 	attachTaskFiles(to string, paths []string)
 	removeTaskFiles()
 	chooseTaskExample(text string)
