@@ -17,13 +17,17 @@ import (
 // Each drop belongs to its draft, even while parked. Only the UI thread
 // updates it. Paths stay in the local worker, never in the task prompt.
 type taskFiles struct {
-	names, text, problem string
+	names, text, problem, preview string
+	cancel                        func()
 }
 
 func (f *taskFiles) blocked() bool { return f != nil && f.text == "" }
 
 func (a *app) removeTaskFiles() {
 	if !a.tasks.sending {
+		if f := a.tasks.selection.files; f != nil && f.cancel != nil {
+			f.cancel()
+		}
 		a.tasks.selection.files = nil
 	}
 }

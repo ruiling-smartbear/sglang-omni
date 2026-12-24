@@ -33,7 +33,8 @@ type Features struct {
 	// cursor is. Only a tap; empty keys: off.
 	Note Hotkey `json:"note"`
 	// TasksOn enables the experimental DeepSeek Harness integration.
-	TasksOn bool `json:"tasksOn,omitempty"`
+	TasksOn         bool     `json:"tasksOn,omitempty"`
+	ChromeReadSites []string `json:"chromeReadSites,omitempty"`
 	// TaskComputer exposes the optional tool, without granting app access.
 	TaskComputer bool `json:"taskComputer,omitempty"`
 	// TaskCapsule keeps a floating status visible after folding a task.

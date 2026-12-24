@@ -295,7 +295,7 @@ func taskDraftField(c *ui.Context, draft *taskDraftViewState, placeholder string
 			if draft.FileError {
 				color = k.Warning
 			}
-			ui.Text(c, draft.Attachment).FontSize(12).TextColor(color).SingleLine().Ellipsis("…").MinWidth(0).Tooltip(draft.Attachment)
+			ui.Text(c, draft.Attachment).FontSize(12).TextColor(color).SingleLine().Ellipsis("…").MinWidth(0).Tooltip(strings.TrimSpace(draft.Attachment + "\n" + draft.ChromePreview))
 			if iconButton(c.Key("remove-files"), icons.Close, i18n.T("Remove files")).Disabled(draft.Sending).Clicked() {
 				actions.removeTaskFiles()
 			}
@@ -323,6 +323,7 @@ func taskDraftField(c *ui.Context, draft *taskDraftViewState, placeholder string
 		if draft.Recognizing || draft.Voice != nil && draft.Voice.Recording {
 			return // Review the transcript before sending it.
 		}
+		chromeDraftButton(c, draft, actions)
 		ui.Spacer(c)
 		stop := draft.CanStop && c.Shortcut(ui.Cmd, ui.KeyPeriod)
 		if draft.CanStop && strings.TrimSpace(local.draft) == "" {
