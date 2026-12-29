@@ -5,9 +5,10 @@ import unittest
 from collections.abc import AsyncIterator
 from unittest.mock import AsyncMock, patch
 
-from gateway import executor
 from gateway.dialogue import PanelChange, compare_panel
-from gateway.executor import Executor, Tabs
+from gateway.executor import executor
+from gateway.executor.executor import Executor
+from gateway.executor.tabs import Tabs
 from PIL import Image, ImageDraw
 
 
@@ -79,7 +80,11 @@ class DialogueGuardTest(unittest.IsolatedAsyncioTestCase):
         point = (742, 178)
         before = panel("Take the north path")
         after = panel("Leave the station")
-        self.assertTrue(executor.looks_same(before, after))
+        self.assertTrue(
+            executor.looks_same(
+                executor.ScreenSample(before), executor.ScreenSample(after)
+            )
+        )
         self.assertEqual(compare_panel(before, after, point), PanelChange.CHANGED)
         self.assertEqual(compare_panel(before, frame(), point), PanelChange.LOST)
         self.assertIsNone(compare_panel(panel("Too tall", top=60), frame(), point))
@@ -102,16 +107,23 @@ class DialogueGuardTest(unittest.IsolatedAsyncioTestCase):
 
         with (
             patch.object(agent, "snap", new_callable=AsyncMock),
+            patch.object(agent, "laid_out", return_value=None),
+            patch.object(agent, "read_page_lines", return_value=[]),
             patch.object(agent, "read_target", return_value=("", False, False)),
+            patch.object(agent, "read_pressed", return_value=(False, False, [])),
+            patch.object(executor.browser, "SETTLE_S", 0),
             patch.multiple(
                 executor,
                 DIALOGUE_GUARD=True,
                 DESKTOP=False,
                 MACOS=False,
-                SETTLE_S=0,
                 STYLE="line",
             ),
-            patch.object(agent, "screenshot", side_effect=shots),
+            patch.object(
+                agent,
+                "screenshot",
+                side_effect=lambda: shots[page.mouse.click.await_count],
+            ),
             patch.object(
                 agent,
                 "deltas",
@@ -128,24 +140,29 @@ class DialogueGuardTest(unittest.IsolatedAsyncioTestCase):
 
     async def test_button_click_batch_preserves_all_actions(self) -> None:
         page = AsyncMock()
-        page.evaluate.return_value = True
+        page.evaluate.side_effect = (
+            lambda script, *args: "document.elementFromPoint(x,y)?.closest" in script
+        )
         agent = Executor("offline", "scripted", Tabs([page]), AsyncMock(), AsyncMock())
         agent.may_act.set()
         with (
             patch.object(agent, "snap", new_callable=AsyncMock),
+            patch.object(agent, "laid_out", return_value=None),
+            patch.object(agent, "read_page_lines", return_value=[]),
             patch.object(agent, "read_target", return_value=("", False, False)),
+            patch.object(agent, "read_pressed", return_value=(False, False, [])),
+            patch.object(executor.browser, "SETTLE_S", 0),
             patch.multiple(
                 executor,
                 DIALOGUE_GUARD=True,
                 DESKTOP=False,
                 MACOS=False,
-                SETTLE_S=0,
                 STYLE="line",
             ),
             patch.object(
                 agent,
                 "screenshot",
-                side_effect=[frame("Add one"), frame("Add one", True)],
+                side_effect=lambda: frame("Add one", page.mouse.click.await_count == 4),
             ),
             patch.object(
                 agent,
@@ -172,27 +189,24 @@ class DialogueGuardTest(unittest.IsolatedAsyncioTestCase):
         absent = frame(motion=True)
         with (
             patch.object(agent, "snap", new_callable=AsyncMock),
+            patch.object(agent, "laid_out", return_value=None),
+            patch.object(agent, "read_page_lines", return_value=[]),
             patch.object(agent, "read_target", return_value=("", False, False)),
+            patch.object(agent, "read_pressed", return_value=(False, False, [])),
+            patch.object(executor.browser, "SETTLE_S", 0),
             patch.multiple(
                 executor,
                 DIALOGUE_GUARD=True,
                 DESKTOP=False,
                 MACOS=False,
-                SETTLE_S=0,
                 STYLE="line",
             ),
             patch.object(
                 agent,
                 "screenshot",
-                side_effect=[
-                    original,
-                    absent,
-                    absent,
-                    absent,
-                    original,
-                    absent,
-                    absent,
-                ],
+                side_effect=lambda: (
+                    original if page.mouse.click.await_count in (0, 2) else absent
+                ),
             ),
             patch.object(
                 agent,
