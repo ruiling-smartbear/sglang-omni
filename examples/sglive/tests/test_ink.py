@@ -2,7 +2,6 @@
 
 import asyncio
 import unittest
-from types import SimpleNamespace
 from unittest.mock import AsyncMock, Mock, patch
 
 from gateway import config
@@ -25,7 +24,13 @@ class InkTest(unittest.IsolatedAsyncioTestCase):
             patch.object(
                 routing,
                 "settings",
-                SimpleNamespace(supervised=True, native_client=True, multi_cursor=True),
+                routing.settings.model_copy(
+                    update={
+                        "supervised": True,
+                        "native_client": True,
+                        "multi_cursor": True,
+                    }
+                ),
             )
         )
         self.route = self.enterContext(
