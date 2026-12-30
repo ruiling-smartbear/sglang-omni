@@ -30,6 +30,11 @@ footer{padding:14px 20px;border-top:1px solid #e2e6ee;font-size:14px;flex-wrap:w
 #tip{font-size:16px;line-height:1.6;margin:16px 0 6px}
 [hidden]{display:none!important}
 @media(max-width:700px){.cluster,.tools,nav{gap:6px;flex-wrap:wrap}button,select{font-size:13px;padding:7px 9px}main{margin:12px auto}header{padding:12px}.brand{font-size:16px}footer{padding:10px}small{font-size:11px}}
+#panel,#agents{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#panel{margin-bottom:12px}#agents{font-size:13px;margin:10px 0;gap:16px}
+#goal{flex:1;min-width:200px;border:1px solid #dce1e9;border-radius:9px;padding:10px;font:inherit}
+#labToggle{cursor:pointer;display:flex;align-items:center;gap:5px}
+input[type=checkbox]{width:18px;height:18px;accent-color:#6554dc}
 </style>
 <header>
 <div class="cluster"><svg width="32" height="32" viewBox="0 0 32 32"><path fill="#6554dc" d="M2 2L25 14 15 17 11 28Z"/><path fill="#ef7345" d="M30 12L17 23 24 23 29 30Z"/></svg><span class="brand">SGLive</span><small>多光标实验室</small></div>
@@ -39,11 +44,17 @@ footer{padding:14px 20px;border-top:1px solid #e2e6ee;font-size:14px;flex-wrap:w
 <nav><div class="cluster"><button id="size" aria-pressed="true">调整画框</button><button id="paint" aria-pressed="false">同步绘画</button></div>
 <div class="cluster"><button id="load">换张图片</button><input type="file" accept="image/png,image/webp,image/jpeg" hidden id="file">
 <select hidden id="count" aria-label="光标总数"><option value="2">2 个光标</option><option value="4" selected>4 个光标</option><option value="8">8 个光标</option></select>
+<label id="labToggle"><input type="checkbox" id="intelligent">智慧協作</label>
 <button id="switch" aria-pressed="false"><i></i>辅助光标</button></div></nav>
+<div id="panel" hidden>
+<select id="engine" aria-label="協作方式"><option value="learn">從我的操作學習</option><option value="model">本機 SGLang</option></select>
+<button id="teach">示範一組</button><button id="forget">清除記憶</button>
+<input id="goal" hidden maxlength="240" placeholder="說明你想達到的效果，只向本機模型傳送文字與邊界座標">
+</div>
 <section><canvas width="2240" height="1000" aria-label="交互画布"></canvas>
 <footer><span id="status" role="status"></span><span id="meter"></span></footer></section>
-<div id="tip"></div>
-<div class="sub">本地试用 · 鼠标辅助使用几何规则，触屏可直接多指绘画。图片只在当前页面处理。按 Esc 取消本次操作。</div>
+<div id="agents" hidden></div><div id="tip"></div>
+<div class="sub">示範記憶僅保留於此頁。一般輔助使用幾何規則。圖片不離開本頁。按 Esc 取消。</div>
 </main>
 <script>
 const $=id=>document.getElementById(id), canvas=document.querySelector("canvas"), c=canvas.getContext("2d");
@@ -53,10 +64,153 @@ let frame=initial(), picture=null, strokes=[], mode="size", assist=false;
 let drag=null, hover=null, live=new Map(), transaction=null, history=[], touchPeak=0;
 const limit=(v,a,b)=>Math.min(b,Math.max(a,v));
 const pos=e=>{const b=canvas.getBoundingClientRect();return [(e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height]};
+// Each edge estimates its own signed displacement from user demonstrations.
+// No built-in mirror or aspect-ratio policy is used in this mode.
+const sides=["left","top","right","bottom"], labels=["左","上","右","下"];
+let coaching=null, samples=[], feedback="", activePlan=null, sequence=0;
+const edges=f=>[f.x-f.w/2,f.y-f.h/2,f.x+f.w/2,f.y+f.h/2];
+const role=k=>!k||k.u*k.v?-1:k.u<0?0:k.v<0?1:k.u>0?2:k.v>0?3:-1;
+const agentMode=()=>mode==="size"&&$("intelligent").checked;
+const localAI=()=>agentMode()&&$("engine").value==="model";
+function feature(f){return edges(f).map((v,i)=>v/(i%2?H:W))}
+function infer(index,lead,f,distance){
+ const v=feature(f);
+ let energy=0,cross=0,residual=0;
+ for(const s of samples){
+  if(s.lead!==lead||distance*s.dx<=0)continue;
+  const dx=s.dx,dy=s.delta[index];
+  const diff=v.reduce((a,b,i)=>a+(b-s.context[i])**2,0);
+  if(diff>.12)continue;
+  const weight=Math.exp(-32*diff)/Math.abs(dx);
+  energy+=weight*dx*dx;cross+=weight*dx*dy;residual+=weight*dy*dy
+ }
+ if(energy<4)return {gain:0,note:"無相似示範"};
+ const gain=cross/energy;
+ const deviation=Math.sqrt(Math.max(0,residual/energy-gain*gain));
+ if(deviation>.23)return {gain:0,note:"示範不一致"};
+ return {gain:limit(gain,-3,3),note:Math.abs(gain)<.02?"保持原位":"從示範學習"}
+}
+function stopPlan(){
+ sequence++;
+ activePlan?.abort();
+ activePlan=null
+}
+function learn(){
+ if(!coaching){
+  cancel();coaching={start:snapshot(),lead:-1};
+  feedback="先拖你要控制的邊，再拖其他邊，示範它們該怎麼配合。"
+ }else{
+  if(drag||coaching.lead<0)return;
+  const {lead,start}=coaching;
+  const delta=edges(frame).map((v,i)=>v-edges(start.frame)[i]);
+  if(Math.abs(delta[lead])<8){feedback="主邊至少移動 8 像素。";render();return}
+  samples.push({context:feature(start.frame),lead,dx:delta[lead],delta});
+  if(samples.length>48)samples.shift();
+  restore(start);coaching=null;
+  feedback="已學習，畫框已回到起點。現在再拖同一邊，試試不同的距離。"
+ }
+ render()
+}
+function abortLesson(){
+ if(coaching){restore(coaching.start);coaching=null;feedback="已取消示範"}
+}
+function moveAgents(d,p){
+ const f=d.before.frame,orig=edges(f),at=d.edge;
+ const coord=at%2;
+ const diff=p[coord]-d.start[coord];
+ const low=at<2,span=coord?84:128;
+ const raw=orig[at]+diff;
+ const actual=low?limit(raw,26,orig[at+2]-span):limit(raw,orig[at-2]+span,(coord?H:W)-26);
+ const delta=actual-orig[at];
+ const next=orig.slice();next[at]=actual;
+ d.point=p;
+ if(d.solo||coaching||Math.abs(delta)<6){
+  stopPlan();d.assistants=null;d.direction=0
+ }else if(d.direction!==Math.sign(delta)){
+  stopPlan();d.direction=Math.sign(delta);
+  d.assistants=sides.map((name,i)=>i===at?null:localAI()?{gain:0,note:"判斷中"}:infer(i,at,f,delta));
+  if(localAI())requestPlans(d,delta);
+ }
+ if(d.assistants){
+  d.assistants.forEach((a,i)=>{
+   if(!a||Math.abs(a.gain)<.02)return;
+   const min=i%2?84:128;
+   next[i]=i<2?limit(orig[i]+delta*a.gain,26,next[i+2]-min):
+      limit(orig[i]+delta*a.gain,next[i-2]+min,(i%2?H:W)-26)
+  })
+ }
+ frame={x:(next[0]+next[2])/2,y:(next[1]+next[3])/2,w:next[2]-next[0],h:next[3]-next[1]}
+}
+async function requestPlans(d,delta){
+ const goal=$("goal").value.trim();
+ if(!goal||location.protocol!=="http:"||location.hostname!=="127.0.0.1"){
+  for(const a of d.assistants)if(a)a.note=goal?"需啟動本機服務":"請輸入目標";
+  return
+ }
+ const token=sequence;
+ activePlan=new AbortController();
+ try{
+  const res=await fetch("/plan",{method:"POST",headers:{"Content-Type":"application/json"},
+   signal:activePlan.signal,body:JSON.stringify({goal,edges:edges(d.before.frame),lead:sides[d.edge],delta})});
+  if(!res.ok)throw Error(res.status===429?"請稍後再試":"模型未連線");
+  const decisions=await res.json();
+  if(sequence!==token||drag!==d)return;
+  d.assistants=d.assistants.map((a,i)=>{
+   if(!a)return null;
+   const b=decisions[sides[i]];
+   if(!b||!Number.isFinite(b.gain)||Math.abs(b.gain)>3||typeof b.note!=="string")return {gain:0,note:"無有效回覆"};
+   return b
+  });
+  moveAgents(d,d.point);render()
+ }catch(err){
+  if(sequence!==token||drag!==d)return;
+  for(const a of d.assistants)if(a)a.note=err.message==="請稍後再試"?err.message:"模型未連線";
+  render()
+ }
+}
+function showAgents(){
+ const lead=drag?.edge??-1;
+ $("agents").replaceChildren();
+ handles().slice(0,4).forEach((k,n)=>{
+  const i=role(k),a=drag?.assistants?.[i];
+  const tag=document.createElement("span");
+  tag.textContent=labels[i]+" · "+(i===lead?"你":a?a.note:"待命");
+  tag.style.color=palette[i+1];
+  $("agents").append(tag);
+  if(i===lead)pointer(k.x,k.y,0,"你");
+  else if(a&&Math.abs(a.gain)>=.02)pointer(k.x,k.y,i+1,labels[i]+"側")
+ });
+ $("teach").textContent=coaching?"完成示範":"示範一組";
+ $("teach").disabled=!!coaching&&coaching.lead<0;
+ $("forget").disabled=!samples.length||!!coaching;
+ $("forget").textContent="清除記憶 ("+samples.length+")";
+ $("status").textContent=coaching?(coaching.lead<0?"示範中 · 先拖主邊":"示範中 · 主邊在"+labels[coaching.lead]+"側，現在調整其他邊"):localAI()?"SGLang · 各邊獨立決策":"本機學習 · 每邊獨立預測";
+ $("tip").textContent=coaching?"先後拖動不同邊，點「完成示範」儲存。沒有移動的邊會學習保持原位。":feedback||(localAI()?"先寫下目標，再拖住一條邊。放手立即停止，沒有模型回覆時光標保持待命。":"點「示範一組」，先拉右邊，再拉左邊或上下邊。完成後重新拖右邊。按 Alt 可暫停協作。");
+ if(localAI()&&location.protocol==="file:")$("tip").textContent="請從本機協作服務開啟此頁。直接開啟檔案時，僅可從示範學習。";
+ $("undo").disabled=!!coaching||!history.length;
+ for(const id of ["load","save","reset","engine"])$(id).disabled=!!coaching
+}
+function refreshMode(){
+ cancel();abortLesson();feedback="";
+ const on=agentMode();
+ $("panel").hidden=!on;
+ $("switch").hidden=on;
+ $("labToggle").hidden=mode!=="size";
+ $("goal").hidden=!localAI();
+ $("teach").hidden=$("forget").hidden=localAI();
+ for(const id of ["load","save","reset","engine"])$(id).disabled=false;
+ render()
+}
+$("intelligent").onchange=$("engine").onchange=refreshMode;
+$("teach").onclick=learn;
+$("forget").onclick=()=>{cancel();samples=[];feedback="本頁示範已清除";render()};
+$("goal").oninput=()=>{cancel();feedback="";render()};
+
 function snapshot(){return {frame:{...frame},picture,strokes:strokes.slice()}}
 function restore(s){({frame,picture,strokes}=s)}
 function remember(s){history.push(s);if(history.length>24)history.shift()}
 function cancel(){
+ stopPlan();
  if(drag)restore(drag.before);
  if(transaction)restore(transaction);
  transaction=drag=hover=null;live.clear();render()
@@ -111,9 +265,10 @@ function hit([px,py]){
 function resize([px,py]){
  const {before:{frame:f},u,v,start:[ax,ay],pair}=drag;
  const dx=px-ax,dy=py-ay,edge=26;
+ if(drag.edge>=0){moveAgents(drag,[px,py]);return}
  if(!u&&!v){
   let x=limit(f.x+dx,f.w/2+edge,W-edge-f.w/2),y=limit(f.y+dy,f.h/2+edge,H-edge-f.h/2);
-  if(assist){if(Math.abs(x-W/2)<10)x=W/2;if(Math.abs(y-H/2)<10)y=H/2}
+  if(assist&&!agentMode()){if(Math.abs(x-W/2)<10)x=W/2;if(Math.abs(y-H/2)<10)y=H/2}
   frame={...f,x,y};return
  }
  function axis(center,length,dir,delta,max,min){
@@ -152,13 +307,13 @@ function render(clean=false){
   artwork();if(clean)return;
   const handle=drag||hover||{u:1,v:0};
   const active=handles().find(k=>k.u===handle.u&&k.v===handle.v);
-  const pair=drag?drag.pair:assist;
+  const pair=!agentMode()&&(drag?drag.pair:assist);
   if(pair||drag){
    c.setLineDash([5,6]);line([[x,0],[x,H]],"#b9adf6");line([[0,y],[W,y]],"#b9adf6");c.setLineDash([])
   }
   c.strokeStyle="#6c55da";c.lineWidth=1.6;c.strokeRect(x-w/2,y-h/2,w,h);
   for(const k of handles()){circle(k.x,k.y,6.5,"#6753cf");circle(k.x,k.y,4.4,"white")}
-  if(active){
+  if(active&&!agentMode()){
    if(pair)pointer(2*x-active.x,2*y-active.y,1,"辅助");
    pointer(active.x,active.y,0,"你")
   }
@@ -177,13 +332,18 @@ function render(clean=false){
   $("tip").textContent="在中间附近画一条曲线。开启辅助后，鼠标笔迹会绕中心旋转复制。多指触摸时按各自轨迹绘制。"
  }
  $("undo").disabled=!history.length;
+ $("agents").hidden=!agentMode();
+ if(agentMode())showAgents();
 }
 canvas.onpointerdown=e=>{
  if(e.button!==0||drag)return;
  const p=pos(e);const touch=e.pointerType==="touch";
  if(mode==="size"){
   const k=hit(p);if(!k)return;
-  drag={...k,before:snapshot(),start:p,pair:assist&&!e.altKey}
+  const edge=agentMode()?role(k):-1;
+  if(agentMode()&&edge<0){feedback="智慧協作時，請拖四條邊中間的白點。";render();return}
+  feedback="";
+  drag={...k,before:snapshot(),start:p,pair:!agentMode()&&assist&&!e.altKey,edge,solo:e.altKey}
  }else{
   if(live.size&&(!touch||![...live.values()][0].touch))return;
   if(!live.size)transaction=snapshot();
@@ -208,17 +368,23 @@ canvas.onpointermove=e=>{
  render()
 };
 canvas.onpointerup=e=>{
- if(drag&&canvas.hasPointerCapture(e.pointerId)){resize(pos(e));remember(drag.before);drag=null;hover=hit(pos(e))}
+ if(drag&&canvas.hasPointerCapture(e.pointerId)){resize(pos(e));stopPlan();
+  if(coaching){
+   const i=drag.edge;
+   if(coaching.lead<0){if(Math.abs(edges(frame)[i]-edges(drag.before.frame)[i])>=8)coaching.lead=i;else restore(drag.before)}
+  }else remember(drag.before);
+  drag=null;hover=hit(pos(e))}
  if(live.delete(e.pointerId)&&!live.size){remember(transaction);transaction=null;hover=null}
  render()
 };
 canvas.onpointerleave=()=>{hover=null;render()};
 canvas.onpointercancel=cancel;
 window.addEventListener("blur",cancel);
+window.addEventListener("pagehide",cancel);
 function choose(next){
- cancel();mode=next;history=[];hover=null;
+ cancel();abortLesson();mode=next;history=[];hover=null;
  for(const id of ["size","paint"])$(id).setAttribute("aria-pressed",id===mode);
- $("count").hidden=mode==="size";$("load").hidden=mode!=="size";render()
+ $("count").hidden=mode==="size";$("load").hidden=mode!=="size";refreshMode()
 }
 $("paint").onclick=()=>choose("paint");$("size").onclick=()=>choose("size");
 $("switch").onclick=()=>{cancel();assist=!assist;$("switch").setAttribute("aria-pressed",assist);render()};
@@ -240,7 +406,8 @@ $("save").onclick=()=>{
  const a=document.createElement("a");a.download="SGLive.png";a.href=out.toDataURL();a.click();render()
 };
 document.onkeydown=e=>{
- if(e.key==="Escape")cancel();
+ if(e.key==="Escape"){cancel();abortLesson();render()}
+ if(e.target===$("goal"))return;
  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();$("undo").click()}
 };
 render()
