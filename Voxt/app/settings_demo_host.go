@@ -177,9 +177,6 @@ func (host *meetingDemoHost) setTaskPermission(mode string) {
 }
 func (host *meetingDemoHost) revokeTaskPermissions() { host.record("revokeTaskPermissions") }
 
-func (host *meetingDemoHost) setSGLiveLocalSpeakers(on bool) {
-	host.record("setSGLiveLocalSpeakers %t", on)
-}
 func (host *meetingDemoHost) setSessionsOn(on bool)  { host.record("setSessionsOn %t", on) }
 func (host *meetingDemoHost) setKeepHistory(on bool) { host.record("setKeepHistory %t", on) }
 func (host *meetingDemoHost) setKeepAudio(on bool)   { host.record("setKeepAudio %t", on) }
@@ -275,4 +272,8 @@ func (host *meetingDemoHost) setMuteOutput(on bool) { host.record("setMuteOutput
 func (host *meetingDemoHost) setProxyMode(mode int) { host.record("setProxyMode %d", mode) }
 func (host *meetingDemoHost) setDownloadSource(source int) {
 	host.record("setDownloadSource %d", source)
+}
+
+func (host *meetingDemoHost) setSGLiveLocalSpeakers(on bool) {
+	host.record("setSGLiveLocalSpeakers %t", on)
 }

@@ -8,17 +8,17 @@ import (
 )
 
 type settingsExperimentalLocalUI struct {
-	sessionsOn bool
+	localSpeakers, localAvailable bool
+	sessionsOn                    bool
 }
 
 // labSessions are the rows of Ask's Sessions, in Experiments.
 func labSessions(c *ui.Context, state settingsExperimentalViewState, actions settingsExperimentalActions, local *settingsExperimentalLocalUI) {
-	if state.LocalSpeakers != nil {
+	if local.localAvailable {
 		title := i18n.T("SG Live local multi-speaker control")
 		settingRowTip(c, "ex-local-speakers", title, i18n.T("Share the SGLive microphone only with trusted people. Two distinct voices within a minute enable estimated speaker labels. Say SGLive to join an active task. Use the bar buttons for approvals. Detection pauses during recordings."), func() {
-			on := *state.LocalSpeakers
-			if toggle(c.Key("ex-local-speakers-switch"), &on).Label(title).Changed() {
-				actions.setSGLiveLocalSpeakers(on)
+			if toggle(c.Key("ex-local-speakers-switch"), &local.localSpeakers).Label(title).Changed() {
+				actions.setSGLiveLocalSpeakers(local.localSpeakers)
 			}
 		})
 	}

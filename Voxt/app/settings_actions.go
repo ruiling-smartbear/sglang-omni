@@ -122,8 +122,8 @@ type settingsSGLiveActions interface {
 }
 
 type settingsExperimentalActions interface {
-	setSGLiveLocalSpeakers(on bool)
 	navigate(path string)
+	setSGLiveLocalSpeakers(on bool)
 	setSessionsOn(on bool)
 	privacyActions
 }
