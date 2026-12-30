@@ -46,7 +46,8 @@ type Gateway struct {
 	Polish    bool          // it asks Ears for a request to be polished
 	ReadyWait time.Duration // 0: gatewayReadyWait
 	// ApproveAll: ordinary actions ask for no confirmation.
-	ApproveAll bool
+	ApproveAll  bool
+	MultiCursor bool
 	// Started and Ended run before the gateway can act and after its process
 	// is gone, Mic when the microphone goes on or off or did not, Typing when the user
 	// starts or ends typing in the bar, and Log takes what Voxt's log says of it. Each
@@ -150,6 +151,9 @@ func (g Gateway) Start(ctx context.Context, model Model, asr string) (*Run, erro
 	}
 	if g.Style.Large {
 		args = append(args, "--large-bar")
+	}
+	if g.MultiCursor {
+		args = append(args, "--multi-cursor")
 	}
 	if g.Style.Theme != "" {
 		args = append(args, "--bar-theme", g.Style.Theme)

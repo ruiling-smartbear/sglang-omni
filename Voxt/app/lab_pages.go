@@ -108,6 +108,17 @@ func labOpenLayer(test *labTestViewState, layer string, actions labNavigation, l
 
 // labExperiments are what is not settled yet.
 func labExperiments(c *ui.Context, state settingsExperimentalViewState, actions settingsExperimentalActions, local *settingsExperimentalLocalUI) {
+	if state.MultiCursor != nil {
+		settingGroup(c, "", func() {
+			title := i18n.T("SG Live multi-cursor control")
+			settingRowTip(c, "ex-multi-cursor", title, i18n.T("Say “split into four cursors”, “circle here” or “highlight here” to mark the screen without clicking. Marks fade automatically. Changing this setting closes the SGLive bar."), func() {
+				on := *state.MultiCursor
+				if toggle(c.Key("ex-multi-cursor-switch"), &on).Label(title).Changed() {
+					actions.setSGLiveMultiCursor(on)
+				}
+			})
+		})
+	}
 	settingGroup(c, "", func() { labSessions(c, state, actions, local) })
 	if state.SGLive != nil {
 		sgliveSettings(c, *state.SGLive, actions)

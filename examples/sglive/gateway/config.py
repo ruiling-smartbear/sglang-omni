@@ -203,6 +203,11 @@ class Settings(BaseModel):
     )
     status_bar: bool = option(True, "screen", "status bar above every window")
     large_bar: bool = option(False, "screen", "larger macOS controls and captions")
+    multi_cursor: bool = option(
+        False,
+        "screen",
+        "enable temporary, click-through annotations in the native Voxt bar on macOS",
+    )
     bar_theme: Literal["light", "dark", "black"] = option(
         "dark",
         "screen",
@@ -384,6 +389,8 @@ class Settings(BaseModel):
 
     @model_validator(mode="after")
     def validate_native_client(self) -> Settings:
+        if self.multi_cursor and not (self.supervised and self.native_client):
+            raise ValueError("--multi-cursor requires --supervised --native-client")
         if not self.native_client:
             return self
         elif not self.desktop:

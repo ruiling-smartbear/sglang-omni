@@ -125,6 +125,7 @@ type settingsExperimentalActions interface {
 	navigate(path string)
 	setSessionsOn(on bool)
 	privacyActions
+	setSGLiveMultiCursor(on bool)
 }
 
 // keyActions are a key button's (key_recorder.go).

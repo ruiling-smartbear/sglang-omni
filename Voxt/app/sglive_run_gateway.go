@@ -74,6 +74,7 @@ func (a *app) runSGLive(ctx context.Context, start int, setup sgliveSetup, style
 	gateway, _ := gatewayInApp()
 	gateway.MaxSteps, gateway.ApproveAll, gateway.Polish = setup.steps, setup.approveAll, setup.polish
 	gateway.Style = style
+	gateway.MultiCursor = setup.cursors
 	gateway.Log = a.logSGLive
 	if a.logDir != "" {
 		gateway.LogDir = filepath.Join(a.logDir, "sglive")

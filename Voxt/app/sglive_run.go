@@ -60,6 +60,7 @@ type sgliveSetup struct {
 	model      settings.TaskModel
 	key        string // its mask: enough to see that it is another one
 	cloud      string // the cloud recognizer; the ones on this Mac can change under it
+	cursors    bool
 	steps      int
 	approveAll bool
 	polish     bool
@@ -84,6 +85,7 @@ func (a *app) sgliveSetupNow() (sgliveSetup, *sgliveTrouble) {
 	if cloud {
 		setup.cloud = id + " " + a.cloudRecognizerAddress(id)
 	}
+	setup.cursors = s.MultiCursor && multiCursorAvailable()
 	switch {
 	case s.Model.Provider == "":
 		return setup, &sgliveTrouble{text: i18n.T("Choose a model for SGLive in its settings."), action: actionSGLive}

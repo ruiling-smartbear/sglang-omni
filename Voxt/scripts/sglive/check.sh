@@ -19,6 +19,9 @@ from gateway import config
 config.settings = config.from_command_line(["--desktop", "--no-status-bar"])
 import gateway.desktop.permissions, gateway.server
 '
+ink="$1/lib/python3.12/site-packages/gateway/sglive-native-ink"
+codesign --verify --strict "$ink"
+"$ink" --test
 microphone="$1/lib/python3.12/site-packages/gateway/sglive-native-mic"
 [[ "$(lipo -archs "$microphone")" == arm64 ]] || { echo "$microphone is not arm64" >&2; exit 1; }
 codesign --verify --strict "$microphone"

@@ -9,6 +9,8 @@ type settingsExperimentalViewState struct {
 	SessionsOn bool `json:"sessions_on,omitempty"`
 	// SGLive: tasks go to an SGLive gateway; nil without one.
 	SGLive *sgliveSettingsViewState `json:"sglive,omitempty"`
+	// MultiCursor is nil without the bundled Mac gateway.
+	MultiCursor *bool `json:"multi_cursor,omitempty"`
 	// SessionsUnsaved: sessions are on with Privacy's history off, so
 	// they end when Voxt quits.
 	SessionsUnsaved bool `json:"sessions_unsaved,omitempty"`

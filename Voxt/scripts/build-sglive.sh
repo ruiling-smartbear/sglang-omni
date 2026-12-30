@@ -90,10 +90,13 @@ rm -rf "$packages"/onnxruntime/{tools,transformers,quantization}
 cp "$packages/onnxruntime/LICENSE" "$packages"/onnxruntime-*.dist-info/
 
 cp -R "$GATEWAY" "$packages/gateway"
-rm -f "$packages"/gateway/native_mic.*
+rm -f "$packages"/gateway/native_mic.* "$packages/gateway/native_ink.swift"
 # On the user's Mac there is no Swift compiler, and this copy is signed with the app (scripts/sglive/microphone.entitlements).
 microphone="$packages/gateway/sglive-native-mic"
 minimum="$(sed -n 's/^ *"minimumSystemVersion": *"\([^"]*\)".*/\1/p' "$ROOT/mygo.json")"
+ink="$packages/gateway/sglive-native-ink"
+swiftc -O "$GATEWAY/native_ink.swift" -target "arm64-apple-macosx${minimum:?}" -module-cache-path "$WORK/modules" -o "$ink"
+codesign --force --sign - "$ink"
 swiftc -O "$GATEWAY/native_mic.swift" -target "arm64-apple-macosx${minimum:?}" -module-cache-path "$WORK/modules" \
   -framework AVFoundation -o "$microphone" \
   -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker "$GATEWAY/native_mic.plist"

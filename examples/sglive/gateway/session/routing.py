@@ -38,6 +38,7 @@ from gateway.router import (
     route_request,
     shortcut_key,
 )
+from gateway.session import ink
 from gateway.session.failures import (
     error_code,
     failure_log_line,
@@ -1635,6 +1636,53 @@ class Routing:
                 pass
         else:
             pass
+        if (
+            MACOS
+            and settings.supervised
+            and settings.native_client
+            and settings.multi_cursor
+            and self.observer is not None
+            and not self.dictating
+            and not answer_only
+            and not from_offer
+            and question_id is None
+            and REQUEST_ID.get() is None
+            and (mark := ink.ink_action(text))
+        ):
+            await final.wait()
+            if self.pending is not asyncio.current_task():
+                return
+            await self.commit_transcript(text, partial)
+            if (
+                self.pending is not asyncio.current_task()
+                or not self.is_same_conversation()
+                or self.desktop_ending
+                or self.pending_question is not None
+                or self.pending_confirm is not None
+                or (not from_text and self.microphone_held)
+            ):
+                return
+            if not from_text:
+                self.mark_speech_consumed("Native command was handled by voice.")
+            page = self.tabs.page
+            page.leave_system_prompts()
+            pointer = None if mark.coordinates else page.pointer_location()
+            await ink.display_ink(mark, pointer)
+            if (
+                self.pending is not asyncio.current_task()
+                or not self.is_same_conversation()
+            ):
+                return
+            if self.task is None or self.task.done():
+                answer = "已标注。" if self.chinese else "Marked."
+                await self.broadcast(
+                    {
+                        "type": "done",
+                        "status": "completed",
+                        "answer": answer,
+                    }
+                )
+            return
         if answer_only or not await self.dictate(
             text, since, final, partial=partial, from_text=from_text
         ):

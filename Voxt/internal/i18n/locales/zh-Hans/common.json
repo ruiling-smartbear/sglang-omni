@@ -7,6 +7,8 @@
   "New task": "新建任务",
   "Voxt’s clean-up rules": "Voxt 自带的整理规则",
   "LLM polish is off. These are sent, in this order, only in the apps whose rule turns it on.": "LLM 整理已关闭。只有应用规则开启了整理的应用，才会按这个顺序发送这些内容",
+  "SG Live multi-cursor control": "SG Live 多光标控制",
+  "Say “split into four cursors”, “circle here” or “highlight here” to mark the screen without clicking. Marks fade automatically. Changing this setting closes the SGLive bar.": "说“分出四个光标”“圈出这里”或“高亮这里”即可在屏幕上标注，不会点击。标注会自动消失。更改此设置会关闭 SGLive 浮条。",
   "The microphone is busy. Try again in a moment.": "麦克风正忙，请稍后重试",
   "Could not open the backup folder.": "无法打开备份文件夹",
   "%d hour ago": "%d 小时前",

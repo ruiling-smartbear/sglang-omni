@@ -175,6 +175,10 @@ func (host *meetingDemoHost) setTaskComputer(on bool)            { host.record("
 func (host *meetingDemoHost) setTaskPermission(mode string) {
 	host.record("setTaskPermission %s", mode)
 }
+func (host *meetingDemoHost) setSGLiveMultiCursor(on bool) {
+	host.record("setSGLiveMultiCursor %t", on)
+}
+
 func (host *meetingDemoHost) revokeTaskPermissions() { host.record("revokeTaskPermissions") }
 
 func (host *meetingDemoHost) setSessionsOn(on bool)  { host.record("setSessionsOn %t", on) }

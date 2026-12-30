@@ -389,6 +389,10 @@ func (a *app) settingsDialogSectionModel(state *settingsDialogViewState, id stri
 		state.AppRules = &section
 	case "experiments":
 		section := a.experimentalSettingsModel()
+		if multiCursorAvailable() {
+			on := a.prefs.Features.SGLive.MultiCursor
+			section.MultiCursor = &on
+		}
 		state.Experiments = &section
 	case "permissions":
 		section := a.permissionsModel()

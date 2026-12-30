@@ -1,9 +1,19 @@
 package main
 
 import (
+	"runtime"
+
 	"github.com/sgl-project/sglang-omni/Voxt/internal/i18n"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/settings"
 )
+
+func multiCursorAvailable() bool {
+	return runtime.GOOS == "darwin" && sgliveShipped()
+}
+
+func (a *app) setSGLiveMultiCursor(on bool) {
+	a.updateSGLive(func(s *settings.SGLive) { s.MultiCursor = on })
+}
 
 func (a *app) experimentalSettingsModel() settingsExperimentalViewState {
 	state := buildSettingsExperimentalViewState(a.prefs.Features, a.prefs.Privacy.KeepHistory)

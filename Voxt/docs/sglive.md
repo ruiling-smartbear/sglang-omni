@@ -115,6 +115,10 @@ To end the process, Voxt closes its standard input, sends SIGTERM after 5 second
 
 Not checked yet on a real Mac: the real gateway and its bar, the permission dialogs, the events of the real gateway in the helper's tap, and sleep.
 
+### Temporary marks on macOS
+
+In **Settings → Experiments**, turn on **SG Live multi-cursor control** (SG Live 多光标控制). It is off by default. Changing the switch closes the bar. Reopen it and say or type “split into four cursors” (分出四个光标), “circle here” (圈出这里) or “highlight here” (高亮这里). The pointers fan out near the mouse, converge and fade after 1.5 seconds. Use a number from 2 to 12. Circles and highlights last 2.8 seconds. The helper ignores clicks and never moves the system pointer.
+
 ## The gateway inside Voxt for Mac
 
 `scripts/build-sglive.sh` puts the gateway and a Python of its own into `resources/darwin-arm64/sglive`, which `go tool mygo build` ships as `Voxt.app/Contents/Resources/sglive`. Voxt starts the first of these. The second is for a Voxt that acts itself, which is not in the app yet:
