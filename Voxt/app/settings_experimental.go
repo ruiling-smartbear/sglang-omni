@@ -13,6 +13,15 @@ type settingsExperimentalLocalUI struct {
 
 // labSessions are the rows of Ask's Sessions, in Experiments.
 func labSessions(c *ui.Context, state settingsExperimentalViewState, actions settingsExperimentalActions, local *settingsExperimentalLocalUI) {
+	if state.LocalSpeakers != nil {
+		title := i18n.T("SG Live local multi-speaker control")
+		settingRowTip(c, "ex-local-speakers", title, i18n.T("Share the SGLive microphone only with trusted people. Two distinct voices within a minute enable estimated speaker labels. Say SGLive to join an active task. Use the bar buttons for approvals. Detection pauses during recordings."), func() {
+			on := *state.LocalSpeakers
+			if toggle(c.Key("ex-local-speakers-switch"), &on).Label(title).Changed() {
+				actions.setSGLiveLocalSpeakers(on)
+			}
+		})
+	}
 	title := i18n.T("Sessions")
 	settingRowNoteTip(c, "ex-sessions", title, i18n.Platform("Each session keeps its own card and conversation. The session row on the card, the Rewrite card included, switches sessions, adds one with +, deletes the current one with × and renames one on a double-click; the menu bar lists them too. Keep a history, in History and storage, keeps sessions and their titles after a restart.", "Each session keeps its own card and conversation. The session row on the card, the Rewrite card included, switches sessions, adds one with +, deletes the current one with × and renames one on a double-click; the tray lists them too. Keep a history, in History and storage, keeps sessions and their titles after a restart."), i18n.Platform("Keep each card’s conversation in the menu bar and Dock", "Keep each card’s conversation in the tray and taskbar"), func() {
 		if toggle(c.Key("ex-sessions-switch"), &local.sessionsOn).Label(title).Changed() {

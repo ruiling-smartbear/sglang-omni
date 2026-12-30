@@ -376,3 +376,62 @@ def test_without_a_connection_nobody_is_told_apart(
 ) -> None:
     monkeypatch.setattr(speaker, "hf_hub_download", Mock(side_effect=error))
     assert load_speaker_model() is None
+
+
+def test_local_labels_do_not_change_task_ownership(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    async def run() -> None:
+        async with (
+            asyncio.timeout(5),
+            room(monkeypatch, {USER: "打开网页", BYSTANDER: "向下翻"}) as gateway,
+        ):
+            gateway.mic_active = True
+            labels = []
+
+            async def route(text, *args, **kwargs):
+                labels.append(gateway.transcript(text, False).get("speaker"))
+
+            gateway.route_utterance = route
+            local = gateway.speakers.local
+            await say(gateway, *[BYSTANDER] * LONG_CHUNKS)
+            await settle(gateway)
+            assert not local.recent
+            local.enable(True)
+            for source in (USER, USER, BYSTANDER, USER):
+                await say(gateway, *[source] * LONG_CHUNKS)
+                await settle(gateway)
+            assert labels == [None, None, None, 2, 1]
+            assert not gateway.speakers.known_voices
+            assert not gateway.speakers.task_voices
+            known, _ = local.recent[2]
+            local.recent[2] = known, asyncio.get_running_loop().time() - 1
+            assert local.observe([np.array([1.0, 0.0])]) is None
+            assert len(local.recent) == 1
+            await gateway.receive_mic_state({"active": False})
+            assert not local.recent and local.expiry is None
+            local.enable(False)
+            assert local.observe([np.array([1.0, 0.0])]) is None
+            assert not local.recent
+
+    asyncio.run(run())
+
+
+def test_local_participants_cannot_approve_by_voice(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    async def run() -> None:
+        async with asyncio.timeout(5), room(monkeypatch, {USER: "好的"}) as gateway:
+            gateway.speakers.local.enable(True)
+            await run_task(gateway)
+            confirmation = asyncio.create_task(
+                gateway.ask_confirm({"action": "click", "target": "Send"})
+            )
+            await asyncio.sleep(0)
+            await say(gateway, *[USER] * SHORT_CHUNKS)
+            await settle(gateway)
+            assert not confirmation.done()
+            confirmation.cancel()
+            await asyncio.gather(confirmation, return_exceptions=True)
+
+    asyncio.run(run())

@@ -1,4 +1,6 @@
 {
+  "Share the SGLive microphone only with trusted people. Two distinct voices within a minute enable estimated speaker labels. Say SGLive to join an active task. Use the bar buttons for approvals. Detection pauses during recordings.": "只与信任的人共用麦克风。一分钟内检测到两种不同声音后，会显示推测的发言人编号。先说 SGLive 可加入进行中的任务。请用浮条按钮确认操作。录制期间暂停检测。",
+  "SG Live local multi-speaker control": "SG Live 本地多人控制",
   "When a site needs my account": "网站需要我的账号时",
   "Use Voxt’s browser": "使用 Voxt 的浏览器",
   "Use my Chrome (for developers)": "使用我的 Chrome（面向开发者）",

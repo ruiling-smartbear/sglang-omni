@@ -91,6 +91,7 @@ class Speakers:
 
     def __init__(self) -> None:
         self.model: onnxruntime.InferenceSession | None = None
+        self.local = LocalParticipants()
         self.known_voices: list[KnownVoice] = []
         # Of the people who asked for the running task or changed it.
         self.task_voices: list[KnownVoice] = []
@@ -99,6 +100,7 @@ class Speakers:
         self.model = load_speaker_model()
 
     def forget(self) -> None:
+        self.local.reset()
         self.known_voices, self.task_voices = [], []
 
     def begin_task(self, voice: list[np.ndarray], *, is_change: bool) -> None:
@@ -215,3 +217,58 @@ class Speakers:
             None, {self.model.get_inputs()[0].name: mel_features[np.newaxis]}
         )
         return embeddings[0] / np.linalg.norm(embeddings[0])
+
+
+class LocalParticipants:
+    """Estimate labels independently of the voices allowed to change a task."""
+
+    def __init__(self) -> None:
+        self.enabled = False
+        self.number = 0
+        self.recent: dict[int, tuple[KnownVoice, float]] = {}
+        self.expiry: asyncio.TimerHandle | None = None
+
+    def enable(self, enabled: bool) -> None:
+        self.enabled = enabled
+        if not enabled:
+            self.reset()
+
+    def reset(self) -> None:
+        if self.expiry:
+            self.expiry.cancel()
+            self.expiry = None
+        self.recent.clear()
+
+    def expire(self) -> None:
+        loop = asyncio.get_running_loop()
+        now = loop.time()
+        self.recent = {key: item for key, item in self.recent.items() if item[1] > now}
+        self.expiry = (
+            loop.call_at(min(t for _, t in self.recent.values()), self.expire)
+            if self.recent
+            else None
+        )
+
+    def observe(self, voice: list[np.ndarray]) -> int | None:
+        if not self.enabled or not voice:
+            return None
+        if self.expiry:
+            self.expiry.cancel()
+        self.expire()
+        # Do not join two voices at the edges of a long utterance.
+        if len(voice) > 1 and voice[-1] @ voice[1] < FIRST_SENTENCES_SIMILARITY:
+            return None
+        matches = [key for key, (known, _) in self.recent.items() if known.is_in(voice)]
+        if len(matches) == 1:
+            label = matches[0]
+            known = self.recent[label][0]
+        elif matches or isinstance(voice, ShortReply) or len(self.recent) >= 8:
+            return None
+        else:
+            self.number += 1
+            label = self.number
+            known = KnownVoice(embedding_sum=voice[0].copy())
+        self.recent[label] = known, asyncio.get_running_loop().time() + 60
+        if self.expiry is None:
+            self.expire()
+        return label if len(self.recent) > 1 else None

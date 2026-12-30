@@ -928,6 +928,9 @@ class Bar:
                 )
             else:
                 pass
+            if speaker := event.get("speaker"):
+                label = "推测为发言人" if chinese else "Likely speaker"
+                self.heard = f"{label} {speaker} · {self.heard}"
         elif kind == "speech_stopped":
             self.is_hearing = False
             # Muting cancels a partial transcript. Otherwise keep it until the router answers.

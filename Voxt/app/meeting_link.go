@@ -175,6 +175,7 @@ func (a *app) meetingChanged(s meeting.Snapshot) {
 		a.meetAction = nil // another meeting's failure is not this card's
 	}
 	if s.ID != prev.ID || s.State != prev.State {
+		a.syncLocalSpeakers()
 		a.meetOvUI.menu = meetingMenuNone // a menu for the state it opened in
 		a.meetOvUI.question = ""          // and a question
 	}

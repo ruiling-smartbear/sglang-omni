@@ -11,7 +11,8 @@ const DefaultSGLiveSteps = 50
 // SGLive is the SGLive that this Voxt contains: its own bar and microphone,
 // which work the Mac by voice. Tasks have nothing to do with it.
 type SGLive struct {
-	On bool `json:"on,omitempty"`
+	On            bool `json:"on,omitempty"`
+	LocalSpeakers bool `json:"localSpeakers,omitempty"`
 	// Shortcut opens the bar with the microphone on, and then turns the
 	// microphone on and off. Only a tap; empty keys: off.
 	Shortcut Hotkey `json:"shortcut,omitzero"`

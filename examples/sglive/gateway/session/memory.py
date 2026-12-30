@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+from contextvars import ContextVar
 from dataclasses import dataclass, field
 from enum import Enum
 
 # Note (Yanchuan Tang): events leave the recent window in batches so that the folded lines change once per batch and a server that caches the prompt prefix can reuse it in between.
+LOCAL_SPEAKER: ContextVar[int | None] = ContextVar("local_speaker", default=None)
 FOLD_EVENTS = 8
 FOLDED_DICTATION_CHARACTERS = 200
 
@@ -128,6 +130,10 @@ class SessionMemory:
             return
         else:
             pass
+        if kind in (EventKind.INSTRUCTION, EventKind.REPLY) and (
+            label := LOCAL_SPEAKER.get()
+        ):
+            text = f"[Speaker {label}] {text}"
         self.events.append(
             Event(kind=kind, text=text, request_number=self.request_number)
         )

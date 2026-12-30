@@ -10,7 +10,15 @@ func (a *app) experimentalSettingsModel() settingsExperimentalViewState {
 	if a.tasks.sglive {
 		state.SGLive = buildSGLiveSettingsViewState(i18n.CurrentTranslator())
 	}
+	if sgliveShipped() {
+		on := a.prefs.Features.SGLive.LocalSpeakers
+		state.LocalSpeakers = &on
+	}
 	return state
+}
+
+func (a *app) setSGLiveLocalSpeakers(on bool) {
+	a.updateSGLive(func(s *settings.SGLive) { s.LocalSpeakers = on })
 }
 
 // setSessionsOn turns sessions on or off. Off goes back to the first

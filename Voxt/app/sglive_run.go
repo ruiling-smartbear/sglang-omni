@@ -38,7 +38,8 @@ type sgliveBar struct {
 		with    sgliveSetup
 		process *sglive.Run // while it is open
 		// wantMic is what the user asked of the microphone last.
-		wantMic bool
+		wantMic       bool
+		localSpeakers *sglive.Run
 		// stopKeys are the ones that the process was told of and its bar shows, and
 		// watchedStop those of the helper's configuration; "": Esc.
 		stopKeys    string
@@ -303,6 +304,7 @@ func (a *app) quitSGLive() {
 // recognizer: a bar that runs with something else closes.
 func (a *app) sgliveChanged() {
 	phase := a.bar.view.Phase
+	a.syncLocalSpeakers()
 	if setup, trouble := a.sgliveSetupNow(); (phase == sgliveStarting || phase == sgliveOpen) && a.prefs.Features.SGLive.On && trouble == nil && setup == a.bar.with {
 		return
 	}
@@ -364,6 +366,7 @@ func (a *app) showSGLive(view sgliveView) {
 		a.bar.view = view
 		a.buildTrayMenu()
 		a.syncHotkeys() // a card has no keys while the user types in the bar
+		a.syncLocalSpeakers()
 		if was.Mic != view.Mic {
 			a.sgliveMicSound(view.Mic)
 		}
@@ -407,4 +410,22 @@ func sgliveTroubleOf(err error) *sgliveTrouble {
 		return &sgliveTrouble{failed: true, action: actionSGLiveAgain, text: i18n.T("SGLive ended unexpectedly. What it was doing may be half done.")}
 	}
 	return &sgliveTrouble{failed: true, action: actionSGLiveAgain, text: i18n.T("SGLive could not start. The Logs page has the details.")}
+}
+
+var setLocalSpeakers = (*sglive.Run).SetLocalSpeakers
+
+func (a *app) syncLocalSpeakers() {
+	b := &a.bar
+	s := a.prefs.Features.SGLive
+	var active *sglive.Run
+	if s.On && s.LocalSpeakers && !a.meetSnap.State.Active() && b.view.Phase == sgliveOpen && !a.quitting {
+		active = b.process
+	}
+	if active == b.localSpeakers {
+		return
+	}
+	b.localSpeakers = active
+	if b.process != nil {
+		setLocalSpeakers(b.process, active != nil)
+	}
 }

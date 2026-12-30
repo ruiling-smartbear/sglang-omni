@@ -313,6 +313,8 @@ class BarControl:
             self.is_loud_chunk_held = False
         else:
             pass
+        if not active:
+            self.speakers.local.reset()
         self.mic_active, self.mic_pending = active, pending
         if not active and not pending:
             if self.dictation_turn is not None:
@@ -337,6 +339,7 @@ class BarControl:
         )
 
     async def close_bar(self) -> None:
+        self.speakers.local.enable(False)
         self.native_controls_active = False
         self.set_composing(False)
         if self.bar:

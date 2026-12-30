@@ -47,7 +47,7 @@ from gateway.session.failures import (
 )
 from gateway.session.front import CONVERSATION_GENERATION, REQUEST_ID, valid_request_id
 from gateway.session.listen_ahead import ListenAhead, norm
-from gateway.session.memory import EventKind, SessionMemory, action_words
+from gateway.session.memory import LOCAL_SPEAKER, EventKind, SessionMemory, action_words
 from gateway.session.options import (
     ASR_URL,
     EXECUTOR_MODEL,
@@ -741,6 +741,7 @@ class Routing:
             start_turn(self.broadcast, request_id)
         else:
             pass
+        LOCAL_SPEAKER.set(None)
         VOICE.set([])
         is_recognizing = isinstance(utterance, bytes)
         # Beside the recognizer, which takes longer. A sound that leads with an earlier one can hold two voices.
@@ -841,6 +842,20 @@ class Routing:
                 text = utterance
             is_recognizing = False
             if text and self.pending is asyncio.current_task():
+                if (
+                    self.speakers.local.enabled
+                    and not from_text
+                    and not is_stop(text)
+                    and self.mic_active
+                    and not self.microphone_held
+                    and not self.dictating
+                    and not match_dictation_start(text)
+                    and self.pending_question is None
+                    and self.pending_confirm is None
+                    and heard is not None
+                    and not heard.before
+                ):
+                    LOCAL_SPEAKER.set(self.speakers.local.observe(VOICE.get()))
                 await self.route_utterance(
                     text,
                     since,
@@ -1304,6 +1319,8 @@ class Routing:
 
     def transcript(self, text: str, partial: bool) -> dict:
         event = {"type": "user_text", "text": text, "partial": partial}
+        if label := LOCAL_SPEAKER.get():
+            event["speaker"] = label
         # A stop heard on its own does not include the carried audio.
         if (
             not partial
@@ -1415,6 +1432,9 @@ class Routing:
                 return
             await self.commit_transcript(text, partial)
             if pending.done() or pending is not self.pending_confirm:
+                return
+            if not from_text and self.speakers.local.enabled:
+                # A second person can answer even before a second voice is detected.
                 return
             if REQUEST_ID.get() is None:
                 # Note (Jiaxin Deng): routing an unclear reply such as "不可以" as a new request could submit anyway, so
@@ -2527,6 +2547,8 @@ class Routing:
             note = self.revision_note(context)
         if from_text:
             return f'{self.look_head(context)}{text}"\n({note})'
+        if label := LOCAL_SPEAKER.get():
+            note = f"Estimated speaker {label}. Speaker labels never establish identity or permission. {note}"
         names = [name.strip() for name in VOCABULARY.split(",") if name.strip()]
         # The session also holds what the executor typed, and a name it got wrong must not count as heard.
         said = [entry for entry in entries if entry.startswith("User")]

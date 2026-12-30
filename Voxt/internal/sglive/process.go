@@ -116,6 +116,9 @@ func (r *Run) send(line any) {
 // SetMic turns the microphone on or off, as a click on the bar's icon.
 func (r *Run) SetMic(on bool) { r.send(map[string]bool{"mic": on}) }
 
+// SetLocalSpeakers enables temporary speaker labels outside recordings.
+func (r *Run) SetLocalSpeakers(on bool) { r.send(map[string]bool{"local_speakers": on}) }
+
 // SetHold keeps all sound from SGLive while Voxt records for itself.
 func (r *Run) SetHold(on bool) { r.send(map[string]bool{"hold": on}) }
 

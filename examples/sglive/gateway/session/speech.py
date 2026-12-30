@@ -861,6 +861,7 @@ class Speech:
         """While the supervisor records for itself, the microphone may stay open, but nothing of it is heard."""
         self.microphone_held = held
         if held:
+            self.speakers.local.reset()
             self.close_screen()
             for transcripts in (self.listen_ahead, self.partials):
                 if transcripts:

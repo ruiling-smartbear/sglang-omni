@@ -55,6 +55,7 @@ class Command(BaseModel):
 
     model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
 
+    local_speakers: bool | None = None
     mic: bool | None = None
     hold: bool | None = None
     stop: Literal[True] | None = None
@@ -236,6 +237,10 @@ class SupervisedServer(uvicorn.Server):
             self.loop.call_soon_threadsafe(self.gateway.on_input, True)
         elif command.stop_or_mic is not None:
             self.loop.call_soon_threadsafe(self.stop_or_set_mic, command.stop_or_mic)
+        elif command.local_speakers is not None:
+            self.loop.call_soon_threadsafe(
+                self.gateway.speakers.local.enable, command.local_speakers
+            )
         elif command.stop_keys is not None:
             self.loop.call_soon_threadsafe(
                 self.gateway.set_stop_keys, command.stop_keys
