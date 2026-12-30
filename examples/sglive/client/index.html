@@ -239,6 +239,7 @@ const TEXTS = {
     doubleClick: (target) => `双击${target}`,
     longPress: (target) => `长按${target}`,
     drag: (target) => `拖动${target}`,
+    multiTouch: n => `同时拖动 ${n} 个触点`,
     type: (words) => `输入 ${words}`,
     press: (key) => `按 ${key || "指定按键"}`,
     hold: (key, milliseconds) => `按住 ${key} ${milliseconds} 毫秒`,
@@ -370,6 +371,7 @@ const TEXTS = {
     doubleClick: (target) => `Double-click ${target}`,
     longPress: (target) => `Press and hold ${target}`,
     drag: (target) => `Drag ${target}`,
+    multiTouch: n => `Drag ${n} touch points together`,
     type: (words) => `Type ${words}`,
     press: (key) => `Press ${key || "a key"}`,
     hold: (key, milliseconds) => `Hold ${key} for ${milliseconds} ms`,
@@ -554,6 +556,7 @@ function describe(action = {}) {
     case "enter": return texts.pressReturn;
     case "scroll": return texts.scroll(action.direction);
     case "drag": return texts.drag(target);
+    case "multi_touch": return texts.multiTouch(action.tracks.length);
     case "draw": return texts.draw;
     case "long_press": return texts.longPress(target);
     case "open_app": return texts.openApplication(action.name || name);
@@ -693,6 +696,7 @@ function showClick(action, point) {
   const arrival = pointerMotion ? pointerMotion.start + pointerMotion.duration : now;
   clickFeedback = { start: Math.max(now, arrival), double: action === "double_click" };
 }
+let touchTracks = null, touchProgress = 0;
 function draw() {
   const { width, height, clientWidth } = overlay.canvas;
   overlay.clearRect(0, 0, width, height);
@@ -717,7 +721,27 @@ function draw() {
     subtitle.style.left = Math.max(marginCssPixels, Math.min(left, stage.clientWidth - marginCssPixels - subtitleWidth)) + "px";
     subtitle.style.top = Math.max(marginCssPixels, Math.min(top, stage.clientHeight - marginCssPixels - subtitleHeight)) + "px";
   }
-  if (point) {
+  if (touchTracks) {
+    const scale = clientWidth ? width / clientWidth : 1;
+    overlay.save();
+    touchTracks.forEach(([x, y, endX, endY], i) => {
+      const color = `hsl(${(i * 137 + 194) % 360} 85% 45%)`;
+      overlay.beginPath();
+      overlay.moveTo(x * width / 1000, y * height / 1000);
+      overlay.lineTo(endX * width / 1000, endY * height / 1000);
+      overlay.strokeStyle = color;
+      overlay.lineWidth = 2 * scale;
+      overlay.stroke();
+      overlay.beginPath();
+      overlay.arc((x + (endX - x) * touchProgress) * width / 1000,
+        (y + (endY - y) * touchProgress) * height / 1000, 6 * scale, 0, 2 * Math.PI);
+      overlay.fillStyle = color;
+      overlay.fill();
+      overlay.strokeStyle = "#fff";
+      overlay.stroke();
+    });
+    overlay.restore();
+  } else if (point) {
     const scale = clientWidth ? width / clientWidth : 1;
     const [x, y] = point;
     const elapsed = clickFeedback ? now - clickFeedback.start : -1;
@@ -1036,6 +1060,12 @@ ws.onmessage = (message) => {
     if (!e.new_speech) showText($("voiceState"), () => e.on ? texts.dictating : texts.dictationEnded);
   }
   if (e.dictation_turn != null) pendingDictation = { turn: e.dictation_turn, submitted: null };
+  if (e.type === "confirm_request") {
+    touchTracks = e.action?.action === "multi_touch" ? e.action.tracks : null;
+    touchProgress = 0;
+  }
+  if (e.type === "touch_frame") touchProgress = e.step / 12;
+  if (["action", "action_feedback", "declined", "stopped", "done", "task"].includes(e.type)) touchTracks = null;
   if (e.type === "action_started") {
     updateAgentPoint(e.px, true);
     finishPending("cancelled");

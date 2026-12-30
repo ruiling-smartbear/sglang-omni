@@ -1362,6 +1362,61 @@ class BrowserActions:
             else:
                 return left + pixel[0], top + self.page_top + pixel[1]
 
+    async def multi_touch(self, action: dict) -> None:
+        """Send one Chromium touch sequence with a stable id for each track."""
+        page = self.page
+        target = self.tabs.typing_target
+        permission = self.may_act.generation
+        points = self.action_points(action)
+        session = await page.context.new_cdp_session(page)
+
+        def check() -> None:
+            self.check_uninterrupted()
+            if (
+                self.page is not page
+                or self.tabs.typing_target != target
+                or self.may_act.generation != permission
+            ):
+                raise PlaywrightError("The touch target changed")
+
+        async def send(kind: str, contacts: list) -> None:
+            await session.send(
+                "Input.dispatchTouchEvent", {"type": kind, "touchPoints": contacts}
+            )
+
+        finished = False
+        try:
+            async with asyncio.timeout(3):
+                for step in range(13):
+                    check()
+                    contacts = []
+                    for i in range(0, len(points), 2):
+                        x, y = points[i]
+                        end_x, end_y = points[i + 1]
+                        contacts.append(
+                            {
+                                "id": i // 2 + 1,
+                                "x": x + (end_x - x) * step / 12,
+                                "y": y + (end_y - y) * step / 12,
+                            }
+                        )
+                    await send("touchMove" if step else "touchStart", contacts)
+                    await self.emit({"type": "touch_frame", "step": step})
+                    await asyncio.sleep(0.016)
+                check()
+                await send("touchEnd", [])
+                finished = True
+        except TimeoutError as error:
+            raise PlaywrightError("Touch gesture timed out") from error
+        finally:
+            if not finished:
+                with suppress(PlaywrightError, TimeoutError):
+                    async with asyncio.timeout(1):
+                        await send("touchCancel", [])
+            with suppress(PlaywrightError, TimeoutError):
+                async with asyncio.timeout(1):
+                    await session.detach()
+
     async def execute(self, action: dict) -> None:
         kind = action["action"]
         if CLICK_MARK:
@@ -1399,6 +1454,8 @@ class BrowserActions:
                     pass
             if CLICK_MARK:
                 await self.mark(point)
+        elif kind == "multi_touch" and not DESKTOP:
+            await self.multi_touch(action)
         elif kind == "drag":
             start_x, start_y = self.pixel(action)
             end_x, end_y = self.pixel({"x": action["to_x"], "y": action["to_y"]})

@@ -6129,3 +6129,103 @@ def test_snap_stays_within_the_hit_frame_and_handles_slots_padding_and_labels(
             return hit
 
     assert asyncio.run(run()) == expected_hit
+
+
+def test_multi_touch_tracks_share_a_gesture(monkeypatch):
+    async def check(page, runner, answer, texts):
+        assert runner.confirm.await_count == 1
+        assert runner.confirm.await_args.args[0]["action"] == "multi_touch"
+        frames = await page.evaluate("frames")
+        assert max(len(frame) for frame in frames) == 4
+        assert frames[-1] == []
+        full = [f for f in frames if len(f) == 4]
+        assert len(full) > 1
+        for start, end in zip(full[0], full[-1]):
+            assert start[0] == end[0]
+            assert end[1] > start[1] + 100
+            assert end[2] == start[2]
+
+    run_script(
+        monkeypatch,
+        [
+            "multi_touch 100 100 650 100 | 100 300 650 300 | 100 500 650 500 | 100 700 650 700",
+            "done",
+        ],
+        check,
+        """<style>* { touch-action:none }</style><body><script>
+        const frames=[];
+        for (const name of ['touchstart','touchmove','touchend','touchcancel'])
+            addEventListener(name, e=>frames.push([...e.touches].map(t=>[t.identifier,t.clientX,t.clientY])));
+        </script>""",
+    )
+
+
+@pytest.mark.parametrize("mode", ["decline", "replace", "interrupt"])
+def test_multi_touch_cancel(monkeypatch, mode):
+    async def check(page, runner, answer, texts):
+        assert runner.confirm.await_count == 1
+        if mode == "interrupt":
+            events = await page.evaluate("events")
+            assert events[:2] == ["touchstart", "touchstart"]
+            assert set(events[2:]) == {"touchcancel"}
+        else:
+            assert await page.evaluate("events") == []
+
+    def on_request(runner, number):
+        if number > 1:
+            return
+
+        async def confirm(action):
+            if mode == "replace":
+                await runner.page.evaluate(
+                    "document.querySelector('#second').replaceWith(document.createElement('div'))"
+                )
+            return mode != "decline"
+
+        runner.confirm = AsyncMock(side_effect=confirm)
+        send = runner.emit
+
+        async def interrupt(event):
+            if mode == "interrupt" and event["type"] == "touch_frame":
+                runner.may_act.clear()
+                runner.may_act.set()
+            await send(event)
+
+        runner.emit = interrupt
+
+    run_script(
+        monkeypatch,
+        ["multi_touch 100 200 400 200 | 700 500 900 500", "done"],
+        check,
+        """<style>* { touch-action:none } #second {position:fixed;inset:0 0 0 50%}</style>
+        <div id=second></div><script>
+        const events=[];
+        for (const name of ['touchstart','touchend','touchcancel'])
+            addEventListener(name, e=>events.push(name));
+        </script>""",
+        on_request=on_request,
+    )
+
+
+def test_multi_touch_line_and_tool(monkeypatch):
+    runner = Mock(pixel_coordinates=True, image_size=(1280, 800))
+    call = executor_actions.parse_tool_call(
+        "<function=multi_touch><parameter=tracks>128 80 640 160 | 384 240 768 400</parameter></function>",
+        executor_actions.EXECUTOR_PARAMETERS,
+    )
+    action = model.ModelCalls.from_pixels(runner, call)
+    assert action["tracks"] == [[100, 100, 500, 200], [300, 300, 600, 500]]
+    runner.pixel_coordinates = False
+    for tracks in (
+        "0 0 1 1",
+        "0 0 1 1 | 1 1 1 1001",
+        "0 0 1 1 | 0 0 2 2",
+        "0 0 1 1 | 1 2 3 nope",
+        "|".join(f"{i} 0 1 1" for i in range(11)),
+    ):
+        parsed = executor_actions.parse_action(f"multi_touch {tracks}")
+        assert model.ModelCalls.from_pixels(runner, parsed)["action"] == "unreadable"
+    monkeypatch.setattr(executor_actions, "DESKTOP", True)
+    assert not executor_actions.is_command("multi_touch 0 0 1 1 | 1 1 2 2")
+    with pytest.raises(ValueError):
+        executor_actions.parse_action("multi_touch 0 0 1 1 | 1 1 2 2")

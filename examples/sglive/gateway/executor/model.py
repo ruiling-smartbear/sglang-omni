@@ -419,6 +419,13 @@ class ModelCalls:
         """Format a tool action for history in the same coordinate space the model emitted."""
         if action["action"] == "unreadable":
             return "unreadable"
+        elif action["action"] == "multi_touch":
+            raw = (
+                json.loads(call["function"]["arguments"])
+                if isinstance(call, dict)
+                else parse_tool_call(call, EXECUTOR_PARAMETERS)
+            )
+            return f"multi_touch {raw['tracks']}"
         elif not self.pixel_coordinates:
             return " ".join(str(value) for value in action.values())
         shown = action.copy()
@@ -1428,6 +1435,35 @@ class ModelCalls:
             return {"action": "unreadable"}
 
     def from_pixels(self, action: dict) -> dict:
+        if action["action"] == "multi_touch":
+            raw = action.get("tracks")
+            if DESKTOP or not isinstance(raw, str) or len(raw) > 320:
+                return {"action": "unreadable"}
+            parts = raw.split("|")
+            if not 2 <= len(parts) <= 10:
+                return {"action": "unreadable"}
+            tracks = []
+            for part in parts:
+                if not re.fullmatch(r" *[0-9]{1,5}(?: +[0-9]{1,5}){3} *", part):
+                    return {"action": "unreadable"}
+                track = list(map(int, part.split()))
+                if self.pixel_coordinates:
+                    if any(v >= n for v, n in zip(track, self.image_size * 2)):
+                        return {"action": "unreadable"}
+                    track = [
+                        pixel_to_grid(v, n) for v, n in zip(track, self.image_size * 2)
+                    ]
+                if max(track) > 1000:
+                    return {"action": "unreadable"}
+                tracks.append(track)
+            if len({tuple(t[:2]) for t in tracks}) != len(tracks):
+                return {"action": "unreadable"}
+            return {
+                "action": "multi_touch",
+                "tracks": tracks,
+                "x": tracks[0][0],
+                "y": tracks[0][1],
+            }
         if self.pixel_coordinates:
             if "x" in action:
                 action.update(

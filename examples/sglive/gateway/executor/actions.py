@@ -22,6 +22,7 @@ ENDS_STEP = (
     "enter",
     "scroll",
     "drag",
+    "multi_touch",
     "hold",
     "draw",
     "annotate",
@@ -133,6 +134,7 @@ LINE_COMMANDS = (
     "click",
     "double",
     "drag",
+    "multi_touch",
     "draw",
     "annotate",
     "open",
@@ -223,6 +225,8 @@ def is_command(line: str, in_text: bool = False) -> bool:
         )
     elif kind == "annotate":
         return (ANNOTATE if DESKTOP else True) and not in_text
+    elif kind == "multi_touch":
+        return not DESKTOP and not in_text
     elif kind == "draw":
         return not DESKTOP and bool(DRAW_LINE.match(rest.strip()))
     elif kind == "hold":
@@ -298,6 +302,8 @@ def parse_action(line: str) -> dict:
             "y": int(y),
             "element": name,
         }
+    elif kind == "multi_touch" and not DESKTOP:
+        return {"action": kind, "tracks": rest}
     elif kind == "drag" and (control_match := DRAG_CONTROL_LINE.match(rest)):
         return {
             "action": "drag",
@@ -787,7 +793,7 @@ def presses_enter(action: dict[str, object]) -> bool:
 
 
 # Actions that land on a point of the screenshot they were planned on.
-AIMED = ("click", "double_click", "drag", "draw", "long_press", "select")
+AIMED = ("click", "double_click", "drag", "multi_touch", "draw", "long_press", "select")
 
 
 def same_action(a: dict, b: dict) -> bool:

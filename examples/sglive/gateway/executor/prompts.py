@@ -42,6 +42,7 @@ BROWSER_LINES = (
 goto URL
 click X Y NAME
 drag X1 Y1 X2 Y2 NAME
+multi_touch X1 Y1 X2 Y2 | X1 Y1 X2 Y2   simultaneous straight drags on a touch surface, 2 to 10 tracks separated by |. Only when the user asks for multiple pointers or a pinch. Requires confirmation.
 type TEXT            replaces the focused field with literal single-line TEXT; no JSON quotes or escapes
 append TEXT          adds literal single-line TEXT at the end; for a line break, use append_json "\\neggs\\nbread"
 type_json JSON_STRING    replaces the focused field with one complete JSON string; escape newlines as \\n and quotes as \\"; e.g. type_json "Quiz\\nquestion 1 of 5"; split long text into short type_json then append_json chunks
@@ -306,6 +307,16 @@ def tool(
 TOOLS = [
     tool("click", "Click at (x, y) coordinates", XY),
     tool("drag", "Drag from (x, y) to (to_x, to_y) coordinates", {**XY, **DRAG_END_XY}),
+    tool(
+        "multi_touch",
+        "Simultaneous drags on a touch surface, only for a requested pinch or multiple pointers. Requires confirmation.",
+        {
+            "tracks": {
+                "type": "string",
+                "description": "2 to 10 straight tracks separated by |. Each is X1 Y1 X2 Y2 in the same coordinates as drag.",
+            }
+        },
+    ),
     tool(
         "type",
         "Type text into the focused field, replacing its content",

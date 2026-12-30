@@ -2353,6 +2353,7 @@ class Executor(ModelCalls, PageChecks, BrowserActions):
                                 "click",
                                 "double_click",
                                 "drag",
+                                "multi_touch",
                                 "draw",
                                 "long_press",
                             )

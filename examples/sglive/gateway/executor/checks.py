@@ -392,6 +392,9 @@ class PageChecks:
         return is_known and opens_only(name, "\n".join(shown))
 
     async def is_risky(self, action: dict, focus: object | None = None) -> bool:
+        # Each contact can activate a different control. Always confirm the entire gesture.
+        if action["action"] == "multi_touch":
+            return True
         key = str(action.get("key") or "")
         key_risky = is_risky_key(key) or (key and await self.leaving_loses(key))
         # The model's mark can only add a question; without it every check below still counts.
@@ -945,12 +948,10 @@ class PageChecks:
             )
             if pressed is None:
                 raise PlaywrightError("The confirmation target changed")
-        elif sensitive and STYLE == "tick" and "x" in action:
-            points = [self.pixel(action)]
-            if action["action"] == "drag":
-                points.append(self.pixel({"x": action["to_x"], "y": action["to_y"]}))
-            else:
-                pass
+        elif sensitive and (
+            action["action"] == "multi_touch" or (STYLE == "tick" and "x" in action)
+        ):
+            points = self.action_points(action)
             pressed = await self.answered(
                 self.page.evaluate_handle(
                     f"points=>{{const labelTarget=e=>{{{PRESSED_JS}{BUTTON_LABEL_JS}"
@@ -1352,9 +1353,7 @@ class PageChecks:
         check_context also checks for a strong, substantive change elsewhere using the dispatch screenshot.
         """
         zoom = self.browser_zoom
-        points = [self.pixel(action)] if "x" in action else []
-        if action["action"] == "drag":
-            points.append(self.pixel({"x": action["to_x"], "y": action["to_y"]}))
+        points = self.action_points(action)
         # 96 points of the display: its screenshot is 1280 px wide whatever its size, so text on a large one is tiny.
         box_px = 96 * self.image_size[0] / target.size[0] if MACOS else 96
         while True:
@@ -1411,6 +1410,18 @@ class PageChecks:
                 return moved
             # The user began to speak during the check: hold the action, then look at the page as it is by now.
             await self.may_act.wait()
+
+    def action_points(self, action: dict) -> list[tuple[float, float]]:
+        if action["action"] == "multi_touch":
+            return [
+                self.pixel({"x": track[i], "y": track[i + 1]})
+                for track in action["tracks"]
+                for i in (0, 2)
+            ]
+        points = [self.pixel(action)] if "x" in action else []
+        if action["action"] == "drag":
+            points.append(self.pixel({"x": action["to_x"], "y": action["to_y"]}))
+        return points
 
     def pixel(self, action: dict) -> tuple[float, float]:
         x, y = self.image_pixel(action)
