@@ -9,7 +9,8 @@ import (
 
 type settingsExperimentalLocalUI struct {
 	localSpeakers, localAvailable bool
-	sessionsOn                    bool
+
+	sessionsOn bool
 }
 
 // labSessions are the rows of Ask's Sessions, in Experiments.
