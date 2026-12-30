@@ -61,7 +61,7 @@ class InkTest(unittest.IsolatedAsyncioTestCase):
             config.Settings(multi_cursor=True)
 
     async def test_disabled_keeps_the_existing_route(self) -> None:
-        routing.settings.multi_cursor = False
+        routing.settings = routing.settings.model_copy(update={"multi_cursor": False})
         self.gateway.dictate = AsyncMock(return_value=True)
         await self.request("分出四个光标")
         self.gateway.dictate.assert_awaited_once()
