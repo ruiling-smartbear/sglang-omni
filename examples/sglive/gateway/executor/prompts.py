@@ -5,7 +5,14 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from gateway.executor.options import CLIENT, DESKTOP, MACOS, NOTES, VIEWPORT
+from gateway.executor.options import (
+    CLIENT,
+    DESKTOP,
+    MACOS,
+    MULTI_TOUCH,
+    NOTES,
+    VIEWPORT,
+)
 from gateway.tool_calls import ToolDefinition
 
 COMPUTER = "Mac" if MACOS or CLIENT else "Windows computer"
@@ -36,14 +43,16 @@ few words."""
 DESKTOP_RULES = f"{LINE_RULES} {COMMUNICATION_RULES}A progress or question command ends the preceding type/append text. "
 HOLD_RULE = """
 In a game where a character runs while a key is down, write hold KEY MS (milliseconds, at most 3000): hold ArrowRight 800, or hold ArrowRight+d 800 for two characters at once."""
+MULTI_TOUCH_LINE = "multi_touch X1 Y1 X2 Y2 | X1 Y1 X2 Y2   simultaneous straight drags on a touch surface, 2 to 10 tracks separated by |. Only when the user asks for multiple pointers or a pinch. Requires confirmation.\n"
 BROWSER_LINES = (
     """You control a web browser for a user who talks to you by voice.
 {rules}
 goto URL
 click X Y NAME
 drag X1 Y1 X2 Y2 NAME
-multi_touch X1 Y1 X2 Y2 | X1 Y1 X2 Y2   simultaneous straight drags on a touch surface, 2 to 10 tracks separated by |. Only when the user asks for multiple pointers or a pinch. Requires confirmation.
-type TEXT            replaces the focused field with literal single-line TEXT; no JSON quotes or escapes
+"""
+    + (MULTI_TOUCH_LINE if MULTI_TOUCH else "")
+    + """type TEXT            replaces the focused field with literal single-line TEXT; no JSON quotes or escapes
 append TEXT          adds literal single-line TEXT at the end; for a line break, use append_json "\\neggs\\nbread"
 type_json JSON_STRING    replaces the focused field with one complete JSON string; escape newlines as \\n and quotes as \\"; e.g. type_json "Quiz\\nquestion 1 of 5"; split long text into short type_json then append_json chunks
 append_json JSON_STRING  adds one complete decoded JSON string at the end, preserving all whitespace; never put JSON strings after plain append
@@ -304,19 +313,21 @@ def tool(
     }
 
 
+MULTI_TOUCH_TOOL = tool(
+    "multi_touch",
+    "Simultaneous drags on a touch surface, only for a requested pinch or multiple pointers. Requires confirmation.",
+    {
+        "tracks": {
+            "type": "string",
+            "description": "2 to 10 straight tracks separated by |. Each is X1 Y1 X2 Y2 in the same coordinates as drag.",
+        }
+    },
+)
+
 TOOLS = [
     tool("click", "Click at (x, y) coordinates", XY),
     tool("drag", "Drag from (x, y) to (to_x, to_y) coordinates", {**XY, **DRAG_END_XY}),
-    tool(
-        "multi_touch",
-        "Simultaneous drags on a touch surface, only for a requested pinch or multiple pointers. Requires confirmation.",
-        {
-            "tracks": {
-                "type": "string",
-                "description": "2 to 10 straight tracks separated by |. Each is X1 Y1 X2 Y2 in the same coordinates as drag.",
-            }
-        },
-    ),
+    *([MULTI_TOUCH_TOOL] if MULTI_TOUCH else []),
     tool(
         "type",
         "Type text into the focused field, replacing its content",

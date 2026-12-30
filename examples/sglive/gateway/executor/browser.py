@@ -15,7 +15,15 @@ from typing import Literal, Protocol
 
 import httpx
 from gateway import config
-from gateway.executor.options import ANNOTATE, CLIENT, DESKTOP, MACOS, NOTES, STYLE
+from gateway.executor.options import (
+    ANNOTATE,
+    CLIENT,
+    DESKTOP,
+    MACOS,
+    MULTI_TOUCH,
+    NOTES,
+    STYLE,
+)
 from gateway.executor.page_scripts import (
     ANNOTATE_JS,
     ANY_OPEN_SELECT_JS,
@@ -1364,6 +1372,8 @@ class BrowserActions:
 
     async def multi_touch(self, action: dict) -> None:
         """Send one Chromium touch sequence with a stable id for each track."""
+        if not MULTI_TOUCH or DESKTOP:
+            raise PlaywrightError("Experimental multi-touch is disabled")
         page = self.page
         target = self.tabs.typing_target
         permission = self.may_act.generation

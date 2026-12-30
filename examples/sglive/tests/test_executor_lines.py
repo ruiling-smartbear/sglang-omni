@@ -6131,7 +6131,32 @@ def test_snap_stays_within_the_hit_frame_and_handles_slots_padding_and_labels(
     assert asyncio.run(run()) == expected_hit
 
 
-def test_multi_touch_tracks_share_a_gesture(monkeypatch):
+def test_multi_touch_disabled_by_default():
+    from gateway.config import from_command_line
+
+    assert not from_command_line([]).experimental_multi_touch
+    assert from_command_line(["--experimental-multi-touch"]).experimental_multi_touch
+    assert "multi_touch" not in executor_actions.EXECUTOR_PARAMETERS
+    assert "multi_touch" not in executor_prompts.BROWSER_LINES
+    line = "multi_touch 0 0 1 1 | 1 1 2 2"
+    assert not executor_actions.is_command(line)
+    with pytest.raises(ValueError):
+        executor_actions.parse_action(line)
+
+
+@pytest.fixture
+def enable_multi_touch(monkeypatch):
+    patch_all(monkeypatch, "executor", "MULTI_TOUCH", True)
+    monkeypatch.setattr(
+        executor_actions,
+        "EXECUTOR_PARAMETERS",
+        executor_actions.tool_parameters(
+            [*executor_prompts.TOOLS, executor_prompts.MULTI_TOUCH_TOOL]
+        ),
+    )
+
+
+def test_multi_touch_tracks_share_a_gesture(monkeypatch, enable_multi_touch):
     async def check(page, runner, answer, texts):
         assert runner.confirm.await_count == 1
         assert runner.confirm.await_args.args[0]["action"] == "multi_touch"
@@ -6161,7 +6186,7 @@ def test_multi_touch_tracks_share_a_gesture(monkeypatch):
 
 
 @pytest.mark.parametrize("mode", ["decline", "replace", "interrupt"])
-def test_multi_touch_cancel(monkeypatch, mode):
+def test_multi_touch_cancel(monkeypatch, mode, enable_multi_touch):
     async def check(page, runner, answer, texts):
         assert runner.confirm.await_count == 1
         if mode == "interrupt":
@@ -6207,7 +6232,7 @@ def test_multi_touch_cancel(monkeypatch, mode):
     )
 
 
-def test_multi_touch_line_and_tool(monkeypatch):
+def test_multi_touch_line_and_tool(monkeypatch, enable_multi_touch):
     runner = Mock(pixel_coordinates=True, image_size=(1280, 800))
     call = executor_actions.parse_tool_call(
         "<function=multi_touch><parameter=tracks>128 80 640 160 | 384 240 768 400</parameter></function>",

@@ -161,6 +161,9 @@ class Settings(BaseModel):
         "action lines, streamed function calls, or a policy that decides every 0.2 s",
     )
     max_steps: int = option(25, "executor", "most steps in one request", ge=1, le=100)
+    experimental_multi_touch: bool = option(
+        False, "executor", "enable confirmed simultaneous touch gestures in the browser"
+    )
     approve_all: bool = option(
         False,
         "executor",

@@ -32,6 +32,7 @@ from gateway.executor.options import (
     CHECKS,
     CLIENT,
     DESKTOP,
+    MULTI_TOUCH,
     NOTES,
     STYLE,
     dump,
@@ -1437,7 +1438,7 @@ class ModelCalls:
     def from_pixels(self, action: dict) -> dict:
         if action["action"] == "multi_touch":
             raw = action.get("tracks")
-            if DESKTOP or not isinstance(raw, str) or len(raw) > 320:
+            if not MULTI_TOUCH or DESKTOP or not isinstance(raw, str) or len(raw) > 320:
                 return {"action": "unreadable"}
             parts = raw.split("|")
             if not 2 <= len(parts) <= 10:

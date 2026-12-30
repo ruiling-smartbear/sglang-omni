@@ -91,6 +91,8 @@ Set `EXECUTOR_EVENT_DRIVEN=1` to let explicit browser WAIT wake on a visible cha
 
 ### Simultaneous touches in Chromium
 
+Start the browser gateway with `python -m gateway --experimental-multi-touch` to opt in. The experimental action is off by default. Open [multi_cursor.html](testpage/multi_cursor.html) locally to try resizing and drawing without a model. The page uses local geometry for mouse assistance. For live contact input, select the drawing mode and use a touch screen or a confirmed browser gesture.
+
 When a page supports touch input, ask for a pinch or for two to ten pointers to move together. The browser executor can propose a `multi_touch` gesture. Each track specifies a straight drag from one point to another on the screenshot. Review the colored tracks in the web client before confirming. Stopping the gesture cancels remaining touches. It cannot undo actions the page has already taken. Mouse-only pages may ignore the gesture.
 
 ### What changed while the user was speaking?

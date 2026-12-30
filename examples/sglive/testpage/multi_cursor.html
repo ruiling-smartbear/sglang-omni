@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGLive · 多光标实验室</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f8fa;color:#172337;font:15px system-ui,"PingFang SC",sans-serif}
+header,nav,footer,.tools,.cluster{display:flex;align-items:center;gap:12px}
+header,nav,footer{justify-content:space-between}
+header{background:white;border-bottom:1px solid #e1e5eb;padding:16px 4vw}
+.brand{font-size:20px;letter-spacing:-.5px;font-weight:750}
+small,.sub{color:#647086;font-size:13px}
+small{background:#edeeff;color:#5d4bc4;border-radius:6px;padding:4px 8px}
+main{width:min(1120px,93vw);margin:22px auto}
+nav{margin-bottom:14px;flex-wrap:wrap}
+button,select{font:inherit;color:inherit;cursor:pointer;padding:9px 15px;background:white;border:1px solid #dce1e9;border-radius:10px}
+button:hover,select:hover{border-color:#867ae7}
+button:disabled{opacity:.48;cursor:default}
+button[aria-pressed=true],#save{background:#232d43;color:white;border-color:#232d43}
+#switch{display:flex;gap:10px;align-items:center}
+#switch i{display:block;width:32px;height:18px;background:#b3baca;border-radius:12px;padding:3px}
+#switch i:before{content:"";display:block;background:white;width:12px;height:12px;border-radius:10px}
+#switch[aria-pressed=true] i{background:#9789ff}
+#switch[aria-pressed=true] i:before{margin-left:14px}
+section{background:#fff;border:1px solid #dce1e9;box-shadow:0 6px 20px #1c285008;border-radius:18px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:none;cursor:crosshair}
+footer{padding:14px 20px;border-top:1px solid #e2e6ee;font-size:14px;flex-wrap:wrap}
+#meter{font:14px ui-monospace,monospace;color:#5445ba}
+#tip{font-size:16px;line-height:1.6;margin:16px 0 6px}
+[hidden]{display:none!important}
+@media(max-width:700px){.cluster,.tools,nav{gap:6px;flex-wrap:wrap}button,select{font-size:13px;padding:7px 9px}main{margin:12px auto}header{padding:12px}.brand{font-size:16px}footer{padding:10px}small{font-size:11px}}
+</style>
+<header>
+<div class="cluster"><svg width="32" height="32" viewBox="0 0 32 32"><path fill="#6554dc" d="M2 2L25 14 15 17 11 28Z"/><path fill="#ef7345" d="M30 12L17 23 24 23 29 30Z"/></svg><span class="brand">SGLive</span><small>多光标实验室</small></div>
+<div class="tools"><button id="undo" disabled>撤销</button><button id="reset">重置</button><button id="save">导出 PNG ↓</button></div>
+</header>
+<main>
+<nav><div class="cluster"><button id="size" aria-pressed="true">调整画框</button><button id="paint" aria-pressed="false">同步绘画</button></div>
+<div class="cluster"><button id="load">换张图片</button><input type="file" accept="image/png,image/webp,image/jpeg" hidden id="file">
+<select hidden id="count" aria-label="光标总数"><option value="2">2 个光标</option><option value="4" selected>4 个光标</option><option value="8">8 个光标</option></select>
+<button id="switch" aria-pressed="false"><i></i>辅助光标</button></div></nav>
+<section><canvas width="2240" height="1000" aria-label="交互画布"></canvas>
+<footer><span id="status" role="status"></span><span id="meter"></span></footer></section>
+<div id="tip"></div>
+<div class="sub">本地试用 · 鼠标辅助使用几何规则，触屏可直接多指绘画。图片只在当前页面处理。按 Esc 取消本次操作。</div>
+</main>
+<script>
+const $=id=>document.getElementById(id), canvas=document.querySelector("canvas"), c=canvas.getContext("2d");
+const W=1120,H=500, palette=["#27374f","#6952df","#df6036","#078477","#bb488e","#2875cf","#926c20","#148baf"];
+const initial=()=>({x:560,y:250,w:424,h:276});
+let frame=initial(), picture=null, strokes=[], mode="size", assist=false;
+let drag=null, hover=null, live=new Map(), transaction=null, history=[], touchPeak=0;
+const limit=(v,a,b)=>Math.min(b,Math.max(a,v));
+const pos=e=>{const b=canvas.getBoundingClientRect();return [(e.clientX-b.left)*W/b.width,(e.clientY-b.top)*H/b.height]};
+function snapshot(){return {frame:{...frame},picture,strokes:strokes.slice()}}
+function restore(s){({frame,picture,strokes}=s)}
+function remember(s){history.push(s);if(history.length>24)history.shift()}
+function cancel(){
+ if(drag)restore(drag.before);
+ if(transaction)restore(transaction);
+ transaction=drag=hover=null;live.clear();render()
+}
+function line(points,color,width=1){
+ c.beginPath(); for(const p of points)c.lineTo(...p);
+ c.strokeStyle=color;c.lineWidth=width;c.lineCap="round";c.lineJoin="round";c.stroke()
+}
+function circle(x,y,r,color){c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fillStyle=color;c.fill()}
+function pointer(x,y,index,label){
+ c.save();c.translate(x,y);c.fillStyle=palette[index];c.strokeStyle="white";c.lineWidth=2;
+ let arrow=new Path2D("M0 0L8 25L12 16L23 13Z");c.stroke(arrow);c.fill(arrow);
+ if(label){
+  c.font="bold 14px system-ui";const w=c.measureText(label).width+20;
+  c.translate(x+w+30>W?-w-7:17,y+49>H?-33:19);
+  c.beginPath();c.roundRect(0,0,w,27,7);c.fill();c.fillStyle="white";c.fillText(label,10,18)
+ }
+ c.restore()
+}
+function artwork(){
+ const {x,y,w,h}=frame;c.save();c.translate(x-w/2,y-h/2);
+ c.beginPath();c.rect(0,0,w,h);c.clip();
+ if(picture){
+  const s=Math.max(w/picture.width,h/picture.height);
+  c.drawImage(picture,(w-picture.width*s)/2,(h-picture.height*s)/2,picture.width*s,picture.height*s);
+ }else{
+  let grad=c.createLinearGradient(0,0,0,h);grad.addColorStop(0,"#f5e7cc");grad.addColorStop(.65,"#ffbc89");grad.addColorStop(1,"#fc7958");c.fillStyle=grad;c.fillRect(0,0,w,h);
+  circle(.73*w,.42*h,Math.min(w*.2,h*.26),"#f06340");
+  for(let j=0;j<5;j++){
+   c.beginPath();c.moveTo(0,h);
+   for(let i=0;i<=w+4;i+=3)c.lineTo(i,h*(.56+j*.092+.076*Math.sin(i/70+j*2)+.021*Math.cos(i/28+j)));
+   c.lineTo(w,h);c.fillStyle=["#658f9c","#36788d","#225972","#183d57","#112e46"][j];c.fill()
+  }
+  for(let i=0;i<3;i++){
+   const bx=w*.48+i*16,by=h*.24-6*Math.sin(i*2);
+   line([[bx-6,by-3],[bx,by],[bx+6,by-3]],"#293e48",1.5)
+  }
+  c.fillStyle="#19384a";c.font="bold "+Math.min(w*.105,h*.16)+"px Georgia";c.fillText("TIDE",w*.065,h*.24);
+  c.font="bold "+Math.min(w*.023,h*.036)+"px system-ui";c.fillText("PACIFIC   /   04",w*.07,h*.32)
+ }
+ c.restore()
+}
+function handles(){
+ const {x,y,w,h}=frame;
+ return [[1,0],[-1,0],[0,1],[0,-1],[-1,-1],[1,1],[-1,1],[1,-1]].map(([u,v])=>({u,v,x:x+u*w/2,y:y+v*h/2}))
+}
+function hit([px,py]){
+ const reach=limit(15*W/canvas.clientWidth,15,36);
+ return handles().find(h=>Math.hypot(h.x-px,h.y-py)<reach) ||
+ (Math.abs(px-frame.x)<frame.w/2&&Math.abs(py-frame.y)<frame.h/2?{u:0,v:0}:null)
+}
+function resize([px,py]){
+ const {before:{frame:f},u,v,start:[ax,ay],pair}=drag;
+ const dx=px-ax,dy=py-ay,edge=26;
+ if(!u&&!v){
+  let x=limit(f.x+dx,f.w/2+edge,W-edge-f.w/2),y=limit(f.y+dy,f.h/2+edge,H-edge-f.h/2);
+  if(assist){if(Math.abs(x-W/2)<10)x=W/2;if(Math.abs(y-H/2)<10)y=H/2}
+  frame={...f,x,y};return
+ }
+ function axis(center,length,dir,delta,max,min){
+  if(!dir)return [center,length];
+  if(pair){
+   const size=limit(length+2*delta*dir,min,2*(Math.min(center,max-center)-edge));
+   return [center,size]
+  }
+  const pinned=center-dir*length/2;
+  const size=limit(length+delta*dir,min,(dir>0?max-pinned:pinned)-edge);
+  return [pinned+dir*size/2,size]
+ }
+ let [x,w]=axis(f.x,f.w,u,dx,W,128),[y,h]=axis(f.y,f.h,v,dy,H,84);
+ if(pair&&u&&v){
+  const scale=limit((w*f.w+h*f.h)/(f.w*f.w+f.h*f.h),Math.max(128/f.w,84/f.h),
+    Math.min(2*(Math.min(x,W-x)-edge)/f.w,2*(Math.min(y,H-y)-edge)/f.h));
+  w=f.w*scale;h=f.h*scale
+ }
+ frame={x,y,w,h}
+}
+function copies([x,y],n){
+ return Array.from({length:n},(_,i)=>{
+  const a=2*Math.PI*i/n,dx=x-W/2,dy=y-H/2;
+  return [W/2+dx*Math.cos(a)-dy*Math.sin(a),H/2+dx*Math.sin(a)+dy*Math.cos(a)]
+ })
+}
+function stroke(s){
+ if(s.points.length===1)circle(...s.points[0],2.5,s.color);
+ else line(s.points,s.color,5)
+}
+function render(clean=false){
+ c.setTransform(2,0,0,2,0,0);c.fillStyle=clean?"white":"#fafbfe";c.fillRect(0,0,W,H);
+ if(!clean)for(let x=10;x<W;x+=20)for(let y=10;y<H;y+=20)circle(x,y,.85,"#d4dae6");
+ const {x,y,w,h}=frame;
+ if(mode==="size"){
+  artwork();if(clean)return;
+  const handle=drag||hover||{u:1,v:0};
+  const active=handles().find(k=>k.u===handle.u&&k.v===handle.v);
+  const pair=drag?drag.pair:assist;
+  if(pair||drag){
+   c.setLineDash([5,6]);line([[x,0],[x,H]],"#b9adf6");line([[0,y],[W,y]],"#b9adf6");c.setLineDash([])
+  }
+  c.strokeStyle="#6c55da";c.lineWidth=1.6;c.strokeRect(x-w/2,y-h/2,w,h);
+  for(const k of handles()){circle(k.x,k.y,6.5,"#6753cf");circle(k.x,k.y,4.4,"white")}
+  if(active){
+   if(pair)pointer(2*x-active.x,2*y-active.y,1,"辅助");
+   pointer(active.x,active.y,0,"你")
+  }
+  $("meter").textContent=Math.round(w)+" × "+Math.round(h)+"   ·   中心 "+Math.round(x)+", "+Math.round(y);
+  $("status").textContent=drag&&!active?"移动画框":pair?(handle.u&&handle.v?"锁定中心与比例":"两侧同步 · 中心固定"):"单侧调整 · 对边固定";
+  $("tip").textContent=assist?"拖动任一边，两侧同步伸缩。拖角保持比例，拖内部移动。按住 Alt 再拖可临时单独调整。":"先拖右侧白点，再打开「辅助光标」做同样的动作，观察中心位置。";
+ }else{
+  strokes.forEach(stroke);if(clean)return;
+  const count=assist?+$("count").value:1;
+  if(!live.size&&assist){circle(560,250,4,"#8173dd");circle(560,250,2,"white")}
+  let num=0;
+  for(const item of live.values())for(const s of item.lines){pointer(...s.points.at(-1),s.i);num++}
+  if(!live.size && hover)copies(hover,count).forEach(([x,y],i)=>pointer(x,y,i));
+  $("status").textContent=live.size?[...live.values()][0].touch?"触屏输入 · 每个触点独立绘制":"鼠标输入 · 同步绘制":"按住拖动开始绘画";
+  $("meter").textContent=num?num+" 个活动光标":"鼠标 × "+count+"   ·   实际触点峰值 "+touchPeak;
+  $("tip").textContent="在中间附近画一条曲线。开启辅助后，鼠标笔迹会绕中心旋转复制。多指触摸时按各自轨迹绘制。"
+ }
+ $("undo").disabled=!history.length;
+}
+canvas.onpointerdown=e=>{
+ if(e.button!==0||drag)return;
+ const p=pos(e);const touch=e.pointerType==="touch";
+ if(mode==="size"){
+  const k=hit(p);if(!k)return;
+  drag={...k,before:snapshot(),start:p,pair:assist&&!e.altKey}
+ }else{
+  if(live.size&&(!touch||![...live.values()][0].touch))return;
+  if(!live.size)transaction=snapshot();
+  const n=touch||!assist?1:+$("count").value;
+  const lines=copies(p,n).map((point,index)=>{
+   const i=(index+live.size)%palette.length;
+   const s={i,color:palette[i],points:[point]};strokes.push(s);return s
+  });
+  live.set(e.pointerId,{touch,lines});
+  if(touch)touchPeak=Math.max(touchPeak,live.size)
+ }
+ canvas.setPointerCapture(e.pointerId);render()
+};
+canvas.onpointermove=e=>{
+ const p=pos(e);
+ if(drag&&canvas.hasPointerCapture(e.pointerId))resize(p);
+ else if(live.has(e.pointerId)){
+  const lines=live.get(e.pointerId).lines;
+  copies(p,lines.length).forEach((point,i)=>lines[i].points.push(point))
+ }else hover=mode==="size"?hit(p):p;
+ canvas.style.cursor=mode==="paint"?"crosshair":hover?.u||hover?.v?"grab":hover?"move":"default";
+ render()
+};
+canvas.onpointerup=e=>{
+ if(drag&&canvas.hasPointerCapture(e.pointerId)){resize(pos(e));remember(drag.before);drag=null;hover=hit(pos(e))}
+ if(live.delete(e.pointerId)&&!live.size){remember(transaction);transaction=null;hover=null}
+ render()
+};
+canvas.onpointerleave=()=>{hover=null;render()};
+canvas.onpointercancel=cancel;
+window.addEventListener("blur",cancel);
+function choose(next){
+ cancel();mode=next;history=[];hover=null;
+ for(const id of ["size","paint"])$(id).setAttribute("aria-pressed",id===mode);
+ $("count").hidden=mode==="size";$("load").hidden=mode!=="size";render()
+}
+$("paint").onclick=()=>choose("paint");$("size").onclick=()=>choose("size");
+$("switch").onclick=()=>{cancel();assist=!assist;$("switch").setAttribute("aria-pressed",assist);render()};
+$("count").onchange=cancel;
+$("undo").onclick=()=>{cancel();if(history.length)restore(history.pop());render()};
+$("reset").onclick=()=>{cancel();remember(snapshot());if(mode==="paint"){strokes=[];touchPeak=0}else frame=initial();render()};
+$("load").onclick=()=>$("file").click();
+$("file").onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{const img=await createImageBitmap(f);cancel();remember(snapshot());picture=img;frame=initial();render()}
+ catch{$("status").textContent="图片无法读取，请换一张 PNG、JPG 或 WebP。"}
+ e.target.value=""
+};
+$("save").onclick=()=>{
+ cancel();render(true);
+ const out=document.createElement("canvas"),{x,y,w,h}=mode==="size"?frame:{x:W/2,y:H/2,w:W,h:H};
+ out.width=Math.round(w*2);out.height=Math.round(h*2);
+ out.getContext("2d").drawImage(canvas,2*x-w,2*y-h,out.width,out.height,0,0,out.width,out.height);
+ const a=document.createElement("a");a.download="SGLive.png";a.href=out.toDataURL();a.click();render()
+};
+document.onkeydown=e=>{
+ if(e.key==="Escape")cancel();
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();$("undo").click()}
+};
+render()
+</script>
+</html>

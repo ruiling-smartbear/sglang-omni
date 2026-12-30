@@ -23,6 +23,7 @@ ANNOTATE = (
 # "tools" drives a Holo-style GUI model: function calling, <observation> screenshots, a multi-turn history.
 # note (luojiaxuan): "tick" drives the streaming tick policy of gateway.tick on a phone-sized page.
 STYLE = settings.executor_style
+MULTI_TOUCH = settings.experimental_multi_touch and not DESKTOP and STYLE != "tick"
 # note (luojiaxuan): the isolated browser's context; the tick policy sees the phone screen it was trained on.
 CONTEXT = (
     phone_context() if STYLE == "tick" else {"viewport": {"width": 1280, "height": 800}}

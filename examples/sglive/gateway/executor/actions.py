@@ -10,7 +10,7 @@ from typing import Literal
 from urllib.parse import urlsplit
 
 from gateway.executor.browser import BROWSER_KEYS, CLICK_KEYS, shortcut_key_names
-from gateway.executor.options import ANNOTATE, CLIENT, DESKTOP, NOTES
+from gateway.executor.options import ANNOTATE, CLIENT, DESKTOP, MULTI_TOUCH, NOTES
 from gateway.executor.prompts import TOOLS
 from gateway.executor.screen import MOUSE_HOLD_LINE
 from gateway.tool_calls import tool_parameters, validate_tool_call
@@ -226,7 +226,7 @@ def is_command(line: str, in_text: bool = False) -> bool:
     elif kind == "annotate":
         return (ANNOTATE if DESKTOP else True) and not in_text
     elif kind == "multi_touch":
-        return not DESKTOP and not in_text
+        return MULTI_TOUCH and not DESKTOP and not in_text
     elif kind == "draw":
         return not DESKTOP and bool(DRAW_LINE.match(rest.strip()))
     elif kind == "hold":
@@ -302,7 +302,7 @@ def parse_action(line: str) -> dict:
             "y": int(y),
             "element": name,
         }
-    elif kind == "multi_touch" and not DESKTOP:
+    elif kind == "multi_touch" and MULTI_TOUCH and not DESKTOP:
         return {"action": kind, "tracks": rest}
     elif kind == "drag" and (control_match := DRAG_CONTROL_LINE.match(rest)):
         return {
