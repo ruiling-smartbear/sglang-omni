@@ -170,9 +170,11 @@ func (a *app) probeTaskComputer(interactive bool, previous string) {
 	a.computerSetup.serial++
 	serial := a.computerSetup.serial
 	a.computerSetup.Checking = true
+	useChrome := a.prefs.Features.TaskAccount == settings.TaskAccountChrome
 	a.async(func() {
 		ctx, cancel := context.WithTimeout(context.Background(), 20*time.Second)
 		defer cancel()
+		hostFailed := useChrome && chromebridge.RegisterStoreHost() != nil
 		_, chromeErr := chromebridge.Account()
 		bin, err := a.harnessBinary()
 		var status harness.ComputerAccess
@@ -183,7 +185,7 @@ func (a *app) probeTaskComputer(interactive bool, previous string) {
 			if !a.computerSetup.Checking || a.computerSetup.serial != serial {
 				return
 			}
-			a.computerSetup = taskComputerSetup{serial: serial, Failed: err != nil, Checked: err == nil, Access: status.Accessibility, Screen: status.ScreenRecording, Chrome: chromeErr == nil}
+			a.computerSetup = taskComputerSetup{serial: serial, Failed: err != nil, Checked: err == nil, Access: status.Accessibility, Screen: status.ScreenRecording, ChromeHostFailed: hostFailed, Chrome: chromeErr == nil}
 			if !interactive || a.shownPath() != tasksSettingsPath {
 				return
 			}
@@ -206,6 +208,12 @@ func (a *app) probeTaskComputer(interactive bool, previous string) {
 			}
 		})
 	})
+}
+
+func (a *app) openChromeStore() {
+	if chromebridge.StoreID != "" {
+		go mygo.Shell.OpenExternal("https://chromewebstore.google.com/detail/" + chromebridge.StoreID)
+	}
 }
 
 func (a *app) setTaskAccount(chrome bool) {

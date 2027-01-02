@@ -5,6 +5,7 @@ header { border-bottom: 1px solid #8884; padding: 14px 18px; font-size: 19px; }
 main { padding: 14px 18px; }
 section { border-left: 4px solid #efb91b; padding-left: 12px; margin: 16px 0; }
 .controls { margin-top: 8px; }
+#domain { overflow-wrap: anywhere; }
 p { margin: 0 0 10px; font-size: 13px; }
 .site { overflow-wrap: anywhere; }
 .site { border-top: 1px solid #8884; padding: 7px 0; }

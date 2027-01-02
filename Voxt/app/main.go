@@ -26,6 +26,7 @@ import (
 	// Chinese, when the app shows it (showLanguage).
 	_ "github.com/egoist/mygo/locales/zh-Hans"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/announce"
+	"github.com/sgl-project/sglang-omni/Voxt/internal/chromebridge"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/datadir"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/i18n"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/updates"
@@ -128,6 +129,13 @@ func main() {
 	a := newApp(lib, h)                   // app.go
 	if runtime.GOOS == "darwin" {
 		a.accessWatch.probe = freshAccessibility
+		if a.prefs.Features.TaskComputer && a.prefs.Features.TaskAccount == "chrome" {
+			go func() {
+				if err := chromebridge.RegisterStoreHost(); err != nil {
+					log.Printf("Chrome registration: %v", err)
+				}
+			}()
+		}
 	}
 	a.dataHome = home                             // settings_storage.go
 	a.openIcons(cacheDir)                         // appicons.go

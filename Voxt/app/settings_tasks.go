@@ -100,10 +100,15 @@ func tasksSettings(c *ui.Context, state settingsTasksViewState, actions settings
 func taskAccountRow(c *ui.Context, state settingsTasksViewState, actions settingsTasksActions) {
 	title := i18n.T("When a site needs my account")
 	options := []string{i18n.T("Use Voxt’s browser"), i18n.T("Use my Chrome (for developers)")}
+	if state.ChromeStore {
+		options[1] = i18n.T("Use my Chrome")
+	}
 	chosen, note := options[0], i18n.T("Isolated Chrome opens HTTPS links in your request without asking, unless they contain “?”. You can allow opening, reading, typing and ordinary clicks on a site for this task. Sending, buying, deleting and signing in always ask.")
 	if state.Chrome {
-		chosen, note = options[1], i18n.T("Not connected. Install the Voxt extension and its native host, then choose Connect in the extension after each start of Chrome.")
-		if state.Setup != nil && state.Setup.Chrome {
+		chosen, note = options[1], i18n.T("Open the Voxt extension and choose Connect once. Chrome reconnects at startup until you disconnect.")
+		if state.Setup != nil && state.Setup.ChromeHostFailed {
+			note = i18n.T("Chrome setup failed. Check for a previous developer installation and try again.")
+		} else if state.Setup != nil && state.Setup.Chrome {
 			note = i18n.T("Connected. Tasks open the sites you allow or name in background tabs of your Chrome.")
 		}
 	}
@@ -112,6 +117,13 @@ func taskAccountRow(c *ui.Context, state settingsTasksViewState, actions setting
 			actions.setTaskAccount(chosen == options[1])
 		}
 	})
+	if state.Chrome && state.ChromeStore && (state.Setup == nil || !state.Setup.Chrome) {
+		settingRowNote(c, "tasks-store", i18n.T("Voxt for Chrome"), i18n.T("Allow each site in the extension when needed."), func() {
+			if ghostButton(c.Key("store"), i18n.T("Open Chrome Web Store")).Clicked() {
+				actions.openChromeStore()
+			}
+		})
+	}
 }
 
 // taskModelRow chooses the model for tasks.

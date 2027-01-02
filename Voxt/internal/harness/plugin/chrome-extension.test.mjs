@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import childProcess, { execFileSync, spawn } from 'node:child_process';
-import { chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:https';
 import { createConnection } from 'node:net';
 import { join } from 'node:path';
@@ -11,7 +11,7 @@ import { acts } from './browser-page.mjs';
 
 // The real extension and the real host in a Chrome of its own, without a window and with a profile that is thrown away.
 const voxt = join(import.meta.dirname, '../../..'), chromePath = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const flags = ['--headless=new', '--use-mock-keychain', '--password-store=basic', '--ignore-certificate-errors'];
+const flags = ['--no-proxy-server', '--headless=new', '--use-mock-keychain', '--password-store=basic', '--ignore-certificate-errors'];
 const real = { skip: process.env.VOXT_TEST_CHROME !== '1', timeout: 120000 };
 const a = 'https://a.example', b = 'https://b.example';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -93,7 +93,14 @@ async function setup(t) {
         await exited;
         clearTimeout(timer);
     });
-    const { id } = await cdp('Extensions.loadUnpacked', { path: join(voxt, 'chrome-extension') });
+    // Headless Chrome cannot accept the permission dialog. Pre-grant only
+    // the two fixture sites in a disposable copy.
+    const path = join(home, 'extension');
+    cpSync(join(voxt, 'chrome-extension'), path, { recursive: true, dereference: true });
+    const manifest = JSON.parse(readFileSync(join(path, 'manifest.json')));
+    manifest.host_permissions = [a + '/*', b + '/*'];
+    writeFileSync(join(path, 'manifest.json'), JSON.stringify(manifest));
+    const { id } = await cdp('Extensions.loadUnpacked', { path });
     execFileSync('go', ['build', '-ldflags', '-X main.extensionID=' + id, '-o', built, './cmd/voxt-chrome-host'], { cwd: voxt, env });
     chmodSync(built, 0o700);
     mkdirSync(join(profile, 'NativeMessagingHosts'), { recursive: true });
@@ -270,6 +277,11 @@ test('Voxt keeps to its own tabs, to the sites and steps it was granted, and out
         url, stamp, id: page.controls.find((c) => c.label === 'Archive').id, name: 'Archive', action: 'click', words: acts.source, harmless: false, value: null, review: null, approved: null,
     }]);
     const [before] = await s.windows();
+    const beforeDenied = [...s.requests];
+    const blocked = await drive('https://blocked.example');
+    await assert.rejects(blocked.open('https://blocked.example/'), /allow this site/);
+    assert.deepEqual(s.requests, beforeDenied, 'a Voxt grant alone cannot open a site');
+    await blocked.close();
     const one = await drive(a), two = await drive(b);
     await one.open(a + '/');
     await two.open(b + '/');

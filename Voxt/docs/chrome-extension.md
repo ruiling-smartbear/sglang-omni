@@ -1,10 +1,10 @@
 # Use your own Chrome in tasks on macOS
 
-With the optional Voxt extension, a task can use sites in the Chrome where you are signed in already. It is for developers: you install the extension and its native host by hand. The setting is off by default, and Voxt's own browser does not need any of this.
+With the optional Voxt extension, a task can use sites in the Chrome where you are signed in already. The setting is off by default, and Voxt's own browser does not need any of this.
 
 ## What it does
 
-- Except for a site that you name (see the next point), Voxt asks, on its own card, before a task uses a site in your Chrome. The card says that it is your own Chrome. The extension asks nothing more.
+- Except for a site that you name (see the next point), Voxt asks, on its own card, before a task uses a site in your Chrome. The card says that it is your own Chrome. The first time a site is needed, open the extension, check the hostname, allow it in Chrome and retry the task. Chrome remembers the site permission. Voxt still checks each task.
 - A site whose HTTPS address is in your request opens and reads without that question, unless the address contains “?” or looks like it does something, such as `/unsubscribe`. So do links on its pages and searches on a page that the task read. The first click or text there asks.
 - A task opens its sites in background tabs of the Chrome window you used last, one for each site. It never switches you to them: a page comes to the front only when you choose **Sign in** on a card. When the task ends, its tabs close, except one you have open in front of you. Voxt never moves, changes or closes a tab that it did not open. Only if Chrome has no window open does Voxt open one.
 - Chrome does not draw a page in a background tab, so a page that loads more as you scroll can show less there. The task is told so and gives no exact count of what it reads. Bring the tab to the front to let it see all.
@@ -19,10 +19,22 @@ With the optional Voxt extension, a task can use sites in the Chrome where you a
 - A task acts as whoever is signed in there. Voxt cannot tell which account that is.
 - Voxt cannot tell an address that you typed from one in a text that you pasted into the request. Either opens with your sign-ins. The task can then only read there until you allow more.
 - Allowing a site covers what the task opens, reads and presses there. It does not cover requests or redirects that the page makes itself. A redirect to another site is not read, but it happens.
-- The extension has access to all HTTPS sites. The host and the extension hold it to what you allowed, not Chrome. You can limit it further in Chrome under **Manage extensions → Voxt → Site access**.
+- The extension requests optional HTTPS access per hostname. Review or revoke access under **Manage extensions → Voxt → Site access**.
 - The host takes grants only from a program that can read its control file. Tasks cannot. Another program that runs as you could, once you have chosen Connect.
 
-## Install
+## Install from the Chrome Web Store
+
+This route requires a published store item and a matching Voxt build. Until the item ID is pinned, only the developer build below is available. The isolated browser works without the extension.
+
+1. Choose **Use my Chrome** in the task settings, then **Open Chrome Web Store** and add the extension to Chrome.
+2. In the extension choose **Connect** once. Startup and extension updates restore the connection. They do not resume tasks or restore their grants. **Disconnect** disables automatic reconnection. Chrome site permissions are separate.
+3. If connection fails, launch the updated Voxt app, check the task settings, close other connected profiles and retry. A conflicting developer registration must be removed first. The host runs from the app bundle and updates with it. Restart Chrome to pick up the new executable.
+
+### Release checklist
+
+Build the archive on macOS with `python3 scripts/package-chrome-extension.py /tmp/voxt.zip`. Upload a draft under the team's publisher account. Set `StoreID` in `internal/chromebridge/store.go` to the ID assigned to that draft, then rebuild and sign both the app and its helper binaries. Keep that ID for updates. Verify first install, site denial, restart, disconnect and in-place update with the actual signed release before distribution.
+
+## Developer install
 
 You need macOS, Google Chrome 126 or later, Python 3 and the project's Go toolchain. Use a trusted checkout. Run the commands from the Voxt folder without elevated privileges.
 
@@ -34,21 +46,21 @@ You need macOS, Google Chrome 126 or later, Python 3 and the project's Go toolch
    ./cmd/voxt-chrome-host/install.sh EXTENSION_ID
    ```
 
-3. Choose **Connect** in the extension's popup. Do this again after each start of Chrome. Only one Chrome profile can be connected at a time.
+3. Choose **Connect** in the extension's popup. Chrome reconnects on startup until you disconnect. Only one Chrome profile can be connected at a time.
 4. In Voxt, choose **Settings → Tasks → When a site needs my account → Use my Chrome**, or say “my Chrome” in a request.
 
-After an update of Voxt, reload the extension and install the host again: disconnect, move the two files under [Uninstall](#uninstall) to the Trash and repeat steps 2 and 3. The extension ID stays the same if the folder does. If the versions differ, the popup says to check them.
+For manually installed development builds only, when the protocol changes, reload the extension and rebuild the host: disconnect, move the two files under [Uninstall](#uninstall) to the Trash and repeat steps 2 and 3. The extension ID stays the same if the folder does. If the versions differ, the popup says to check them.
 
 ### From version 0.1, which only read pages
 
 - The extension and the host of 0.1 do not work with this version. Update both, as above. You need Chrome 126 instead of 106.
 - 0.1 read one page for a task and asked in its popup. Now Voxt asks on its own card, and a task can also type and click, on several sites.
-- 0.1 asked Chrome for access to each site. The new version has access to all HTTPS sites from the start, as said above.
+- 0.1 asked Chrome for access to each site. Version 0.3 again asks for individual sites.
 - If the switch **Read pages in my Chrome (extension)** was on, **Use my Chrome** is chosen. All other pages now open in Voxt's isolated browser, also those that you link to in a request. Say “my Chrome” to open them in yours.
 
 ## Uninstall
 
-Turn off the setting, choose **Disconnect** and remove the extension in Chrome. Then move these two files to the Trash.
+Turn off the setting, choose **Disconnect** and remove the extension in Chrome. Then move the manifest to the Trash. The second file exists only for developer installs.
 
 - `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/dev.voxt.chrome_bridge.json`
 - `~/Library/Application Support/Voxt/ChromeBridge/voxt-chrome-host`

@@ -11,7 +11,7 @@ import (
 )
 
 // The per-user installer pins the ID of its one allowed extension.
-var extensionID string
+var extensionID = chromebridge.StoreID
 
 func main() {
 	if chromebridge.Run(extensionID, os.Args[1:], os.Stdin, os.Stdout) != nil {

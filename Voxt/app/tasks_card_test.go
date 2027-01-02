@@ -506,7 +506,7 @@ func TestTaskComputerSetting(t *testing.T) {
 	for _, account := range []string{"", "chrome", ""} {
 		a.setTaskAccount(account == "chrome")
 		frames(tt)
-		if has(tt, "Not connected. Install") != (account == "chrome") || has(tt, "Isolated Chrome opens") == (account == "chrome") {
+		if has(tt, "Open the Voxt extension") != (account == "chrome") || has(tt, "Isolated Chrome opens") == (account == "chrome") {
 			t.Fatalf("account %q: %v", account, tt.Texts())
 		}
 	}

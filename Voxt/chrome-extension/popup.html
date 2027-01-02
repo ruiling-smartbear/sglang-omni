@@ -10,6 +10,12 @@
   <main>
     <p id="status" role="status"></p>
     <p id="setup"><span data-i18n="extensionId"></span> <code id="extensionId"></code></p>
+    <p><button hidden id="forget" data-i18n="forget"></button></p>
+    <section id="access" hidden>
+      <p data-i18n="accessNote"></p>
+      <strong id="domain"></strong>
+      <div class="controls"><button id="dismiss" data-i18n="dismiss"></button><button id="allow" data-i18n="allowSite"></button></div>
+    </section>
     <section id="task" hidden>
       <div id="sites"></div>
       <div class="controls"><button id="stop" data-i18n="stop"></button></div>

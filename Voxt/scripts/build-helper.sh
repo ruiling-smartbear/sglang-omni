@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# Builds two binaries from helper/ (Swift, release, arm64) on a Mac:
+# Builds three binaries on a Mac (Swift and Go, arm64):
 #   voxtnew-helper  capture, hotkeys, text in and out
 #   voxtnew-ane     meeting speech on the Neural Engine
-# Stages both where mygo ships them: resources/darwin-arm64/helper/ becomes
+#   voxt-chrome-host  native messaging for the Chrome extension
+# Stages all three where mygo ships them: resources/darwin-arm64/helper/ becomes
 # Voxt.app/Contents/Resources/helper/ (go tool mygo build, mygo dev).
 #
-#   scripts/build-helper.sh              # stage both for the app
+#   scripts/build-helper.sh              # stage all three for the app
 #   scripts/build-helper.sh --out DIR    # build into DIR instead: a helper
 #                                        # outside the app, for VOXTNEW_HELPER
 #   scripts/mac.sh 'scripts/build-helper.sh && go tool mygo build'
@@ -14,7 +15,7 @@
 # VOXTNEW_SWIFT_DISABLE_SANDBOX=1 opts into SwiftPM's --disable-sandbox
 # when the calling agent already isolates the build.
 #
-# Both are signed with the hardened runtime, ad hoc unless VOXTNEW_SIGN_IDENTITY
+# All three are signed with the hardened runtime, ad hoc unless VOXTNEW_SIGN_IDENTITY
 # names an identity (see "Signing during development" in docs/development.md:
 # an ad hoc rebuild of the app makes macOS forget its permissions). Only
 # voxtnew-helper gets helper/Support/helper.entitlements. mygo build keeps a
@@ -72,3 +73,8 @@ echo "built $OUT/voxtnew-helper ($helper_version, signed ${IDENTITY/#-/ad hoc})"
 cp -f "$ane" "$OUT/voxtnew-ane"
 codesign --force --sign "$IDENTITY" --options runtime "$OUT/voxtnew-ane"
 echo "built $OUT/voxtnew-ane (signed ${IDENTITY/#-/ad hoc})"
+
+# Pin the same Chrome Web Store identity as the app. Chrome starts this
+# executable directly from the updated bundle.
+(cd "$ROOT" && CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -o "$OUT/voxt-chrome-host" ./cmd/voxt-chrome-host)
+codesign --force --sign "$IDENTITY" --options runtime "$OUT/voxt-chrome-host"

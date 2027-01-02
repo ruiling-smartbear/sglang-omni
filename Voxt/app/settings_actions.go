@@ -92,6 +92,7 @@ type settingsTasksActions interface {
 	setTasksFeatureOn(on bool)
 	setTaskModel(id string)
 	chooseTasksFolder()
+	openChromeStore()
 	setTaskAccount(chrome bool)
 	setTaskRememberMail(on bool)
 	setTaskComputer(on bool)

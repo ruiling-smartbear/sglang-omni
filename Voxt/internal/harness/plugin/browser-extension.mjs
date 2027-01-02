@@ -8,6 +8,7 @@ import { createInterface } from 'node:readline';
 import { pause, wait } from './browser-pipe.mjs';
 
 const why = {
+    'site permission': 'Stop. Ask the user to open the Voxt extension in Chrome, allow this site, then retry in Voxt. Do not switch browsers.',
     paused: 'Task browser paused. The user took over its page in their Chrome. Stop and ask them to choose Continue there when they are done.',
     closed: 'The user or Voxt closed this page in the user’s Chrome. Do not open it again in any browser. Tell the user.',
     slow: 'The page did not load in time, and nothing of it was read. Open it again or tell the user.',

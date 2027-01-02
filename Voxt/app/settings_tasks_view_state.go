@@ -1,6 +1,7 @@
 package main
 
 import (
+	"github.com/sgl-project/sglang-omni/Voxt/internal/chromebridge"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/i18n"
 	"github.com/sgl-project/sglang-omni/Voxt/internal/settings"
 )
@@ -14,13 +15,15 @@ type taskComputerSetup struct {
 	Access   bool `json:"access,omitempty"`
 	Screen   bool `json:"screen,omitempty"`
 	// Chrome: the Voxt extension in the user's own Chrome is connected.
-	Chrome bool `json:"chrome,omitempty"`
+	ChromeHostFailed bool `json:"chrome_host_failed,omitempty"`
+	Chrome           bool `json:"chrome,omitempty"`
 }
 
 type settingsTasksViewState struct {
 	On             bool                        `json:"on"`
 	Setup          *taskComputerSetup          `json:"setup,omitempty"`
 	Chrome         bool                        `json:"chrome,omitempty"` // for sites that need the user's account
+	ChromeStore    bool                        `json:"chrome_store,omitempty"`
 	Shortcuts      featureShortcutsViewState   `json:"shortcuts"`
 	RememberMail   bool                        `json:"remember_mail,omitempty"`
 	Computer       bool                        `json:"computer,omitempty"`
@@ -39,6 +42,7 @@ type settingsTasksViewState struct {
 
 func buildSettingsTasksViewState(translator *i18n.Translator, f settings.Features, folder string) settingsTasksViewState {
 	state := settingsTasksViewState{On: f.TasksOn, Folder: folder, Computer: f.TaskComputer, Chrome: f.TaskAccount == settings.TaskAccountChrome, RememberMail: f.TaskRememberMail, Backup: f.TaskBackup, Capsule: f.TaskCapsule}
+	state.ChromeStore = chromebridge.StoreID != ""
 	state.Permissions = []settingsLanguageViewState{
 		{Code: settings.TaskAutomatic, Label: translator.T("Ask before changes")},
 		{Code: settings.TaskCritical, Label: translator.T("Ask before overwrites")},

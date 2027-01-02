@@ -51,7 +51,8 @@ function fixture() {
 test('the extension asks for no more than it uses, and has the page code of the plugin', () => {
     const manifest = JSON.parse(read('manifest.json'));
     assert.deepEqual(manifest.permissions, ['nativeMessaging', 'scripting', 'storage']);
-    assert.deepEqual(manifest.host_permissions, ['https://*/*']);
+    assert.equal(manifest.host_permissions, undefined);
+    assert.deepEqual(manifest.optional_host_permissions, ['https://*/*']);
     for (const key of ['content_scripts', 'externally_connectable', 'optional_permissions']) assert.equal(manifest[key], undefined);
     assert.equal(readlinkSync(new URL('browser-world.js', import.meta.url)), '../internal/harness/plugin/browser-world.js');
     const [en, zh] = ['en', 'zh_CN'].map((name) => JSON.parse(read(`_locales/${name}/messages.json`)));
@@ -271,7 +272,8 @@ test('only the popup connects, and no page can speak for it', async (t) => {
     const sent = [], port = { onDisconnect: event(), onMessage: event(), postMessage: (message) => sent.push(message), disconnect() {} };
     const store = {};
     const chrome = globalThis.chrome = {
-        runtime: { id: 'x', getURL: (path) => 'chrome-extension://x/' + path, connectNative: () => port, onMessage: event() },
+        permissions: { contains: async () => false },
+        runtime: { onStartup: event(), onInstalled: event(), id: 'x', getURL: (path) => 'chrome-extension://x/' + path, connectNative: () => port, onMessage: event() },
         storage: { local: { get: async () => ({ ...store }), set: async (more) => Object.assign(store, more) } },
         action: { setBadgeText: async () => {} }, tabs: { onRemoved: event(), onUpdated: event(), onActivated: event() }, windows: { onFocusChanged: event() },
     };
@@ -285,9 +287,25 @@ test('only the popup connects, and no page can speak for it', async (t) => {
     assert.deepEqual(sent, [{ ok: true, version: 2, account: store.account }]);
     await port.onMessage.fire({ id: '1', session: 's', origin: a, action: 'where' });
     assert.deepEqual(sent[1], { id: '1', ok: false, error: 'closed' });
+    await port.onMessage.fire({ id: 'denied', session: 's', origin: a, action: 'open', url: a + '/' });
+    assert.equal(sent.pop().error, 'site permission');
+    assert.equal((await send('status')).requestedSite, a + '/*');
+    await send('dismiss');
+    assert.equal((await send('status')).requestedSite, undefined);
     const { account } = store;
     port.onDisconnect.fire();
     assert.equal((await send('status')).connected, false);
-    await send('connect');
+    await chrome.runtime.onStartup.fire();
+    assert.equal((await send('status')).connected, true);
+    assert.equal(sent.length, 3);
+    await chrome.runtime.onInstalled.fire({ reason: 'update' });
+    assert.equal(sent.length, 3);
+    port.onDisconnect.fire();
+    await chrome.runtime.onInstalled.fire({ reason: 'update' });
+    assert.equal(sent.length, 4);
+    await Promise.all([chrome.runtime.onStartup.fire(), send('disconnect')]);
+    await chrome.runtime.onStartup.fire();
+    assert.equal((await send('status')).connected, false);
+    assert.equal(sent.length, 4);
     assert.equal(sent.at(-1).account, account, 'this Chrome keeps its name');
 });
